@@ -2,45 +2,45 @@
  "sources": {
   "https://www.jobindex.dk/jobsoegning.rss?q=quantum": {
    "status": "read",
-   "read": "2026-11-23",
+   "read": "2026-11-30",
    "ads": 20,
    "kept": 18
   },
   "https://www.jobindex.dk/jobsoegning.rss?q=kvante": {
    "status": "read",
-   "read": "2026-11-23",
-   "ads": 3,
+   "read": "2026-11-30",
+   "ads": 2,
    "kept": 0
   },
   "https://www.jobindex.dk/jobsoegning.rss?q=qubit": {
    "status": "read",
-   "read": "2026-11-23",
-   "ads": 3,
-   "kept": 3
+   "read": "2026-11-30",
+   "ads": 2,
+   "kept": 2
   },
   "https://www.jobindex.dk/jobsoegning.rss?q=kvanteteknologi": {
    "status": "read",
-   "read": "2026-11-23",
-   "ads": 3,
+   "read": "2026-11-30",
+   "ads": 2,
    "kept": 0
   },
   "https://www.jobindex.dk/jobsoegning.rss?q=quantum%20computing": {
    "status": "read",
-   "read": "2026-11-23",
+   "read": "2026-11-30",
    "ads": 20,
-   "kept": 13
+   "kept": 14
   },
   "https://www.jobindex.dk/jobsoegning.rss?q=quantum%20sensing": {
    "status": "read",
-   "read": "2026-11-23",
+   "read": "2026-11-30",
    "ads": 20,
    "kept": 17
   },
   "https://www.jobindex.dk/jobsoegning.rss?q=post-quantum": {
    "status": "read",
-   "read": "2026-11-23",
-   "ads": 0,
-   "kept": 0
+   "read": "2026-11-30",
+   "ads": 1,
+   "kept": 1
   },
   "https://www.deic.dk/da/news/all?dept=154": {
    "status": "read by hand",
@@ -56,7 +56,7 @@
    "employer": "Hamamatsu Photonics",
    "place": "Birkerød",
    "url": "https://www.jobindex.dk/vis-job/h1710607",
-   "last": "2026-11-23",
+   "last": "2026-11-30",
    "academic": false,
    "subs": [],
    "level": "",
@@ -70,7 +70,7 @@
    "employer": "Hamamatsu Photonics",
    "place": "Birkerød",
    "url": "https://www.jobindex.dk/vis-job/h1710604",
-   "last": "2026-11-23",
+   "last": "2026-11-30",
    "academic": false,
    "subs": [],
    "level": "",
@@ -84,7 +84,7 @@
    "employer": "Hamamatsu Photonics",
    "place": "Birkerød",
    "url": "https://www.jobindex.dk/vis-job/h1701381",
-   "last": "2026-11-23",
+   "last": "2026-11-30",
    "academic": false,
    "subs": [
     "1.1"
@@ -102,7 +102,7 @@
    "employer": "Hamamatsu Photonics",
    "place": "Birkerød",
    "url": "https://www.jobindex.dk/vis-job/h1699626",
-   "last": "2026-11-23",
+   "last": "2026-11-30",
    "academic": false,
    "subs": [],
    "level": "",
@@ -116,7 +116,7 @@
    "employer": "Hamamatsu Photonics",
    "place": "Birkerød",
    "url": "https://www.jobindex.dk/vis-job/h1706564",
-   "last": "2026-11-23",
+   "last": "2026-11-30",
    "academic": false,
    "subs": [],
    "level": "",
@@ -130,13 +130,283 @@
    "employer": "Hamamatsu Photonics",
    "place": "Birkerød",
    "url": "https://www.jobindex.dk/vis-job/h1705578",
-   "last": "2026-11-23",
+   "last": "2026-11-30",
    "academic": false,
    "subs": [],
    "level": "",
    "prof": {},
    "technical": false,
    "query": "quantum"
+  },
+  {
+   "first": "2026-11-11",
+   "title": "HR Administrator",
+   "employer": "Hamamatsu Photonics",
+   "place": "Birkerød",
+   "url": "https://www.jobindex.dk/vis-job/h1714923",
+   "last": "2026-11-30",
+   "academic": false,
+   "subs": [],
+   "level": "",
+   "prof": {},
+   "technical": false,
+   "query": "quantum"
+  },
+  {
+   "first": "2026-11-11",
+   "title": "Chief Quantum Officer, Quantum DTU - Dep. for Research, Advice and Innovation, DTU",
+   "employer": "Danmarks Tekniske Universitet",
+   "place": "Kgs. Lyngby",
+   "url": "https://www.jobindex.dk/vis-job/h1714735",
+   "last": "2026-11-30",
+   "academic": true,
+   "subs": [
+    "1.1"
+   ],
+   "level": "A2",
+   "prof": {
+    "I": "A2"
+   },
+   "technical": false,
+   "query": "quantum"
+  },
+  {
+   "first": "2026-11-11",
+   "title": "PhD Scholarship in Electronic-Photonic Integration: Merging Photonic and CMOS Chips for Scalable Information Processing - DTU Electro, DTU",
+   "employer": "Danmarks Tekniske Universitet",
+   "place": "Kgs. Lyngby",
+   "url": "https://www.jobindex.dk/vis-job/h1714725",
+   "last": "2026-11-30",
+   "academic": true,
+   "subs": [
+    "2.2"
+   ],
+   "level": "C2",
+   "prof": {
+    "I": "C2"
+   },
+   "technical": true,
+   "query": "quantum"
+  },
+  {
+   "first": "2026-11-11",
+   "title": "Junior Electrical Test Engineer (Quantum)",
+   "employer": "Temp-Team A/S",
+   "place": "Junior Electrical Test Engineer (Quantum) We are looking for",
+   "url": "https://www.jobindex.dk/vis-job/h1715583",
+   "last": "2026-11-30",
+   "academic": false,
+   "subs": [
+    "1.1"
+   ],
+   "level": "B2",
+   "prof": {
+    "I": "B2"
+   },
+   "technical": true,
+   "query": "quantum"
+  },
+  {
+   "first": "2026-11-12",
+   "title": "Patent Consultant – Hightech – Copenhagen",
+   "employer": "HØIBERG P/S",
+   "place": "Copenhagen",
+   "url": "https://www.jobindex.dk/vis-job/h1714624",
+   "last": "2026-11-30",
+   "academic": false,
+   "subs": [
+    "8.1"
+   ],
+   "level": "A2",
+   "prof": {
+    "III": "A2"
+   },
+   "technical": false,
+   "query": "quantum"
+  },
+  {
+   "first": "2026-11-23",
+   "title": "Senior Production Technician",
+   "employer": "Hamamatsu Photonics",
+   "place": "Birkerød",
+   "url": "https://www.jobindex.dk/vis-job/h1718109",
+   "last": "2026-11-30",
+   "academic": false,
+   "subs": [
+    "3.3"
+   ],
+   "level": "C1",
+   "prof": {
+    "II": "C1"
+   },
+   "technical": true,
+   "query": "quantum"
+  },
+  {
+   "first": "2026-11-23",
+   "title": "PhD Scholarship in Nonlinear Nanophotonics: Trapping Light for Extreme Light–Matter Interactions - DTU Electro, DTU",
+   "employer": "Danmarks Tekniske Universitet",
+   "place": "Kgs. Lyngby",
+   "url": "https://www.jobindex.dk/vis-job/h1717536",
+   "last": "2026-11-30",
+   "academic": true,
+   "subs": [
+    "3.3",
+    "2.2"
+   ],
+   "level": "C2",
+   "prof": {
+    "II": "C2",
+    "I": "C1"
+   },
+   "technical": true,
+   "query": "quantum"
+  },
+  {
+   "first": "2026-11-23",
+   "title": "PhD scholarship in Macroscopic Quantum States for Sensing and Fundamental Physics - DTU Physics, DTU",
+   "employer": "Danmarks Tekniske Universitet",
+   "place": "Kgs. Lyngby",
+   "url": "https://www.jobindex.dk/vis-job/h1717532",
+   "last": "2026-11-30",
+   "academic": true,
+   "subs": [
+    "6.1"
+   ],
+   "level": "C2",
+   "prof": {
+    "II": "C2"
+   },
+   "technical": true,
+   "query": "quantum"
+  },
+  {
+   "first": "2026-11-23",
+   "title": "Semiconductor process specialists - thin film deposition, plasma etching and characterisation - DTU Nanolab, DTU",
+   "employer": "Danmarks Tekniske Universitet",
+   "place": "Kongens Lyngby",
+   "url": "https://www.jobindex.dk/vis-job/h1716774",
+   "last": "2026-11-30",
+   "academic": true,
+   "subs": [
+    "3.2",
+    "2.3"
+   ],
+   "level": "C1",
+   "prof": {
+    "II": "C1",
+    "I": "B2"
+   },
+   "technical": true,
+   "query": "quantum"
+  },
+  {
+   "first": "2026-11-23",
+   "title": "Senior Quantum Analog Layout Engineer",
+   "employer": "Microsoft Danmark ApS",
+   "place": "Kgs. Lyngby, København",
+   "url": "https://www.jobindex.dk/vis-job/r14115234",
+   "last": "2026-11-30",
+   "academic": false,
+   "subs": [
+    "1.1"
+   ],
+   "level": "C1",
+   "prof": {
+    "I": "C1"
+   },
+   "technical": true,
+   "query": "qubit"
+  },
+  {
+   "first": "2026-11-23",
+   "title": "PhD scholarship in Photonic Integrated Circuits for Next-Generation LiDAR - DTU Electro, DTU",
+   "employer": "Danmarks Tekniske Universitet",
+   "place": "Kgs. Lyngby",
+   "url": "https://www.jobindex.dk/vis-job/h1717923",
+   "last": "2026-11-30",
+   "academic": true,
+   "subs": [
+    "4.4",
+    "2.2"
+   ],
+   "level": "C2",
+   "prof": {
+    "II": "C2",
+    "I": "C1"
+   },
+   "technical": true,
+   "query": "quantum computing"
+  },
+  {
+   "first": "2026-11-30",
+   "title": "Project manager for PHODESIK - DTU Nanolab, DTU",
+   "employer": "Danmarks Tekniske Universitet",
+   "place": "Kgs. Lyngby",
+   "url": "https://www.jobindex.dk/vis-job/h1720124",
+   "last": "2026-11-30",
+   "academic": true,
+   "subs": [
+    "2.2"
+   ],
+   "level": "A2",
+   "prof": {
+    "I": "A2"
+   },
+   "technical": false,
+   "query": "quantum"
+  },
+  {
+   "first": "2026-11-30",
+   "title": "Part time Employee within the Field of Post-quantum Cryptography - DTU Compute, DTU",
+   "employer": "Danmarks Tekniske Universitet",
+   "place": "Kgs. Lyngby",
+   "url": "https://www.jobindex.dk/vis-job/h1720057",
+   "last": "2026-11-30",
+   "academic": true,
+   "subs": [
+    "7.4",
+    "7.3"
+   ],
+   "level": "A2",
+   "prof": {
+    "III": "A2",
+    "II": "A1"
+   },
+   "technical": false,
+   "query": "quantum"
+  },
+  {
+   "first": "2026-11-30",
+   "title": "Shipping Coordinator",
+   "employer": "Hamamatsu Photonics",
+   "place": "Birkerød",
+   "url": "https://www.jobindex.dk/vis-job/h1719926",
+   "last": "2026-11-30",
+   "academic": false,
+   "subs": [],
+   "level": "",
+   "prof": {},
+   "technical": false,
+   "query": "quantum"
+  },
+  {
+   "first": "2026-11-30",
+   "title": "PhD fellowship in Atomic Quantum Physics",
+   "employer": "",
+   "place": "København Ø",
+   "url": "https://www.jobindex.dk/vis-job/r14123188",
+   "last": "2026-11-30",
+   "academic": false,
+   "subs": [
+    "1.1"
+   ],
+   "level": "C2",
+   "prof": {
+    "I": "C2"
+   },
+   "technical": true,
+   "query": "qubit"
   },
   {
    "first": "2026-11-04",
@@ -190,56 +460,6 @@
   },
   {
    "first": "2026-11-11",
-   "title": "HR Administrator",
-   "employer": "Hamamatsu Photonics",
-   "place": "Birkerød",
-   "url": "https://www.jobindex.dk/vis-job/h1714923",
-   "last": "2026-11-23",
-   "academic": false,
-   "subs": [],
-   "level": "",
-   "prof": {},
-   "technical": false,
-   "query": "quantum"
-  },
-  {
-   "first": "2026-11-11",
-   "title": "Chief Quantum Officer, Quantum DTU - Dep. for Research, Advice and Innovation, DTU",
-   "employer": "Danmarks Tekniske Universitet",
-   "place": "Kgs. Lyngby",
-   "url": "https://www.jobindex.dk/vis-job/h1714735",
-   "last": "2026-11-23",
-   "academic": true,
-   "subs": [
-    "1.1"
-   ],
-   "level": "A2",
-   "prof": {
-    "I": "A2"
-   },
-   "technical": false,
-   "query": "quantum"
-  },
-  {
-   "first": "2026-11-11",
-   "title": "PhD Scholarship in Electronic-Photonic Integration: Merging Photonic and CMOS Chips for Scalable Information Processing - DTU Electro, DTU",
-   "employer": "Danmarks Tekniske Universitet",
-   "place": "Kgs. Lyngby",
-   "url": "https://www.jobindex.dk/vis-job/h1714725",
-   "last": "2026-11-23",
-   "academic": true,
-   "subs": [
-    "2.2"
-   ],
-   "level": "C2",
-   "prof": {
-    "I": "C2"
-   },
-   "technical": true,
-   "query": "quantum"
-  },
-  {
-   "first": "2026-11-11",
    "title": "PhD Scholarships in Quantum Physics: Quantum Opto-Acoustics, Optomechanics, Microscopy and Computing - DTU Physics, DTU",
    "employer": "Danmarks Tekniske Universitet",
    "place": "Kgs. Lyngby",
@@ -273,156 +493,6 @@
    },
    "technical": false,
    "query": "quantum"
-  },
-  {
-   "first": "2026-11-11",
-   "title": "Junior Electrical Test Engineer (Quantum)",
-   "employer": "Temp-Team A/S",
-   "place": "Junior Electrical Test Engineer (Quantum) We are looking for",
-   "url": "https://www.jobindex.dk/vis-job/h1715583",
-   "last": "2026-11-23",
-   "academic": false,
-   "subs": [
-    "1.1"
-   ],
-   "level": "B2",
-   "prof": {
-    "I": "B2"
-   },
-   "technical": true,
-   "query": "quantum"
-  },
-  {
-   "first": "2026-11-12",
-   "title": "Patent Consultant – Hightech – Copenhagen",
-   "employer": "HØIBERG P/S",
-   "place": "Copenhagen",
-   "url": "https://www.jobindex.dk/vis-job/h1714624",
-   "last": "2026-11-23",
-   "academic": false,
-   "subs": [
-    "8.1"
-   ],
-   "level": "A2",
-   "prof": {
-    "III": "A2"
-   },
-   "technical": false,
-   "query": "quantum"
-  },
-  {
-   "first": "2026-11-23",
-   "title": "Senior Production Technician",
-   "employer": "Hamamatsu Photonics",
-   "place": "Birkerød",
-   "url": "https://www.jobindex.dk/vis-job/h1718109",
-   "last": "2026-11-23",
-   "academic": false,
-   "subs": [
-    "3.3"
-   ],
-   "level": "C1",
-   "prof": {
-    "II": "C1"
-   },
-   "technical": true,
-   "query": "quantum"
-  },
-  {
-   "first": "2026-11-23",
-   "title": "PhD Scholarship in Nonlinear Nanophotonics: Trapping Light for Extreme Light–Matter Interactions - DTU Electro, DTU",
-   "employer": "Danmarks Tekniske Universitet",
-   "place": "Kgs. Lyngby",
-   "url": "https://www.jobindex.dk/vis-job/h1717536",
-   "last": "2026-11-23",
-   "academic": true,
-   "subs": [
-    "3.3",
-    "2.2"
-   ],
-   "level": "C2",
-   "prof": {
-    "II": "C2",
-    "I": "C1"
-   },
-   "technical": true,
-   "query": "quantum"
-  },
-  {
-   "first": "2026-11-23",
-   "title": "PhD scholarship in Macroscopic Quantum States for Sensing and Fundamental Physics - DTU Physics, DTU",
-   "employer": "Danmarks Tekniske Universitet",
-   "place": "Kgs. Lyngby",
-   "url": "https://www.jobindex.dk/vis-job/h1717532",
-   "last": "2026-11-23",
-   "academic": true,
-   "subs": [
-    "6.1"
-   ],
-   "level": "C2",
-   "prof": {
-    "II": "C2"
-   },
-   "technical": true,
-   "query": "quantum"
-  },
-  {
-   "first": "2026-11-23",
-   "title": "Semiconductor process specialists - thin film deposition, plasma etching and characterisation - DTU Nanolab, DTU",
-   "employer": "Danmarks Tekniske Universitet",
-   "place": "Kongens Lyngby",
-   "url": "https://www.jobindex.dk/vis-job/h1716774",
-   "last": "2026-11-23",
-   "academic": true,
-   "subs": [
-    "3.2",
-    "2.3"
-   ],
-   "level": "C1",
-   "prof": {
-    "II": "C1",
-    "I": "B2"
-   },
-   "technical": true,
-   "query": "quantum"
-  },
-  {
-   "first": "2026-11-23",
-   "title": "Senior Quantum Analog Layout Engineer",
-   "employer": "Microsoft Danmark ApS",
-   "place": "Kgs. Lyngby, København",
-   "url": "https://www.jobindex.dk/vis-job/r14115234",
-   "last": "2026-11-23",
-   "academic": false,
-   "subs": [
-    "1.1"
-   ],
-   "level": "C1",
-   "prof": {
-    "I": "C1"
-   },
-   "technical": true,
-   "query": "qubit"
-  },
-  {
-   "first": "2026-11-23",
-   "title": "PhD scholarship in Photonic Integrated Circuits for Next-Generation LiDAR - DTU Electro, DTU",
-   "employer": "Danmarks Tekniske Universitet",
-   "place": "Kgs. Lyngby",
-   "url": "https://www.jobindex.dk/vis-job/h1717923",
-   "last": "2026-11-23",
-   "academic": true,
-   "subs": [
-    "4.4",
-    "2.2"
-   ],
-   "level": "C2",
-   "prof": {
-    "II": "C2",
-    "I": "C1"
-   },
-   "technical": true,
-   "query": "quantum computing"
   },
   {
    "first": "2026-11-04",

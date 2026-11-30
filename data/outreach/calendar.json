@@ -2,22 +2,22 @@
  "sources": {
   "https://nbi.ku.dk/english/kalender/?get_rss=1": {
    "status": "not reachable (TimeoutError)",
-   "tried": "2026-11-23"
+   "tried": "2026-11-30"
   },
   "https://nbi.ku.dk/kalender/?get_rss=1": {
    "status": "not reachable (HTTPError)",
-   "tried": "2026-11-23"
+   "tried": "2026-11-30"
   },
   "https://phys.au.dk/aktuelt/arrangementer": {
    "status": "read",
-   "read": "2026-11-23",
-   "events": 3,
+   "read": "2026-11-30",
+   "events": 4,
    "kept": 0
   },
   "https://phys.au.dk/en/news/events": {
    "status": "read",
-   "read": "2026-11-23",
-   "events": 3,
+   "read": "2026-11-30",
+   "events": 1,
    "kept": 0
   }
  },
