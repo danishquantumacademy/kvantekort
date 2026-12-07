@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T06:37Z",
+ "generated": "2026-12-07T06:38Z",
  "groups": {
   "qpit": {
    "news": [
@@ -148,14 +148,14 @@
      "kind": "events",
      "ok": false,
      "error": "no items found",
-     "checked": "2026-11-30T06:37Z"
+     "checked": "2026-12-07T06:38Z"
     },
     {
      "url": "https://orbit.dtu.dk/en/organisations/quantum-physics-and-information-technology/",
      "kind": "outputs",
      "ok": true,
      "n": 6,
-     "checked": "2026-11-30T06:37Z"
+     "checked": "2026-12-07T06:38Z"
     }
    ]
   },
@@ -167,24 +167,24 @@
    "outputs": [
     {
      "date": "2026-01-01",
-     "title": "A Matlab code for analysis and topology optimization with Third Medium Contact",
-     "url": "https://orbit.dtu.dk/en/publications/a-matlab-code-for-analysis-and-topology-optimization-with-third-m/",
-     "text": "",
-     "kind": "output",
-     "source": "https://orbit.dtu.dk/en/organisations/nanophoton-center-for-nanophotonics/"
-    },
-    {
-     "date": "2026-01-01",
-     "title": "Automated Three-Dimensional Piezoresponse Force Microscopy for Polarization-Vector Mapping at the Nanoscale",
-     "url": "https://orbit.dtu.dk/en/publications/automated-three-dimensional-piezoresponse-force-microscopy-for-po/",
-     "text": "",
-     "kind": "output",
-     "source": "https://orbit.dtu.dk/en/organisations/nanophoton-center-for-nanophotonics/"
-    },
-    {
-     "date": "2026-01-01",
      "title": "Beyond the quantum regression theorem in variational polaron master equations: From Ohmic to super-Ohmic environments",
      "url": "https://orbit.dtu.dk/en/publications/beyond-the-quantum-regression-theorem-in-variational-polaron-mast/",
+     "text": "",
+     "kind": "output",
+     "source": "https://orbit.dtu.dk/en/organisations/nanophoton-center-for-nanophotonics/"
+    },
+    {
+     "date": "2026-01-01",
+     "title": "Broadband conversion of higher order LP0,m modes to Gaussian beams using silica binary phase plates",
+     "url": "https://orbit.dtu.dk/en/publications/broadband-conversion-of-higher-order-lp0m-modes-to-gaussian-beams/",
+     "text": "",
+     "kind": "output",
+     "source": "https://orbit.dtu.dk/en/organisations/nanophoton-center-for-nanophotonics/"
+    },
+    {
+     "date": "2026-01-01",
+     "title": "Broadband Parametric Amplification in AlGaAs-on-Insulator Nanowaveguides",
+     "url": "https://orbit.dtu.dk/en/publications/broadband-parametric-amplification-in-algaas-on-insulator-nanowav/",
      "text": "",
      "kind": "output",
      "source": "https://orbit.dtu.dk/en/organisations/nanophoton-center-for-nanophotonics/"
@@ -196,7 +196,7 @@
      "kind": "outputs",
      "ok": true,
      "n": 3,
-     "checked": "2026-11-30T06:37Z"
+     "checked": "2026-12-07T06:38Z"
     }
    ]
   },
@@ -237,7 +237,7 @@
      "kind": "outputs",
      "ok": true,
      "n": 3,
-     "checked": "2026-11-30T06:37Z"
+     "checked": "2026-12-07T06:38Z"
     }
    ]
   },
@@ -248,25 +248,25 @@
    "jobs": [],
    "outputs": [
     {
+     "date": "2026-01-01",
+     "title": "AlGaAs nanowires as a universal platform for GaAs, InGaAs, and InAs quantum dots",
+     "url": "https://orbit.dtu.dk/en/publications/algaas-nanowires-as-a-universal-platform-for-gaas-ingaas-and-inas/",
+     "text": "",
+     "kind": "output",
+     "source": "https://orbit.dtu.dk/en/organisations/quantum-networks/"
+    },
+    {
+     "date": "2026-01-01",
+     "title": "Crystal-phase quantum dots in AlGaAs nanowires",
+     "url": "https://orbit.dtu.dk/en/publications/crystal-phase-quantum-dots-in-algaas-nanowires/",
+     "text": "",
+     "kind": "output",
+     "source": "https://orbit.dtu.dk/en/organisations/quantum-networks/"
+    },
+    {
      "date": "2025-01-01",
      "title": "Nanowire quantum dots: from material design to quantum photonic technologies",
      "url": "https://orbit.dtu.dk/en/publications/nanowire-quantum-dots-from-material-design-to-quantum-photonic-te/",
-     "text": "",
-     "kind": "output",
-     "source": "https://orbit.dtu.dk/en/organisations/quantum-networks/"
-    },
-    {
-     "date": "2024-05-08",
-     "title": "Location Qubits in a Multiple-Quantum-Dot System",
-     "url": "https://orbit.dtu.dk/en/publications/location-qubits-in-a-multiple-quantum-dot-system/",
-     "text": "",
-     "kind": "output",
-     "source": "https://orbit.dtu.dk/en/organisations/quantum-networks/"
-    },
-    {
-     "date": "2024-01-01",
-     "title": "MBE growth and properties of III-V hybrid nanostrucres on silicon for quantum applications",
-     "url": "https://orbit.dtu.dk/en/publications/mbe-growth-and-properties-of-iii-v-hybrid-nanostrucres-on-silicon/",
      "text": "",
      "kind": "output",
      "source": "https://orbit.dtu.dk/en/organisations/quantum-networks/"
@@ -278,7 +278,7 @@
      "kind": "outputs",
      "ok": true,
      "n": 3,
-     "checked": "2026-11-30T06:37Z"
+     "checked": "2026-12-07T06:38Z"
     }
    ]
   },
@@ -319,7 +319,7 @@
      "kind": "outputs",
      "ok": true,
      "n": 3,
-     "checked": "2026-11-30T06:37Z"
+     "checked": "2026-12-07T06:38Z"
     }
    ]
   },
@@ -360,7 +360,7 @@
      "kind": "outputs",
      "ok": true,
      "n": 3,
-     "checked": "2026-11-30T06:37Z"
+     "checked": "2026-12-07T06:38Z"
     }
    ]
   },
@@ -508,14 +508,14 @@
      "kind": "outputs",
      "ok": true,
      "n": 3,
-     "checked": "2026-11-30T06:37Z"
+     "checked": "2026-12-07T06:38Z"
     },
     {
      "url": "https://nqcp.ku.dk/news/",
      "kind": "news",
      "ok": true,
      "n": 35,
-     "checked": "2026-11-30T06:37Z"
+     "checked": "2026-12-07T06:38Z"
     }
    ]
   },
@@ -634,13 +634,6 @@
      "url": "https://qmath.ku.dk/events/mcs-mp-seminar/mcs-mp-seminar-simon-larsson/",
      "text": "8 Dec. 2026, 15:15-16:00 Speaker: Simon Larson (Gothenburg)",
      "source": "https://qmath.ku.dk/events/"
-    },
-    {
-     "date": "2026-12-02",
-     "title": "QLunch: TBA",
-     "url": "https://qmath.ku.dk/events/quantum-lunch/quantum-lunch-2026/qlunch-tba/",
-     "text": "2 Dec. 2026, 12:00-13:00 Speaker: NN",
-     "source": "https://qmath.ku.dk/events/"
     }
    ],
    "grants": [
@@ -754,21 +747,21 @@
      "kind": "news",
      "ok": true,
      "n": 120,
-     "checked": "2026-11-30T06:37Z"
+     "checked": "2026-12-07T06:38Z"
     },
     {
      "url": "https://qmath.ku.dk/events/",
      "kind": "events",
      "ok": true,
-     "n": 5,
-     "checked": "2026-11-30T06:37Z"
+     "n": 4,
+     "checked": "2026-12-07T06:38Z"
     },
     {
      "url": "https://qmath.ku.dk/vacant-positions/",
      "kind": "jobs",
      "ok": true,
      "n": 2,
-     "checked": "2026-11-30T06:37Z"
+     "checked": "2026-12-07T06:38Z"
     }
    ]
   },
@@ -834,7 +827,7 @@
      "kind": "outputs",
      "ok": true,
      "n": 6,
-     "checked": "2026-11-30T06:37Z"
+     "checked": "2026-12-07T06:38Z"
     }
    ]
   },
@@ -900,7 +893,7 @@
      "kind": "outputs",
      "ok": true,
      "n": 6,
-     "checked": "2026-11-30T06:37Z"
+     "checked": "2026-12-07T06:38Z"
     }
    ]
   },
@@ -1059,14 +1052,14 @@
      "kind": "news",
      "ok": true,
      "n": 10,
-     "checked": "2026-11-30T06:37Z"
+     "checked": "2026-12-07T06:38Z"
     },
     {
      "url": "https://phys.au.dk/ccq/events",
      "kind": "events",
      "ok": true,
      "n": 10,
-     "checked": "2026-11-30T06:37Z"
+     "checked": "2026-12-07T06:38Z"
     }
    ]
   },
@@ -1082,7 +1075,7 @@
      "kind": "news",
      "ok": false,
      "error": "no items found",
-     "checked": "2026-11-30T06:37Z"
+     "checked": "2026-12-07T06:38Z"
     }
    ]
   },
@@ -1098,7 +1091,7 @@
      "kind": "news",
      "ok": false,
      "error": "no items found",
-     "checked": "2026-11-30T06:37Z"
+     "checked": "2026-12-07T06:38Z"
     }
    ]
   },
@@ -1114,7 +1107,7 @@
      "kind": "news",
      "ok": false,
      "error": "no items found",
-     "checked": "2026-11-30T06:37Z"
+     "checked": "2026-12-07T06:38Z"
     }
    ]
   },
@@ -1152,6 +1145,13 @@
   },
   "polima": {
    "news": [
+    {
+     "date": "2026-12-04",
+     "title": "New publication in Small Methods",
+     "url": "https://www.sdu.dk/en/forskning/polima/news/new-publication-in-small-methods",
+     "text": "04.12.2026 Controlling quantum dot emission under electron beams",
+     "source": "https://www.sdu.dk/en/forskning/polima/news"
+    },
     {
      "date": "2026-11-12",
      "title": "Sven Ebel PhD defense",
@@ -1227,13 +1227,6 @@
      "title": "Nonlocal and Nonlinear Plasmonics in Atomically Thin Heterostructures",
      "url": "https://www.sdu.dk/en/forskning/polima/news/nonlocal-and-nonlinear-plasmonics-in-atomically-thin-heterostructures",
      "text": "03.08.2026 A new theoretical study published in ACS Nano shows how interactions between electrically tunable graphene and phosphorene nanoribbons can be used to control and selectively enhance nonlinear optical processes",
-     "source": "https://www.sdu.dk/en/forskning/polima/news"
-    },
-    {
-     "date": "2026-07-09",
-     "title": "Master thesis defense",
-     "url": "https://www.sdu.dk/en/forskning/polima/news/master-thesis-defense",
-     "text": "09.07.2026 19 June, Viktor Damsgaard Skarby succefully defended his Master thesis",
      "source": "https://www.sdu.dk/en/forskning/polima/news"
     }
    ],
@@ -1332,20 +1325,28 @@
      "url": "https://www.sdu.dk/en/forskning/polima/news",
      "kind": "news",
      "ok": true,
-     "n": 111,
-     "checked": "2026-11-30T06:37Z"
+     "n": 112,
+     "checked": "2026-12-07T06:38Z"
     },
     {
      "url": "https://www.sdu.dk/en/forskning/polima/events",
      "kind": "events",
      "ok": false,
      "error": "no items found",
-     "checked": "2026-11-30T06:37Z"
+     "checked": "2026-12-07T06:38Z"
     }
    ]
   },
   "qm": {
    "news": [
+    {
+     "date": "2026-12-05",
+     "title": "Her er årets bedste danske bøger",
+     "url": "https://portal.findresearcher.sdu.dk/en/clippings/her-er-%C3%A5rets-bedste-danske-b%C3%B8ger-4/",
+     "text": "",
+     "kind": "press",
+     "source": "https://portal.findresearcher.sdu.dk/en/organisations/quantum-mathematics/"
+    },
     {
      "date": "2026-09-08",
      "title": "Kapløbet, ingen vil tabe",
@@ -1374,14 +1375,6 @@
      "date": "2026-09-02",
      "title": "SDU er i verdenselite med banebrydende forskning",
      "url": "https://portal.findresearcher.sdu.dk/en/clippings/sdu-er-i-verdenselite-med-banebrydende-forskning/",
-     "text": "",
-     "kind": "press",
-     "source": "https://portal.findresearcher.sdu.dk/en/organisations/quantum-mathematics/"
-    },
-    {
-     "date": "2026-08-29",
-     "title": "Med millioner i ryggen og verdens klogeste på holdet: Det her kan ende med at ændre hele verden",
-     "url": "https://portal.findresearcher.sdu.dk/en/clippings/med-millioner-i-ryggen-og-verdens-klogeste-p%C3%A5-holdet-det-her-kan-/",
      "text": "",
      "kind": "press",
      "source": "https://portal.findresearcher.sdu.dk/en/organisations/quantum-mathematics/"
@@ -1438,7 +1431,7 @@
      "kind": "outputs",
      "ok": true,
      "n": 10,
-     "checked": "2026-11-30T06:37Z"
+     "checked": "2026-12-07T06:38Z"
     }
    ]
   },
@@ -1514,17 +1507,17 @@
      "source": "https://portal.findresearcher.sdu.dk/en/organisations/sdu-nano-optics/"
     },
     {
-     "date": "2026-02-19",
-     "title": "Integrated multifunctional computational imaging platform using cascaded electrically tunable liquid crystal elements",
-     "url": "https://portal.findresearcher.sdu.dk/en/publications/integrated-multifunctional-computational-imaging-platform-using-c/",
+     "date": "2026-01-01",
+     "title": "Chip-integrated metasurface-enabled single-photon skyrmion sources",
+     "url": "https://portal.findresearcher.sdu.dk/en/publications/chip-integrated-metasurface-enabled-single-photon-skyrmion-source/",
      "text": "",
      "kind": "output",
      "source": "https://portal.findresearcher.sdu.dk/en/organisations/sdu-nano-optics/"
     },
     {
      "date": "2026-01-01",
-     "title": "Chip-integrated metasurface-enabled single-photon skyrmion sources",
-     "url": "https://portal.findresearcher.sdu.dk/en/publications/chip-integrated-metasurface-enabled-single-photon-skyrmion-source/",
+     "title": "Dynamic Spin-Decoupled Terahertz Metasurfaces via Graphene-Metal Asymmetric Coupling",
+     "url": "https://portal.findresearcher.sdu.dk/en/publications/dynamic-spin-decoupled-terahertz-metasurfaces-via-graphene-metal-/",
      "text": "",
      "kind": "output",
      "source": "https://portal.findresearcher.sdu.dk/en/organisations/sdu-nano-optics/"
@@ -1536,12 +1529,20 @@
      "kind": "outputs",
      "ok": true,
      "n": 10,
-     "checked": "2026-11-30T06:37Z"
+     "checked": "2026-12-07T06:38Z"
     }
    ]
   },
   "classique": {
    "news": [
+    {
+     "date": "2026-11-24",
+     "title": "Krigen i Ukraine stiller nye krav til militærets strømforsyning",
+     "url": "https://vbn.aau.dk/en/clippings/krigen-i-ukraine-stiller-nye-krav-til-milit%C3%A6rets-str%C3%B8mforsyning/",
+     "text": "",
+     "kind": "press",
+     "source": "https://vbn.aau.dk/en/organisations/classique-center-for-classical-communication-in-the-quantum-era/"
+    },
     {
      "date": "2026-11-19",
      "title": "Aalborg Universitet køber kvantecomputer til fremtidens ingeniører",
@@ -1554,14 +1555,6 @@
      "date": "2026-11-12",
      "title": "Klimaforandringer truer vores satellitforbindelser",
      "url": "https://vbn.aau.dk/en/clippings/klimaforandringer-truer-vores-satellitforbindelser-2/",
-     "text": "",
-     "kind": "press",
-     "source": "https://vbn.aau.dk/en/organisations/classique-center-for-classical-communication-in-the-quantum-era/"
-    },
-    {
-     "date": "2026-10-31",
-     "title": "Vi reagerer i slowmotion på AI-agenternes stormløb. Spørgsmålet er, hvordan vi holder mennesket i centrum",
-     "url": "https://vbn.aau.dk/en/clippings/vi-reagerer-i-slowmotion-p%C3%A5-ai-agenternes-storml%C3%B8b-sp%C3%B8rgsm%C3%A5let-er/",
      "text": "",
      "kind": "press",
      "source": "https://vbn.aau.dk/en/organisations/classique-center-for-classical-communication-in-the-quantum-era/"
@@ -1602,7 +1595,7 @@
      "kind": "outputs",
      "ok": true,
      "n": 6,
-     "checked": "2026-11-30T06:37Z"
+     "checked": "2026-12-07T06:38Z"
     }
    ]
   },
@@ -1655,8 +1648,8 @@
     },
     {
      "date": "2026-01-01",
-     "title": "Data-Selective Online Battery Identification Using Extended Time Regular Expressions",
-     "url": "https://vbn.aau.dk/en/publications/data-selective-online-battery-identification-using-extended-time-/",
+     "title": "Collective Node Classification through Neuro-Symbolic Integration",
+     "url": "https://vbn.aau.dk/en/publications/collective-node-classification-through-neuro-symbolic-integration/",
      "text": "",
      "kind": "output",
      "source": "https://vbn.aau.dk/en/organisations/quantum-systems-analysis-and-synthesis/"
@@ -1668,7 +1661,7 @@
      "kind": "outputs",
      "ok": true,
      "n": 6,
-     "checked": "2026-11-30T06:37Z"
+     "checked": "2026-12-07T06:38Z"
     }
    ]
   }
