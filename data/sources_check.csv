@@ -13,7 +13,7 @@ datacvr.virk.dk,https://datacvr.virk.dk/enhed/virksomhed/44661632,403,https://da
 di.ku.dk,http://di.ku.dk/english/research/machine-learning/,200,https://di.ku.dk/english/research/machine-learning/,public
 di.ku.dk,http://di.ku.dk/english/research/pltc/,200,https://di.ku.dk/english/research/pltc/,public
 diku.dk,http://diku.dk/,200,https://di.ku.dk/,public
-doi.org,https://doi.org/10.2759/8917117,429,https://op.europa.eu/web/eu-law-and-publications/publication-detail/-/publication/bbf03156-1684-11f0-b1a3-01aa75ed71a1/language-en,error
+doi.org,https://doi.org/10.2759/8917117,200,https://op.europa.eu/en/publication-detail/-/publication/bbf03156-1684-11f0-b1a3-01aa75ed71a1/language-en,public
 ece.au.dk,https://ece.au.dk/en,200,https://ece.au.dk/en,public
 electro.dtu.dk,https://electro.dtu.dk/,200,https://electro.dtu.dk/,public
 electro.dtu.dk,https://electro.dtu.dk/research/research-areas/communication-and-cyber-technology/coding-og-visual-communication,200,https://electro.dtu.dk/research/research-areas/communication-and-cyber-technology/coding-og-visual-communication,public
@@ -43,12 +43,12 @@ moduler.aau.dk,https://moduler.aau.dk/course/2026-2027/F-NAN-B6-5,200,https://mo
 mpe.au.dk,https://mpe.au.dk/en,200,https://mpe.au.dk/en,public
 nano.ku.dk,https://nano.ku.dk/english/about/,200,https://nano.ku.dk/english/about/,public
 nanophoton.dtu.dk,https://nanophoton.dtu.dk/,200,https://nanophoton.dtu.dk/,public
-nbi.ku.dk,http://nbi.ku.dk/Forskning/faststoffysik/,URLError,,error
-nbi.ku.dk,https://nbi.ku.dk/english/research/experimental-particle-physics/,URLError,,error
-nbi.ku.dk,http://nbi.ku.dk/Forskning/is_klima_geofysik/,URLError,,error
-nbia.nbi.ku.dk,https://nbia.nbi.ku.dk/,URLError,,error
+nbi.ku.dk,http://nbi.ku.dk/Forskning/faststoffysik/,200,https://nbi.ku.dk/Forskning/faststoffysik/,public
+nbi.ku.dk,https://nbi.ku.dk/english/research/experimental-particle-physics/,200,https://nbi.ku.dk/english/research/experimental-particle-physics/,public
+nbi.ku.dk,http://nbi.ku.dk/Forskning/is_klima_geofysik/,200,https://nbi.ku.dk/Forskning/is_klima_geofysik/,public
+nbia.nbi.ku.dk,https://nbia.nbi.ku.dk/,200,https://nbia.nbi.ku.dk/,public
 nqcp.ku.dk,https://nqcp.ku.dk/,200,https://nqcp.ku.dk/,public
-nqcp.ku.dk,https://nqcp.ku.dk/our-work/education-team,200,https://nqcp.ku.dk/our-work/education-team,public
+nqcp.ku.dk,https://nqcp.ku.dk/our-work/education-team,URLError,,error
 nqcp.ku.dk,https://nqcp.ku.dk/news/,200,https://nqcp.ku.dk/news/,public
 odin.sdu.dk,https://odin.sdu.dk/sitecore/index.php?a=fagbesk&id=186488&lang=en,200,https://odin.sdu.dk/sitecore/index.php?a=fagbesk&id=186488&lang=en,public
 odin.sdu.dk,https://odin.sdu.dk/sitecore/index.php?a=fagbesk&id=188652&lang=en,200,https://odin.sdu.dk/sitecore/index.php?a=fagbesk&id=188652&lang=en,public
@@ -64,7 +64,7 @@ orbit.dtu.dk,https://orbit.dtu.dk/en/persons/adnan-adil-ebrahim-hajomer/,200,htt
 orbit.dtu.dk,https://orbit.dtu.dk/en/persons/alexander-huck/,200,https://orbit.dtu.dk/en/persons/alexander-huck/,public
 phdcourses.dk,https://phdcourses.dk/Course/147858,200,https://phdcourses.dk/Course/147858,public
 phdcourses.dk,https://phdcourses.dk/Course/150049,200,https://phdcourses.dk/Course/150049,public
-phdcourses.dk,https://phdcourses.dk/Course/148446,200,https://phdcourses.dk/Course/148446,public
+phdcourses.dk,https://phdcourses.dk/Course/148446,200,https://phdcourses.dk/NotFound,public
 phys.au.dk,https://phys.au.dk/ccq,200,https://phys.au.dk/ccq,public
 phys.au.dk,http://phys.au.dk/isa,200,https://www.isa.au.dk/,public
 phys.au.dk,https://phys.au.dk/en/,200,https://phys.au.dk/en/,public
@@ -91,8 +91,8 @@ studerende.au.dk,https://studerende.au.dk/studier/fagportaler/fysik/undervisning
 studieordninger.aau.dk,https://studieordninger.aau.dk/2026/56/6483,200,https://studieordninger.aau.dk/2026/56/6483,public
 studieordninger.aau.dk,https://studieordninger.aau.dk/2026/56/6568,200,https://studieordninger.aau.dk/2026/56/6568,public
 studies.ku.dk,https://studies.ku.dk/masters/quantum-information-science/programme-structure/,200,https://www.ku.dk/studies/masters/quantum-information-science,public
-tidsskrift.dk,https://tidsskrift.dk/KVANT/article/download/167609/208571/374195,200,https://tidsskrift.dk/KVANT/article/download/167609/208571/374195,public
-uddannelsesstatistik.dk,https://uddannelsesstatistik.dk/gymnasiale-uddannelser/studenternes-eksamensresultater-fagkarakterer-samt-sociooekonomisk-reference/,200,https://security-check.stil.dk/NDBD/validate?config=GENERIC&data=A%2BTwKX8%2F%2FMEMy8B7wU40FfPneDfa5zwR%2B9rCiUkDabP8kpmrQyfrYkIizWbKerW1tfQPcJxyWI4kEgi%2F%2BELDx9BauOHF%2FPaGlU1EDNx%2BARYQFyQFaJO2yy%2BTVGXKcOfoVRpCe0m4V7ILE0nai%2FcWSstDvu28bqG2BAVbMOvtjsPlkeT%2BUUhkLpI7A7cn3Co%2Fn3oiXaKpehJn3q9CC%2F%2Fct2r9FUYnI8NwOGWIUOukD%2F9CNGb5J2RW2vC9pZrY16ZQiX7b5fKWEcp6NymKV%2FJnlLviQi57%2B%2Fk4Le8WCcxgPk6skTTtGplnB1HIE1hyl%2BIB9ygqaAeqZZBlscP0r8Yd3keTFfHmwFf%2FZS1ox%2FcNMnmw8v2MAAAAAQ%3D%3D,public
+tidsskrift.dk,https://tidsskrift.dk/KVANT/article/download/167609/208571/374195,URLError,,error
+uddannelsesstatistik.dk,https://uddannelsesstatistik.dk/gymnasiale-uddannelser/studenternes-eksamensresultater-fagkarakterer-samt-sociooekonomisk-reference/,200,https://security-check.stil.dk/NDBD/validate?config=GENERIC&data=rs4nTT9ImK3ntsh7wU40FfPneDfa53w059d8fTAFhV79wcChzypqSnyLuoKOhwupwIiAMK6o0BkYNL31eMlsjHpFFacXx5%2BpQU1ylEoj%2Fs1nPrDrY0ZN4WPnUo8h2TjUDj1nydGI7%2FF6lbSkLLLGHdAeBKRjAdPZDGjYJwoF%2BANRpjP%2BtRoX5Wb2cUqAflfisfpaZP4pmsjwSOetdBN%2FFYrFOxMOkKrgnZiaju4mQJlqd6QCiexcRqq%2BacrHos4tdWD0zpcQMbIqnsFaVLZiITBiQP6BkSQN7%2F%2F3imS7luiVvZJhXmp129gFfnCoSRFAFgz3BlD9jC61yYmcBlEFqJFo0EYQPyQAR%2BL1toVI6bmPva8l0wAAAAE%3D,public
 uvm.dk,https://uvm.dk/media/or1flalu/240807-vejledning-til-fysik-a-stx.pdf,200,https://uvm.dk/media/or1flalu/240807-vejledning-til-fysik-a-stx.pdf,public
 uvm.dk,https://uvm.dk/media/d0oatodf/240807-vejledning-til-fysik-a-htx.pdf,200,https://uvm.dk/media/d0oatodf/240807-vejledning-til-fysik-a-htx.pdf,public
 uvm.dk,https://uvm.dk/uddannelse-til-unge/gymnasiale-uddannelser/fag-og-laereplaner/stx-laereplaner/,200,https://uvm.dk/uddannelse-til-unge/gymnasiale-uddannelser/fag-og-laereplaner/stx-laereplaner/,public
@@ -122,9 +122,9 @@ www.healthtech.dtu.dk,https://www.healthtech.dtu.dk/,200,https://www.healthtech.
 www.healthtech.dtu.dk,https://www.healthtech.dtu.dk/research/research-sections/section-magnetic-resonance/group-mri-acquisition,200,https://www.healthtech.dtu.dk/research/research-sections/section-magnetic-resonance/group-mri-acquisition,public
 www.healthtech.dtu.dk,https://www.healthtech.dtu.dk/research/research-sections/section-magnetic-resonance,200,https://www.healthtech.dtu.dk/research/research-sections/section-magnetic-resonance,public
 www.ind.ku.dk,http://www.ind.ku.dk,200,https://www.ind.ku.dk/,public
-www.jobindex.dk,https://www.jobindex.dk/jobsoegning.rss?q=quantum,200,https://www.jobindex.dk/jobsoegning.rss?q=quantum,public
+www.jobindex.dk,https://www.jobindex.dk/jobsoegning.rss?q=quantum,429,https://www.jobindex.dk/jobsoegning.rss?q=quantum,error
 www.jobindex.dk,https://www.jobindex.dk/jobsoegning.rss?q=kvante,200,https://www.jobindex.dk/jobsoegning.rss?q=kvante,public
-www.jobindex.dk,https://www.jobindex.dk/jobsoegning.rss?q=qubit,200,https://www.jobindex.dk/jobsoegning.rss?q=qubit,public
+www.jobindex.dk,https://www.jobindex.dk/jobsoegning.rss?q=qubit,429,https://www.jobindex.dk/jobsoegning.rss?q=qubit,error
 www.kemi.dtu.dk,https://www.kemi.dtu.dk/english/,200,https://www.kemi.dtu.dk/english/,public
 www.kemi.dtu.dk,https://www.kemi.dtu.dk/english/research/inorganic-chemistry,200,https://www.kemi.dtu.dk/english/research/inorganic-chemistry,public
 www.kemi.dtu.dk,https://www.kemi.dtu.dk/english/research/organic-chemistry,200,https://www.kemi.dtu.dk/english/research/organic-chemistry,public
@@ -139,7 +139,7 @@ www.mp.aau.dk,http://www.mp.aau.dk,200,https://www.mp.aau.dk/,public
 www.nanolab.dtu.dk,https://www.nanolab.dtu.dk/research/biomic,200,https://www.nanolab.dtu.dk/research/biomic,public
 www.nanolab.dtu.dk,https://www.nanolab.dtu.dk/research/catalysis-and-operando-characterization,200,https://www.nanolab.dtu.dk/research/catalysis-and-operando-characterization,public
 www.nanolab.dtu.dk,https://www.nanolab.dtu.dk/research/hyperdimensional-electron-nanoscopy,200,https://www.nanolab.dtu.dk/research/hyperdimensional-electron-nanoscopy,public
-www.nbi.ku.dk,http://www.nbi.ku.dk/,URLError,,error
+www.nbi.ku.dk,http://www.nbi.ku.dk/,200,https://nbi.ku.dk/,public
 www.qmath.ku.dk,https://www.qmath.ku.dk/,200,https://qmath.ku.dk/,public
 www.quantummaterialsgroup.com,https://www.quantummaterialsgroup.com/,200,https://www.quantummaterialsgroup.com/,public
 www.quantummaterialsgroup.com,https://www.quantummaterialsgroup.com/highlights,200,https://www.quantummaterialsgroup.com/highlights,public
