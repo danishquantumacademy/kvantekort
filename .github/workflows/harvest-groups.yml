@@ -20,7 +20,11 @@ jobs:
         with:
           python-version: "3.12"
       - run: python scripts/harvest_research.py --groups
+        env:
+          OPENALEX_API_KEY: ${{ secrets.OPENALEX_API_KEY }}
       - run: python scripts/harvest_research.py --industry
+        env:
+          OPENALEX_API_KEY: ${{ secrets.OPENALEX_API_KEY }}
       - name: Commit
         run: |
           git config user.name "github-actions[bot]"

@@ -24,7 +24,10 @@ OUT = ROOT / "data/people/research_outputs"
 ROR = {"DTU": "04qtj9h94", "KU": "035b05819", "AU": "01aj84f44", "SDU": "03yrrjy16", "AAU": "04m5j1k67"}
 UA = {"User-Agent": "DQA-map/1.0 (+https://map.danishquantumacademy.dk)"}
 
+OA_KEY = os.environ.get("OPENALEX_API_KEY", "")  # OpenAlex requires a (free) API key since February 2026: repository secret OPENALEX_API_KEY
+
 def oa(url):
+    if OA_KEY: url += ("&" if "?" in url else "?") + "api_key=" + OA_KEY
     for attempt in range(8):
         try:
             with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=60) as r:
