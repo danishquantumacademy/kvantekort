@@ -2838,6 +2838,13 @@ Research group,KU,https://researchprofiles.ku.dk/en/persons/jpd817-jpd817/,Conde
 Research group,KU,https://researchprofiles.ku.dk/en/publications/adiabatic-non-abelian-braiding-of-imperfect-majorana-bound-states/,Condensed Matter: publication: Adiabatic non-Abelian braiding of imperfect Majorana bound states,data/groups/cmp.txt
 Research group,KU,https://researchprofiles.ku.dk/en/clippings/elegant-use-of-noise-for-quantum-computing/,Condensed Matter: press clipping: Elegant use of noise for quantum computing,data/groups/cmp.txt
 Research group,KU,https://researchprofiles.ku.dk/en/clippings/feedback-driven-quantum-stabilization-real-time-two-axis-control-/,Condensed Matter: press clipping: Feedback-Driven Quantum Stabilization: Real-Time Two-Axis Control of Spin Qubits,data/groups/cmp.txt
+Research group,KU,https://quantumforlife.ku.dk/,"Quantum for Life: own website (short quote, description read for DQA's own summary)",data/groups/groups.json
+Research group feed (weekly),KU,https://quantumforlife.ku.dk/news/,"Quantum for Life: news, read automatically every Monday",data/groups/feeds.json
+Research group feed (weekly),KU,https://quantumforlife.ku.dk/events/,"Quantum for Life: events, read automatically every Monday",data/groups/feeds.json
+Research group,KU,https://hqc2.github.io/,"HQC2: own website (short quote, description read for DQA's own summary)",data/groups/groups.json
+Research group,KU,https://researchprofiles.ku.dk/en/persons/stephan-p-a-sauer/,HQC2: research-portal organisation page,data/groups/groups.json
+Research group feed (weekly),KU,https://hqc2.github.io/news,"HQC2: news, read automatically every Monday",data/groups/feeds.json
+Research group,KU,https://researchprofiles.ku.dkhttps://orbit.dtu.dk/en/persons/theo-juncker-von-buchwald/,HQC2: member profile (Theo Juncker von Buchwald),data/groups/hqc2.txt
 Research group,AU,https://phys.au.dk/ccq,"CCQ: own website (short quote, description read for DQA's own summary)",data/groups/groups.json
 Research group,AU,https://pure.au.dk/portal/en/organisations/department-of-physics-and-astronomy-center-for-complex-quantum-sy/,CCQ: research-portal organisation page,data/groups/groups.json
 Research group,AU,https://international.au.dk/about/profile/vacant-positions,CCQ: university vacancies page (link target),data/groups/groups.json

@@ -456,6 +456,96 @@
    ]
   },
   {
+   "key": "q4l",
+   "institution": "KU",
+   "name": "Quantum for Life Centre",
+   "short": "Quantum for Life",
+   "unit": "Department of Mathematical Sciences, with the Niels Bohr Institute and the departments of Computer Science and Biology",
+   "kind": "Novo Nordisk Foundation centre",
+   "website": "https://quantumforlife.ku.dk/",
+   "portal": "https://researchprofiles.ku.dk/en/persons/matthias-christandl/",
+   "portal_base": "https://researchprofiles.ku.dk",
+   "teacher_units": [
+    "Quantum for Life"
+   ],
+   "quote": "develop strategies for the quantum simulation of biomolecules",
+   "summary": "An interdisciplinary centre at the University of Copenhagen, funded by the Novo Nordisk Foundation since 2021, that brings together quantum physics, mathematics, chemistry and data science. It develops quantum algorithms for simulating biomolecules, with the aim of studying biochemical processes such as how drug molecules bind, and builds an experimental quantum simulator of levitating atoms over a two-dimensional dielectric membrane. ETH Zurich is a partner.",
+   "themes": [
+    "Quantum algorithms for simulating molecules",
+    "Quantum simulation of biochemical processes",
+    "Analogue quantum simulator with atoms over a membrane",
+    "Quantum computing for the life sciences"
+   ],
+   "cfqt": [
+    "5.2",
+    "5.5",
+    "5.6",
+    "4.3"
+   ],
+   "centres": [
+    "Novo Nordisk Foundation centre",
+    "QMATH",
+    "Quantum Optics (NBI)"
+   ],
+   "jobs_url": "",
+   "feeds": [
+    {
+     "kind": "news",
+     "type": "generic_list",
+     "url": "https://quantumforlife.ku.dk/news/"
+    },
+    {
+     "kind": "events",
+     "type": "generic_list",
+     "url": "https://quantumforlife.ku.dk/events/"
+    }
+   ]
+  },
+  {
+   "key": "hqc2",
+   "institution": "KU",
+   "partners": [
+    "DTU",
+    "SDU"
+   ],
+   "name": "Hybrid Quantum Chemistry on Hybrid Quantum Computers – (HQC)²",
+   "short": "HQC2",
+   "unit": "Department of Chemistry (KU), with DTU Chemistry and the SDU Department of Physics, Chemistry and Pharmacy",
+   "kind": "Novo Nordisk Foundation research project (KU, DTU, SDU)",
+   "website": "https://hqc2.github.io/",
+   "portal": "https://researchprofiles.ku.dk/en/persons/stephan-p-a-sauer/",
+   "portal_base": "https://researchprofiles.ku.dk",
+   "teacher_units": [
+    "Sauer Group"
+   ],
+   "quote": "the transition of quantum chemistry molecular property predictions to the realm of quantum computing",
+   "summary": "A research project funded by the Novo Nordisk Foundation and led by Stephan P. A. Sauer (KU Chemistry) with Sonia Coriani (DTU Chemistry) and Jacob Kongsted (SDU). It develops quantum-chemistry methods and software that calculate molecular properties and spectra on noisy quantum computers and on hybrid quantum–classical machines, including variational algorithms, quantum linear response and error mitigation. Further funding comes from, among others, the DeiC National Quantum Algorithm Academy.",
+   "themes": [
+    "Quantum chemistry on NISQ quantum computers",
+    "Molecular properties and spectra (linear response)",
+    "Variational and hybrid quantum–classical algorithms",
+    "Error mitigation for quantum chemistry"
+   ],
+   "cfqt": [
+    "5.6",
+    "5.5",
+    "5.3",
+    "5.4"
+   ],
+   "centres": [
+    "Novo Nordisk Foundation",
+    "DeiC National Quantum Algorithm Academy"
+   ],
+   "jobs_url": "",
+   "feeds": [
+    {
+     "kind": "news",
+     "type": "generic_list",
+     "url": "https://hqc2.github.io/news"
+    }
+   ]
+  },
+  {
    "key": "ccq",
    "institution": "AU",
    "name": "Center for Complex Quantum Systems (CCQ)",

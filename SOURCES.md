@@ -189,7 +189,7 @@ The full list, one row per page, is in [`data/sources.csv`](data/sources.csv) (c
 
 | Site | Pages |
 |---|---:|
-| researchprofiles.ku.dk | 273 |
+| researchprofiles.ku.dk | 274 |
 | orbit.dtu.dk | 192 |
 | portal.findresearcher.sdu.dk | 132 |
 | vbn.aau.dk | 52 |
@@ -200,12 +200,15 @@ The full list, one row per page, is in [`data/sources.csv`](data/sources.csv) (c
 | chem.au.dk | 1 |
 | cs.au.dk | 1 |
 | employment.ku.dk | 1 |
+| hqc2.github.io | 1 |
 | international.au.dk | 1 |
 | math.au.dk | 1 |
 | nanophoton.dtu.dk | 1 |
 | nqcp.ku.dk | 1 |
 | physics.dtu.dk | 1 |
 | pure.au.dk | 1 |
+| quantumforlife.ku.dk | 1 |
+| researchprofiles.ku.dkhttps: | 1 |
 | www.classique.aau.dk | 1 |
 | www.dtu.dk | 1 |
 | www.quantummaterialsgroup.com | 1 |
@@ -220,8 +223,10 @@ The full list, one row per page, is in [`data/sources.csv`](data/sources.csv) (c
 | qmath.ku.dk | 3 |
 | researchprofiles.ku.dk | 3 |
 | portal.findresearcher.sdu.dk | 2 |
+| quantumforlife.ku.dk | 2 |
 | vbn.aau.dk | 2 |
 | www.sdu.dk | 2 |
+| hqc2.github.io | 1 |
 | nqcp.ku.dk | 1 |
 | physics.dtu.dk | 1 |
 | www.quantummaterialsgroup.com | 1 |
@@ -235,4 +240,4 @@ The workflow "Check sources" opened 153 pages (up to three per site) from a GitH
 
 
 
-Total: 3050 pages from 83 sites. All were publicly accessible without login when they were read (2–3 November 2026; group feeds weekly).
+Total: 3057 pages from 85 sites. All were publicly accessible without login when they were read (2–3 November 2026; group feeds weekly).

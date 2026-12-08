@@ -469,7 +469,7 @@ for g in gcfg["groups"]:
             pp = pmap.get((g["institution"], nkey(name)))
             gp = gprof.get((g["key"], name), {})
             path = path or gp.get("path", "")
-            members.append({"name": name, "role": role, "cat": member_cat(role), "url": (g["portal_base"] + path) if path else "", "about": gp.get("text", ""),
+            members.append({"name": name, "role": role, "cat": member_cat(role), "url": (path if path.startswith("http") else g["portal_base"] + path) if path else "", "about": gp.get("text", ""),
                             "project": re.sub(r"\s*\[.*?\]\s*$", "", proj), "project_years": "–".join(years[:2]), "project_period": per[1] if per else "",
                             "output": out_, "subs": pp.get("subs", []) if pp else [], "teacher": bool(pp)})
             ev, seen, evd = [], set(), []
@@ -796,7 +796,10 @@ for g in groups_out:
         if k in nid:  # member of two groups: one node, both groups
             nodes[nid[k]]["g2"].append(g["key"]); continue
         nid[k] = len(nodes)
-        nodes.append({"n": k, "g": g["key"], "g2": [], "i": g["institution"], "c": m["cat"], "r": m["role"], "u": m["url"]})
+        # home university: from the role ("(DTU Chemistry)"), or where the research-output harvest found the person ("@DTU")
+        hm = re.search(r"\((DTU|KU|AU|SDU|AAU)\b", m["role"])
+        ha = next((re.search(r"@(\w+)", r["path"]) for r in gres.get((g["key"], k), []) if r["kind"] == "A"), None)
+        nodes.append({"n": k, "g": g["key"], "g2": [], "i": hm[1] if hm else (ha[1] if ha else g["institution"]), "c": m["cat"], "r": m["role"], "u": m["url"]})
 works = {}  # normalised title -> {"t": title, "y": year, "u": url, "who": set of node ids}
 for f in sorted((ROOT / "data/groups/pubcheck").glob("*.json")):
     d = json.loads(f.read_text(encoding="utf-8"))

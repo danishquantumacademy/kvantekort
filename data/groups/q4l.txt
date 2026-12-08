@@ -1,0 +1,24 @@
+# Quantum for Life Centre (Novo Nordisk Foundation), University of Copenhagen: Department of Mathematical Sciences with the Niels Bohr Institute
+# and the departments of Computer Science and Biology. Members from quantumforlife.ku.dk/people (read 2026-12-08); former members and the
+# external principal investigator at ETH Zurich are left out. Names are written as on the other group pages where the person is also listed there.
+# Portal links from the KU research portal where already known from QMATH and Quantum Optics.
+P||Matthias Christandl||Professor, centre leader, principal investigator||/en/persons/matthias-christandl/||||
+P||Eugene Simon Polzik||Professor, principal investigator (KU NBI, Quantum Optics and Atomic Physics)||/en/persons/eugene-simon-polzik/||||
+P||Anders Krogh||Professor of Bioinformatics, principal investigator (KU Computer Science and Biology)||||||
+P||Albert Werner||Associate Professor, group leader||/en/persons/albert-h-werner/||||
+P||Daniel Stilck França||Associate Professor, group leader||/en/persons/daniel-stilck-fran%C3%A7a/||||
+P||Marek Miller||Assistant Professor, group leader||||||
+P||Jean-Baptiste Sylvain Béguin||Assistant Professor (KU NBI)||/en/persons/jean-baptiste-sylvain-b%C3%A9guin/||||
+P||Valentina Sora||Postdoc||||||
+P||Vjosa Blakaj||Postdoc||/en/persons/vjosa-blakaj/||||
+P||Thomas Fraser||Postdoc||||||
+P||Peter Hearnshaw||Postdoc||||||
+P||Jeong-Hoon Ju||Postdoc||||||
+P||Yifan Jia||Postdoc||||||
+P||Bhavik Kumar||PhD Student||||||
+P||Dylan Harley||PhD Student||||||
+P||Emil Tore Mærsk Pedersen||PhD Student||||||
+P||Jacob Thornfeldt Hansen||PhD Student||||||
+P||Pietro Maria Posta||PhD Student||||||
+P||Jakob Miller||PhD Student||||||
+P||Lise Steen Nielsen||Centre Administrator||||||

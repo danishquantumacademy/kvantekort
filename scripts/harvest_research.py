@@ -212,12 +212,17 @@ def harvest_groups():
                 rows += prev; continue
             if limited:
                 rows.append([name, "A", "", "", "", "RATE-LIMITED"]); continue
+            # home university: from the role, e.g. "Professor (DTU Chemistry)"; otherwise the group's university, then its partners
+            hm = re.search(r"\((DTU|KU|AU|SDU|AAU)\b", role)
+            insts = [hm[1]] if hm else [g["institution"], *g.get("partners", [])]
             try:
-                ids, outs = openalex_outputs(g["institution"], name)
+                for inst in insts:
+                    ids, outs = openalex_outputs(inst, name)
+                    if ids: break
             except RuntimeError:
                 limited = True; print("OpenAlex rate limit reached; the rest is left for the next run", flush=True)
                 rows.append([name, "A", "", "", "", "RATE-LIMITED"]); continue
-            rows.append([name, "A", "", "", "", " ".join(ids)])
+            rows.append([name, "A", "", "", "", " ".join(ids) + (f" @{inst}" if ids and inst != g["institution"] else "")])
             rows += [[name, "O", o["year"], o["type"], o["title"], o["url"]] for o in outs if o["year"] and int(o["year"]) >= FROM]
             print(g["key"], name, len(ids), "author records,", len(outs), "outputs", flush=True)
         with f_out.open("w", newline="", encoding="utf-8") as fh:

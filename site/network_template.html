@@ -88,12 +88,12 @@ td.n,th.n{text-align:right;font-family:var(--mono)}
   <!--SITENAV-->
   <header style="display:grid;gap:10px">
     <h1>How quantum researchers in Denmark work together</h1>
-    <p class="lede">Every researcher in the 23 quantum research groups is a dot, placed in their group and university. A line joins two researchers who have published together or where one is the other's PhD supervisor. Click a dot to see who that person works with.</p>
+    <p class="lede">Every researcher in the quantum research groups is a dot, placed in their group and university. A line joins two researchers who have published together or where one is the other's PhD supervisor. Click a dot to see who that person works with.</p>
     <details class="howto"><summary>How to read this page</summary><div class="hb">
       <p>The universities are drawn as circles next to their city (the dashed line points to the campus); inside each, the smaller circles are the research groups. Dots in the middle of a group have the most links.</p>
       <p><b>Links</b> come from public sources only: two researchers are linked when the same research output appears on both their university research profiles (newest outputs, read November 2026) or in both their OpenAlex records since 2021, or when DTU Orbit lists one as main supervisor of the other's PhD project. Outputs with more than 30 of the mapped researchers as authors are left out. Thicker lines mean more joint outputs.</p>
       <p>The map shows <b>links between groups</b> by default, which is where collaboration across the ecosystem shows. Switch to links between universities, or to all links, including those inside a group. A selected researcher always shows all their links.</p>
-      <p>The network is incomplete: only the members of the 23 groups are included, and outputs that are not on the profiles or in OpenAlex are missing. A missing line does not mean that two people do not work together.</p>
+      <p>The network is incomplete: only the members of the research groups are included, and outputs that are not on the profiles or in OpenAlex are missing. A missing line does not mean that two people do not work together.</p>
     </div></details>
   </header>
 
@@ -239,7 +239,7 @@ td.n,th.n{text-align:right;font-family:var(--mono)}
   document.getElementById('legend').append(...Object.values(U).map(u=>el('span',{},el('span',{class:'sw',style:'background:'+u.c}),u.name)),
     el('span',{},'—— joint research (dark lines cross universities)'),el('span',{},'- - - PhD supervision'));
   const linked=N.filter((n,i)=>nb[i].length).length;
-  const ST=[[N.length,'researchers in the 23 groups'],[linked,'with at least one link'],[L.length,'links between researchers'],[nGrp,'links between groups'],[nUni,'links between universities']];
+  const ST=[[N.length,'researchers in the '+D.groups.length+' groups'],[linked,'with at least one link'],[L.length,'links between researchers'],[nGrp,'links between groups'],[nUni,'links between universities']];
   document.getElementById('stats').append(...ST.map(([v,t])=>el('div',{class:'stat'},el('b',{},String(v)),el('span',{},t))));
   // tables
   const KU=Object.keys(U), um={};L.filter(crossU).forEach(l=>{const k=[N[l[0]].i,N[l[1]].i].sort().join('|');um[k]=um[k]||{p:0,o:0};um[k].p++;um[k].o+=l[2]});

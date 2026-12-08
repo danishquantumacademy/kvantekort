@@ -1,0 +1,23 @@
+# Hybrid Quantum Chemistry on Hybrid Quantum Computers, (HQC)², a Novo Nordisk Foundation research project led from the Department of Chemistry,
+# University of Copenhagen, with DTU Chemistry and the SDU Department of Physics, Chemistry and Pharmacy.
+# Members from hqc2.github.io/people (read 2026-12-08); former members, students below PhD level and the lecturer at the University of
+# Southampton are left out. The home university is given in brackets where a public page states it (KU Chemistry, DTU Orbit, SDU staff list);
+# for the others the research-output harvest looks for the person at KU, DTU and SDU.
+P||Stephan P. A. Sauer||Professor, principal investigator (KU Chemistry)||/en/persons/stephan-p-a-sauer/||||
+P||Sonia Coriani||Professor, principal investigator (DTU Chemistry)||||||
+P||Jacob Kongsted||Professor, principal investigator (SDU Chemistry)||||||
+P||Phillip W. K. Jensen||Assistant Professor (KU Chemistry)||||||
+P||Peter Reinholdt||Assistant Professor (SDU Chemistry)||||||
+P||Erik Kjellgren||Assistant Professor (SDU Chemistry)||||||
+P||Ernst Dennis Larrson||Postdoc||||||
+P||Anurag Singh||Postdoc||||||
+P||Emanuele Rossi||Postdoc||||||
+P||Dipanjali Halder||Postdoc||||||
+P||Renato Olarte Hernández||Postdoc||||||
+P||Frederik Kamper Jørgensen||Postdoc||||||
+P||Theo Juncker von Buchwald||PhD Student (DTU Chemistry)||https://orbit.dtu.dk/en/persons/theo-juncker-von-buchwald/||||
+P||Pernille Volsgaard Christensen||PhD Student (KU Chemistry)||||||
+P||Juliane Holst Fuglsbjerg||PhD Student||||||
+P||Oskar Graulund Lentz Rasmussen||PhD Student||||||
+P||Anna Thorn Ekstrøm||PhD Student||||||
+P||Annika Weisberg Eenholt||PhD Student||||||
