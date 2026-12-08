@@ -49,3 +49,4 @@
 45748472|QVersion ApS|2025-07-14|8000 Aarhus C||Normal
 32283470|VACPRO ApS|2009-06-24|8000 Aarhus C||Normal
 46083229|VESCENT TECHNOLOGIES ApS|2025-12-03|1260 København K||Normal
+26284066|IBSEN PHOTONICS A/S|2001-10-12|3520 Farum|267000 Fremstilling af optiske instrumenter, magnetiske og optiske medier og fotografisk udstyr|Normal

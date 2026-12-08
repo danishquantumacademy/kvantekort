@@ -14,6 +14,7 @@
 # Added 12 November 2026 from a colleague's list of quantum companies in Denmark (not on the Ecosystem Map's list view):
 #   each checked on public pages (company or university news, job ads) and in CVR; map category chosen by Danish Quantum Academy.
 #   Suppliers and service partners that sell or service enabling equipment without developing it: B2 in the technology area.
+# Added 8 December 2026: Ibsen Photonics (quantum page on ibsen.com; CVR via firmaapi.dk / Proff, source CVR/Virk).
 # name|map category|application areas (map)|role|summary|city|cvr|subs|I|II|III|spinout
 55 North|Funding Agencies and Investors||investor|Quantum-focused venture fund investing from seed to series B across the quantum stack.|Frederiksberg||8.1;8.2|||B1|
 Agency for Higher Education and Science|Government||government|Supports research and innovation; involved in the International Quantum Hub, an international quantum summer school and a quantum house.|Copenhagen||||||
@@ -102,3 +103,4 @@ Phanofi ApS|Quantum Hardware Suppliers|Quantum Communications Systems|communicat
 QVersion ApS|Enabling Technology Suppliers||enabling technology|Aarhus University spin-out: compact mid-infrared laser systems on nonlinear integrated photonic chips for gas sensing.|Aarhus|45748472|3.3||C2||Department of Electrical and Computer Engineering, Aarhus University
 VACPRO ApS|Enabling Technology Suppliers||enabling technology|Sales and service of vacuum equipment and glove boxes for research and industry.|Aarhus|32283470|3.1||B2||
 Vescent Technologies ApS|Enabling Technology Suppliers||enabling technology|Danish subsidiary (2025) of the US company Vescent: lasers, frequency combs and laser-control electronics for atomic clocks, quantum sensing and computing.|Copenhagen|46083229|3.3;3.4;6.6||C2||
+Ibsen Photonics A/S|Enabling Technology Suppliers||enabling technology|Fused-silica transmission diffraction gratings and grating-based spectrometers; offers gratings for quantum computing, communication and sensing (pulse shaping, wavelength separation).|Farum|26284066|3.3;4.4||C1||

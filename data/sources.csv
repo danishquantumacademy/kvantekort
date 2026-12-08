@@ -2332,6 +2332,7 @@ Industry,,https://datacvr.virk.dk/enhed/virksomhed/43590324,"CVR: Phanofi ApS (s
 Industry,,https://datacvr.virk.dk/enhed/virksomhed/45748472,"CVR: QVersion ApS (start date, place, industry code)",data/industry/cvr.txt
 Industry,,https://datacvr.virk.dk/enhed/virksomhed/32283470,"CVR: VACPRO ApS (start date, place, industry code)",data/industry/cvr.txt
 Industry,,https://datacvr.virk.dk/enhed/virksomhed/46083229,"CVR: VESCENT TECHNOLOGIES ApS (start date, place, industry code)",data/industry/cvr.txt
+Industry,,https://datacvr.virk.dk/enhed/virksomhed/26284066,"CVR: IBSEN PHOTONICS A/S (start date, place, industry code)",data/industry/cvr.txt
 Industry,,https://www.jobindex.dk/jobsoegning.rss?q=quantum,"Job ads, read every Monday",data/industry/jobs.json
 Industry,,https://www.jobindex.dk/jobsoegning.rss?q=kvante,"Job ads, read every Monday",data/industry/jobs.json
 Industry,,https://www.jobindex.dk/jobsoegning.rss?q=qubit,"Job ads, read every Monday",data/industry/jobs.json
