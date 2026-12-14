@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T06:38Z",
+ "generated": "2026-12-14T22:52Z",
  "groups": {
   "qpit": {
    "news": [
@@ -148,14 +148,14 @@
      "kind": "events",
      "ok": false,
      "error": "no items found",
-     "checked": "2026-12-07T06:38Z"
+     "checked": "2026-12-14T22:52Z"
     },
     {
      "url": "https://orbit.dtu.dk/en/organisations/quantum-physics-and-information-technology/",
      "kind": "outputs",
-     "ok": true,
-     "n": 6,
-     "checked": "2026-12-07T06:38Z"
+     "ok": false,
+     "error": "HTTP Error 403: Forbidden",
+     "checked": "2026-12-14T22:52Z"
     }
    ]
   },
@@ -194,9 +194,9 @@
     {
      "url": "https://orbit.dtu.dk/en/organisations/nanophoton-center-for-nanophotonics/",
      "kind": "outputs",
-     "ok": true,
-     "n": 3,
-     "checked": "2026-12-07T06:38Z"
+     "ok": false,
+     "error": "HTTP Error 403: Forbidden",
+     "checked": "2026-12-14T22:52Z"
     }
    ]
   },
@@ -235,9 +235,9 @@
     {
      "url": "https://orbit.dtu.dk/en/organisations/quantum-light-sources-2/",
      "kind": "outputs",
-     "ok": true,
-     "n": 3,
-     "checked": "2026-12-07T06:38Z"
+     "ok": false,
+     "error": "HTTP Error 403: Forbidden",
+     "checked": "2026-12-14T22:52Z"
     }
    ]
   },
@@ -276,9 +276,9 @@
     {
      "url": "https://orbit.dtu.dk/en/organisations/quantum-networks/",
      "kind": "outputs",
-     "ok": true,
-     "n": 3,
-     "checked": "2026-12-07T06:38Z"
+     "ok": false,
+     "error": "HTTP Error 403: Forbidden",
+     "checked": "2026-12-14T22:52Z"
     }
    ]
   },
@@ -317,9 +317,9 @@
     {
      "url": "https://orbit.dtu.dk/en/organisations/quantum-communication-systems/",
      "kind": "outputs",
-     "ok": true,
-     "n": 3,
-     "checked": "2026-12-07T06:38Z"
+     "ok": false,
+     "error": "HTTP Error 403: Forbidden",
+     "checked": "2026-12-14T22:52Z"
     }
    ]
   },
@@ -358,9 +358,9 @@
     {
      "url": "https://orbit.dtu.dk/en/organisations/magnetic-resonance-by-optics/",
      "kind": "outputs",
-     "ok": true,
-     "n": 3,
-     "checked": "2026-12-07T06:38Z"
+     "ok": false,
+     "error": "HTTP Error 403: Forbidden",
+     "checked": "2026-12-14T22:52Z"
     }
    ]
   },
@@ -506,16 +506,16 @@
     {
      "url": "https://researchprofiles.ku.dk/en/organisations/nqcp/",
      "kind": "outputs",
-     "ok": true,
-     "n": 3,
-     "checked": "2026-12-07T06:38Z"
+     "ok": false,
+     "error": "HTTP Error 403: Forbidden",
+     "checked": "2026-12-14T22:52Z"
     },
     {
      "url": "https://nqcp.ku.dk/news/",
      "kind": "news",
-     "ok": true,
-     "n": 35,
-     "checked": "2026-12-07T06:38Z"
+     "ok": false,
+     "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>",
+     "checked": "2026-12-14T22:52Z"
     }
    ]
   },
@@ -619,20 +619,6 @@
      "title": "Kursus: Kvantecomputerens matematik (III)",
      "url": "https://qmath.ku.dk/events/kursus-kvantecomputerens-matematik-iii/",
      "text": "13 Jan. 2027 Efteruddannelse for gymnasielærere, september 2026 og januar 2027. Dag 3 ud af 3.",
-     "source": "https://qmath.ku.dk/events/"
-    },
-    {
-     "date": "2026-12-09",
-     "title": "QLunch: Johannes Agerskov",
-     "url": "https://qmath.ku.dk/events/quantum-lunch/quantum-lunch-2026/qlunch-johannes-agerskov/",
-     "text": "9 Dec. 2026, 12:00-13:00 Speaker: Johannes Agerskov",
-     "source": "https://qmath.ku.dk/events/"
-    },
-    {
-     "date": "2026-12-08",
-     "title": "MCS-MP Seminar: Simon Larson",
-     "url": "https://qmath.ku.dk/events/mcs-mp-seminar/mcs-mp-seminar-simon-larsson/",
-     "text": "8 Dec. 2026, 15:15-16:00 Speaker: Simon Larson (Gothenburg)",
      "source": "https://qmath.ku.dk/events/"
     }
    ],
@@ -747,21 +733,21 @@
      "kind": "news",
      "ok": true,
      "n": 120,
-     "checked": "2026-12-07T06:38Z"
+     "checked": "2026-12-14T22:52Z"
     },
     {
      "url": "https://qmath.ku.dk/events/",
      "kind": "events",
      "ok": true,
-     "n": 4,
-     "checked": "2026-12-07T06:38Z"
+     "n": 2,
+     "checked": "2026-12-14T22:52Z"
     },
     {
      "url": "https://qmath.ku.dk/vacant-positions/",
      "kind": "jobs",
      "ok": true,
      "n": 2,
-     "checked": "2026-12-07T06:38Z"
+     "checked": "2026-12-14T22:52Z"
     }
    ]
   },
@@ -825,9 +811,9 @@
     {
      "url": "https://researchprofiles.ku.dk/en/organisations/kvanteoptik-og-fotonik/",
      "kind": "outputs",
-     "ok": true,
-     "n": 6,
-     "checked": "2026-12-07T06:38Z"
+     "ok": false,
+     "error": "HTTP Error 403: Forbidden",
+     "checked": "2026-12-14T22:52Z"
     }
    ]
   },
@@ -891,9 +877,149 @@
     {
      "url": "https://researchprofiles.ku.dk/en/organisations/faststoffysik/",
      "kind": "outputs",
+     "ok": false,
+     "error": "HTTP Error 403: Forbidden",
+     "checked": "2026-12-14T22:52Z"
+    }
+   ]
+  },
+  "q4l": {
+   "news": [
+    {
+     "date": "2026-03-03",
+     "title": "Marek Miller, Assistant Professor",
+     "url": "https://www.math.ku.dk/english/news/new-names/marek-miller-assistant-professor/",
+     "text": "Newly employed 2026.03.03 Marek was employed as an assistant professor at the department’s section for Analysis & Quantum on …",
+     "source": "https://quantumforlife.ku.dk/news/"
+    },
+    {
+     "date": "2025-10-10",
+     "title": "Jakob Miller, PhD student",
+     "url": "https://www.math.ku.dk/english/news/new-names/jakob-miller-phd-student/",
+     "text": "Newly employed 2025.10.10 Jakob Miller is employed as a PhD student from 15 October 2025 in the Analysis & Quantum Section an…",
+     "source": "https://quantumforlife.ku.dk/news/"
+    },
+    {
+     "date": "2025-09-15",
+     "title": "Albert Werner, Associate Professor",
+     "url": "https://www.math.ku.dk/english/news/new-names/albert-werner-associate-professor/",
+     "text": "Promotion 2025.09.15 The dean has promoted Albert Werner to Associate Professor on the promotion programme.",
+     "source": "https://quantumforlife.ku.dk/news/"
+    },
+    {
+     "date": "2025-01-31",
+     "title": "Lifelong learning in quantum science",
+     "url": "https://www.math.ku.dk/english/news/lifelong-learning-in-quantum-science/",
+     "text": "Education project 2025.01.31 The Department of Mathematical Sciences and the Niels Bohr Institute have teamed up with DTU to…",
+     "source": "https://quantumforlife.ku.dk/news/"
+    },
+    {
+     "date": "2024-10-03",
+     "title": "Quantum researchers come up with a recipe that could accelerate drug development",
+     "url": "https://www.math.ku.dk/english/news/accelerate-drug-development/",
+     "text": "quantum 2024.10.03 University of Copenhagen mathematicians have developed a recipe for upgrading quantum computers to…",
+     "source": "https://quantumforlife.ku.dk/news/"
+    },
+    {
+     "date": "2024-09-24",
+     "title": "Daniel Stilck França, associate professor",
+     "url": "https://www.math.ku.dk/english/news/new-names/daniel-stilck-franca-associate-professor/",
+     "text": "Newly employed 2024.09.24 Daniel joined the Quantum for Life Centre as associate professor on September 1st funded by the…",
+     "source": "https://quantumforlife.ku.dk/news/"
+    },
+    {
+     "date": "2024-09-18",
+     "title": "Matthias Christandl appointed Turing Chair",
+     "url": "https://www.math.ku.dk/english/news/matthias-christandl-appointed-turing-chair/",
+     "text": "Appointment 2024.09.18 Professor Matthias Christandl has been appointed the “2024 Turing Chair” at the Dutch research…",
+     "source": "https://quantumforlife.ku.dk/news/"
+    }
+   ],
+   "events": [
+    {
+     "date": "2026-05-08",
+     "title": "Talk by Samir Bhatt: Neural optimal transport",
+     "url": "https://quantumforlife.ku.dk/events/samir-bhatt-neural-optimal-transport/",
+     "text": "8 May 2026, 15:00-16:00 Join us for a talk by Samir Bhatt, Professor of Machine Learning and Public Health at the Universit…",
+     "source": "https://quantumforlife.ku.dk/events/"
+    },
+    {
+     "date": "2025-11-14",
+     "title": "Incremental Treatments of the Full Configuration Interaction Problem",
+     "url": "https://quantumforlife.ku.dk/events/incremental-treatments-of-the-full-configuration-interaction-problem/",
+     "text": "14 Nov. 2025, 14:00-15:00 Join us for a talk by Associate Professor Janus Juul Eriksen (Technical University of Denmark).",
+     "source": "https://quantumforlife.ku.dk/events/"
+    },
+    {
+     "date": "2025-09-19",
+     "title": "How AI and machine learning is reshaping drug discovery in Novo Nordisk",
+     "url": "https://quantumforlife.ku.dk/events/talk-by-jesper-ferkinghoff-borg/",
+     "text": "19 Sept. 2025, 14:00-15:00 Talk by Jesper Ferkinghoff-Borg",
+     "source": "https://quantumforlife.ku.dk/events/"
+    },
+    {
+     "date": "2025-05-16",
+     "title": "Full-State Vector Simulation of Quantum Time Evolution at Scale",
+     "url": "https://quantumforlife.ku.dk/events/full-state-vector-simulation-of-quantum-time-evolution-at-scale/",
+     "text": "16 May 2025, 14:00-15:00 Speaker: Marek Miller",
+     "source": "https://quantumforlife.ku.dk/events/"
+    }
+   ],
+   "grants": [
+    {
+     "date": "2025-09-11",
+     "title": "Laura Mančinska awarded the silver medal from the Royal Academy",
+     "url": "https://www.math.ku.dk/english/news/laura-maninska-awarded-the-silver-medal-from-the-royal-academy/",
+     "text": "Silver Medal 2025.09.11 Laura is an associate professor at the Department of Mathematical Sciences' research centre, QMATH,…",
+     "source": "https://quantumforlife.ku.dk/news/"
+    },
+    {
+     "date": "2025-05-28",
+     "title": "ERC Starting Grant to Daniel Stilck França",
+     "url": "https://www.math.ku.dk/english/news/erc-starting-grant-to-daniel-stilck-frana/",
+     "text": "Research funding 2025.05.28 Daniel brings a grant from the European Research Council to Copenhagen to tackle noise in quantum…",
+     "source": "https://quantumforlife.ku.dk/news/"
+    },
+    {
+     "date": "2025-02-19",
+     "title": "Marie Curie grants to David Jekel and Harold Nieuwboer",
+     "url": "https://www.math.ku.dk/english/news/marie-curie-grants-to-david-jekel-and-harold-nieuwboer/",
+     "text": "Grants 2025.02.19 David Jekel from the USA and Harold Nieuwboer from the Netherlands have won the competitive Europea…",
+     "source": "https://quantumforlife.ku.dk/news/"
+    }
+   ],
+   "jobs": [],
+   "outputs": [],
+   "sources": [
+    {
+     "url": "https://quantumforlife.ku.dk/news/",
+     "kind": "news",
      "ok": true,
-     "n": 6,
-     "checked": "2026-12-07T06:38Z"
+     "n": 10,
+     "checked": "2026-12-14T22:52Z"
+    },
+    {
+     "url": "https://quantumforlife.ku.dk/events/",
+     "kind": "events",
+     "ok": true,
+     "n": 4,
+     "checked": "2026-12-14T22:52Z"
+    }
+   ]
+  },
+  "hqc2": {
+   "news": [],
+   "events": [],
+   "grants": [],
+   "jobs": [],
+   "outputs": [],
+   "sources": [
+    {
+     "url": "https://hqc2.github.io/news",
+     "kind": "news",
+     "ok": false,
+     "error": "no items found",
+     "checked": "2026-12-14T22:52Z"
     }
    ]
   },
@@ -1052,14 +1178,14 @@
      "kind": "news",
      "ok": true,
      "n": 10,
-     "checked": "2026-12-07T06:38Z"
+     "checked": "2026-12-14T22:52Z"
     },
     {
      "url": "https://phys.au.dk/ccq/events",
      "kind": "events",
      "ok": true,
      "n": 10,
-     "checked": "2026-12-07T06:38Z"
+     "checked": "2026-12-14T22:52Z"
     }
    ]
   },
@@ -1075,7 +1201,7 @@
      "kind": "news",
      "ok": false,
      "error": "no items found",
-     "checked": "2026-12-07T06:38Z"
+     "checked": "2026-12-14T22:52Z"
     }
    ]
   },
@@ -1091,7 +1217,7 @@
      "kind": "news",
      "ok": false,
      "error": "no items found",
-     "checked": "2026-12-07T06:38Z"
+     "checked": "2026-12-14T22:52Z"
     }
    ]
   },
@@ -1107,7 +1233,7 @@
      "kind": "news",
      "ok": false,
      "error": "no items found",
-     "checked": "2026-12-07T06:38Z"
+     "checked": "2026-12-14T22:52Z"
     }
    ]
   },
@@ -1326,14 +1452,14 @@
      "kind": "news",
      "ok": true,
      "n": 112,
-     "checked": "2026-12-07T06:38Z"
+     "checked": "2026-12-14T22:52Z"
     },
     {
      "url": "https://www.sdu.dk/en/forskning/polima/events",
      "kind": "events",
      "ok": false,
      "error": "no items found",
-     "checked": "2026-12-07T06:38Z"
+     "checked": "2026-12-14T22:52Z"
     }
    ]
   },
@@ -1429,9 +1555,9 @@
     {
      "url": "https://portal.findresearcher.sdu.dk/en/organisations/quantum-mathematics/",
      "kind": "outputs",
-     "ok": true,
-     "n": 10,
-     "checked": "2026-12-07T06:38Z"
+     "ok": false,
+     "error": "HTTP Error 403: Forbidden",
+     "checked": "2026-12-14T22:52Z"
     }
    ]
   },
@@ -1527,9 +1653,9 @@
     {
      "url": "https://portal.findresearcher.sdu.dk/en/organisations/sdu-nano-optics/",
      "kind": "outputs",
-     "ok": true,
-     "n": 10,
-     "checked": "2026-12-07T06:38Z"
+     "ok": false,
+     "error": "HTTP Error 403: Forbidden",
+     "checked": "2026-12-14T22:52Z"
     }
    ]
   },
@@ -1593,9 +1719,9 @@
     {
      "url": "https://vbn.aau.dk/en/organisations/classique-center-for-classical-communication-in-the-quantum-era/",
      "kind": "outputs",
-     "ok": true,
-     "n": 6,
-     "checked": "2026-12-07T06:38Z"
+     "ok": false,
+     "error": "HTTP Error 403: Forbidden",
+     "checked": "2026-12-14T22:52Z"
     }
    ]
   },
@@ -1659,9 +1785,9 @@
     {
      "url": "https://vbn.aau.dk/en/organisations/quantum-systems-analysis-and-synthesis/",
      "kind": "outputs",
-     "ok": true,
-     "n": 6,
-     "checked": "2026-12-07T06:38Z"
+     "ok": false,
+     "error": "HTTP Error 403: Forbidden",
+     "checked": "2026-12-14T22:52Z"
     }
    ]
   }

@@ -1,22 +1,24 @@
 {
  "sources": {
   "https://nbi.ku.dk/english/kalender/?get_rss=1": {
-   "status": "not reachable (TimeoutError)",
-   "tried": "2026-12-07"
+   "status": "read",
+   "read": "2026-12-14",
+   "events": 0,
+   "kept": 0
   },
   "https://nbi.ku.dk/kalender/?get_rss=1": {
    "status": "not reachable (HTTPError)",
-   "tried": "2026-12-07"
+   "tried": "2026-12-14"
   },
   "https://phys.au.dk/aktuelt/arrangementer": {
    "status": "read",
-   "read": "2026-12-07",
-   "events": 2,
+   "read": "2026-12-14",
+   "events": 1,
    "kept": 0
   },
   "https://phys.au.dk/en/news/events": {
    "status": "read",
-   "read": "2026-12-07",
+   "read": "2026-12-14",
    "events": 1,
    "kept": 0
   }
