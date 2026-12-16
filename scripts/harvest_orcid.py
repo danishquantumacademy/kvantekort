@@ -1,20 +1,23 @@
 #!/usr/bin/env python3
 """ORCID for the members of the research groups.
 
-1. Reads each member's university research profile (Pure: DTU Orbit, KU, AU, SDU, AAU) with a real browser and notes the
-   ORCID iD when the researcher has put it on the profile. Only an iD on the profile counts: then the researcher has made
-   the link between the two, so nothing is guessed from names.
-2. Reads the public works of those ORCID records since 2021 from the ORCID public API (pub.orcid.org, no login needed;
-   only works the researcher has made visible to everyone are returned).
+1. The ORCID iD each member has put on their university research profile (Pure: DTU Orbit, KU, AU, SDU, AAU). Only an iD
+   on the profile counts: then the researcher has made the link, so nothing is guessed from names. The iDs are read
+   together with the profiles' research output in the publication-check harvest (scrapers/pubcheck_browser.js, run in
+   a normal browser, because the portals show a bot check to automated browsers) and stored in
+   data/groups/pubcheck/<key>_raw.txt; --profiles collects them per member.
+2. The public works of those ORCID records since 2021 from the ORCID public API (pub.orcid.org, no login needed; only
+   works the researcher has made visible to everyone are returned): --works, run monthly in GitHub Actions.
 
-Runs in GitHub Actions (workflow "Harvest ORCID"). Output:
+Output:
   data/groups/orcid/profiles.tsv   group, member, university, profile address, ORCID iD, status, date read
-                                   status: orcid (iD on the profile), none (profile without iD), no-profile (no profile found)
+                                   status: orcid (iD on the profile), none (profile without iD), no-profile (no university
+                                   profile found), not-read (the group's profiles have not been read yet)
   data/groups/orcid/works.tsv      ORCID iD, year, type, title, address (DOI or ORCID record)
 AU profile addresses can contain e-mail addresses, so they are not stored.
 Usage: python scripts/harvest_orcid.py [--profiles] [--works]   (both when no option is given)
 """
-import asyncio, csv, datetime as dt, json, os, pathlib, re, sys, time, unicodedata, urllib.parse, urllib.request
+import csv, datetime as dt, json, os, pathlib, re, sys, time, unicodedata, urllib.parse, urllib.request
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 OUT = ROOT / "data/groups/orcid"
@@ -63,71 +66,35 @@ def members():
     return out
 
 
-async def goto(page, url):
-    for attempt in range(3):
-        try:
-            r = await page.goto(url, wait_until="load", timeout=60000)
-            for _ in range(20):  # wait out a bot check ("Just a moment")
-                if not re.search(r"moment|øjeblik|attention", await page.title(), re.I): break
-                await page.wait_for_timeout(1500)
-            await page.wait_for_timeout(800)
-            return r.status if r else 0
-        except Exception as e:  # noqa: BLE001
-            print("  retry", url, type(e).__name__, flush=True); await page.wait_for_timeout(3000)
-    return 0
-
-
-async def orcid_on(page):
-    """The ORCID iD on a profile page: a link to orcid.org, or the iD written next to the word ORCID."""
-    hrefs = await page.eval_on_selector_all("a[href*='orcid']", "as => as.map(a => a.href + ' ' + a.innerText)")
-    for h in hrefs:
-        m = ORCID_RX.search(h)
-        if m: return m[1]
-    html = await page.content()
-    m = re.search(r"orcid[^<>]{0,80}?(\d{4}-\d{4}-\d{4}-\d{3}[\dX])", html, re.I | re.S) or re.search(r"orcid\.org/(\d{4}-\d{4}-\d{4}-\d{3}[\dX])", html)
-    if m: return m[1]
-    if os.environ.get("DEBUG"):
-        i = html.lower().find("orcid")
-        print("  DEBUG", await page.title(), len(html), repr(html[max(0, i - 300):i + 300]) if i >= 0 else "no 'orcid' in page", flush=True)
-    return ""
-
-
-async def find_profile(page, inst, name):
-    """Search the portal for the name; the first person whose name matches."""
-    await goto(page, f"{BASE[inst]}/en/persons/?search={urllib.parse.quote(chr(34) + name + chr(34))}")
-    links = await page.eval_on_selector_all("a[href*='/persons/']", "as => as.map(a => [a.href, a.innerText.trim()])")
-    for href, txt in links:
-        if re.search(r"/persons/[^/?#]+/?$", href) and txt and same_person(name, txt.split("\n")[0]):
-            return href
-    return ""
-
-
-async def profiles():
-    from playwright.async_api import async_playwright
-    rows, today = [], dt.date.today().isoformat()
-    todo = members()
-    if LIMIT: todo = todo[:LIMIT]
-    async with async_playwright() as p:
-        b = await p.chromium.launch()
-        page = await b.new_page(user_agent="Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0 Safari/537.36 DQA-map")
-        for key, name, insts, url in todo:
-            inst, orcid = insts[0], ""
-            if url:
-                inst = next((i for i in BASE if url.startswith(BASE[i])), inst)
-                await goto(page, url); orcid = await orcid_on(page)
-            else:
-                for i in insts:
-                    url = await find_profile(page, i, name)
-                    if url:
-                        inst = i; await goto(page, url); orcid = await orcid_on(page); break
-            status = "orcid" if orcid else ("none" if url else "no-profile")
-            rows.append([key, name, inst, "" if inst == "AU" else url, orcid, status, today])
-            print(key, name, inst, status, orcid, flush=True)
-        await b.close()
+def profiles():
+    """Per member: the ORCID iD on the university profile, from the publication-check harvest."""
+    seen, read = {}, {}
+    for raw in sorted((ROOT / "data/groups/pubcheck").glob("*_raw.txt")):
+        key = raw.name[:-8]
+        txt = raw.read_text(encoding="utf-8")
+        if "\nP\n" not in txt: continue
+        pt = ROOT / f"data/groups/pubcheck/{key}_portal.txt"
+        m = re.search(r"read (\d+ \w+ \d{4})", pt.read_text(encoding="utf-8").split("\n", 1)[0]) if pt.exists() else None
+        read[key] = dt.datetime.strptime(m[1], "%d %B %Y").date().isoformat() if m else ""
+        for ln in txt.split("\nP\n", 1)[1].splitlines():
+            f = ln.split("|") + [""] * 8
+            name, slug, oid, src, noprof = f[0], f[1], f[2], f[3], f[6]
+            st = "orcid" if oid and src == "p" else ("no-profile" if noprof == "1" or not slug else "none")
+            seen[(key, name)] = (slug, oid if st == "orcid" else "", st, read[key])
+            if st == "orcid" or (name not in {k[1] for k in seen if k != (key, name)}): seen.setdefault(("*", name), seen[(key, name)])
+            if st == "orcid": seen[("*", name)] = seen[(key, name)]
+    rows = []
+    for key, name, insts, url in members():
+        slug, oid, st, rd = seen.get((key, name)) or seen.get(("*", name)) or ("", "", "not-read", "")
+        inst = insts[0]
+        if not url and slug and slug != "-": url = f"{BASE[inst]}/en/persons/{slug}/"
+        rows.append([key, name, inst, "" if inst == "AU" else url, oid, st, rd])
     OUT.mkdir(parents=True, exist_ok=True)
     with (OUT / "profiles.tsv").open("w", newline="", encoding="utf-8") as fh:
         w = csv.writer(fh, delimiter="\t")
         w.writerow(["group", "member", "university", "profile", "orcid", "status", "read"]); w.writerows(rows)
+    from collections import Counter
+    print(Counter(r[5] for r in rows))
 
 
 def orcid_works():
@@ -156,5 +123,5 @@ def orcid_works():
 
 if __name__ == "__main__":
     a = set(sys.argv[1:]) or {"--profiles", "--works"}
-    if "--profiles" in a: asyncio.run(profiles())
+    if "--profiles" in a: profiles()
     if "--works" in a: orcid_works()

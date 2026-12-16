@@ -1,4 +1,673 @@
 group	member	university	profile	orcid	status	read
-qpit	Zohran Ali	DTU	https://orbit.dtu.dk/en/persons/zohran-ali/		none	2026-12-16
-qpit	Ulrik Lund Andersen	DTU	https://orbit.dtu.dk/en/persons/ulrik-lund-andersen/		none	2026-12-16
-qpit	Vasiliki Angelopoulou	DTU	https://orbit.dtu.dk/en/persons/vasiliki-angelopoulou/		none	2026-12-16
+qpit	Zohran Ali	DTU	https://orbit.dtu.dk/en/persons/zohran-ali/		none	2026-11-11
+qpit	Ulrik Lund Andersen	DTU	https://orbit.dtu.dk/en/persons/ulrik-lund-andersen/	0000-0002-1990-7687	orcid	2026-11-11
+qpit	Vasiliki Angelopoulou	DTU	https://orbit.dtu.dk/en/persons/vasiliki-angelopoulou/		none	2026-11-11
+qpit	Evangelia Aspropotamiti	DTU	https://orbit.dtu.dk/en/persons/evangelia-aspropotamiti/		none	2026-11-11
+qpit	Zsuzsanna Bagotai	DTU	https://orbit.dtu.dk/en/persons/zsuzsanna-bagotai/		none	2026-11-11
+qpit	Samuel John Padraig Bensted	DTU	https://orbit.dtu.dk/en/persons/samuel-john-padraig-bensted/		none	2026-11-11
+qpit	Vikas S Bhat	DTU	https://orbit.dtu.dk/en/persons/vikas-s-bhat/	0009-0003-2067-0474	orcid	2026-11-11
+qpit	Yiming Bian	DTU	https://orbit.dtu.dk/en/persons/yiming-bian/		none	2026-11-11
+qpit	Jonatan Bohr Brask	DTU	https://orbit.dtu.dk/en/persons/jonatan-bohr-brask/	0000-0003-3859-0272	orcid	2026-11-11
+qpit	Ilia Breev	DTU	https://orbit.dtu.dk/en/persons/ilia-breev/		none	2026-11-11
+qpit	Axel Bogdan Bregnsbo	DTU	https://orbit.dtu.dk/en/persons/axel-bogdan-bregnsbo/		none	2026-11-11
+qpit	Romain Jeremie Baptiste Brunel	DTU	https://orbit.dtu.dk/en/persons/romain-jeremie-baptiste-brunel/		none	2026-11-11
+qpit	Kaustav Chatterjee	DTU	https://orbit.dtu.dk/en/persons/kaustav-chatterjee/		none	2026-11-11
+qpit	Yingxuan Chen	DTU	https://orbit.dtu.dk/en/persons/yingxuan-chen/		none	2026-11-11
+qpit	Óscar Cordero Boronat	DTU	https://orbit.dtu.dk/en/persons/%C3%B3scar-cordero-boronat/		none	2026-11-11
+qpit	Alexssandre de Oliveira Junior	DTU	https://orbit.dtu.dk/en/persons/alexssandre-de-oliveira-junior/		none	2026-11-11
+qpit	Riya Dutta	DTU	https://orbit.dtu.dk/en/persons/riya-dutta/		none	2026-11-11
+qpit	Tobias Egebjerg	DTU	https://orbit.dtu.dk/en/persons/tobias-egebjerg/		none	2026-11-11
+qpit	Tobias Gehring	DTU	https://orbit.dtu.dk/en/persons/tobias-gehring/	0000-0002-4311-2593	orcid	2026-11-11
+qpit	Felix Hahne	DTU	https://orbit.dtu.dk/en/persons/felix-hahne/		none	2026-11-11
+qpit	Adnan Adil Ebrahim Hajomer	DTU	https://orbit.dtu.dk/en/persons/adnan-adil-ebrahim-hajomer/		none	2026-11-11
+qpit	Saeed Hakimi	DTU	https://orbit.dtu.dk/en/persons/saeed-hakimi/		none	2026-11-11
+qpit	Ze-Yan Hao	DTU	https://orbit.dtu.dk/en/persons/ze-yan-hao/		none	2026-11-11
+qpit	Nicholas Alan Hill	DTU	https://orbit.dtu.dk/en/persons/nicholas-alan-hill/		none	2026-11-11
+qpit	Luis Carlos González Hofmann	DTU	https://orbit.dtu.dk/en/persons/luis-carlos-gonz%C3%A1lez-hofmann/		none	2026-11-11
+qpit	Alexander Huck	DTU	https://orbit.dtu.dk/en/persons/alexander-huck/	0000-0002-2354-5922	orcid	2026-11-11
+qpit	Nitin Jain	DTU	https://orbit.dtu.dk/en/persons/nitin-jain/	0000-0001-8555-1773	orcid	2026-11-11
+qpit	Mateusz Jakub Kicinski	DTU	https://orbit.dtu.dk/en/persons/mateusz-jakub-kicinski/		none	2026-11-11
+qpit	David Palm Borup Johansen	DTU	https://orbit.dtu.dk/en/persons/david-palm-borup-johansen/		none	2026-11-11
+qpit	Dhiren Kara	DTU	https://orbit.dtu.dk/en/persons/dhiren-kara/	0000-0003-1052-5495	orcid	2026-11-11
+qpit	Yuta Kochi	DTU	https://orbit.dtu.dk/en/persons/yuta-kochi/		none	2026-11-11
+qpit	Vojtech Kuchar	DTU	https://orbit.dtu.dk/en/persons/vojtech-kuchar/	0009-0000-6243-4865	orcid	2026-11-11
+qpit	Benjamin Lundgren Larsen	DTU	https://orbit.dtu.dk/en/persons/benjamin-lundgren-larsen/	0000-0002-4243-0143	orcid	2026-11-11
+qpit	Kian Latifi Yaghin	DTU	https://orbit.dtu.dk/en/persons/kian-latifi-yaghin/	0009-0008-2645-9406	orcid	2026-11-11
+qpit	Donghwa Lee	DTU	https://orbit.dtu.dk/en/persons/donghwa-lee/		none	2026-11-11
+qpit	Qizhong Li	DTU	https://orbit.dtu.dk/en/persons/qizhong-li/		none	2026-11-11
+qpit	Zhenghao Liu	DTU	https://orbit.dtu.dk/en/persons/zhenghao-liu/	0000-0001-8067-1477	orcid	2026-11-11
+qpit	Jacob Christian Loft	DTU	https://orbit.dtu.dk/en/persons/jacob-christian-loft/	0009-0002-5337-771X	orcid	2026-11-11
+qpit	Timour Korsak Javar Magnier	DTU	https://orbit.dtu.dk/en/persons/timour-korsak-javar-magnier/		none	2026-11-11
+qpit	Ian Bendix McKenzie	DTU	https://orbit.dtu.dk/en/persons/ian-bendix-mckenzie/		none	2026-11-11
+qpit	Yu Meng	DTU	https://orbit.dtu.dk/en/persons/yu-meng/		none	2026-11-11
+qpit	Monika Maria Mikulicz	DTU	https://orbit.dtu.dk/en/persons/monika-maria-mikulicz/		none	2026-11-11
+qpit	Marta Isabel Moreno Babuglia	DTU	https://orbit.dtu.dk/en/persons/marta-isabel-moreno-babuglia/		none	2026-11-11
+qpit	Alif Laila Muthali	DTU	https://orbit.dtu.dk/en/persons/alif-laila-muthali/	0000-0002-5761-042X	orcid	2026-11-11
+qpit	Jonas Schou Neergaard-Nielsen	DTU	https://orbit.dtu.dk/en/persons/jonas-schou-neergaard-nielsen/	0000-0002-8585-0068	orcid	2026-11-11
+qpit	Huy Quang Nguyen	DTU	https://orbit.dtu.dk/en/persons/huy-quang-nguyen/		none	2026-11-11
+qpit	Sarah Nyeki	DTU	https://orbit.dtu.dk/en/persons/sarah-nyeki/		none	2026-11-11
+qpit	Naja Lautrup Nysom	DTU	https://orbit.dtu.dk/en/persons/naja-lautrup-nysom/		none	2026-11-11
+qpit	Alessandro Perino	DTU	https://orbit.dtu.dk/en/persons/alessandro-perino/		none	2026-11-11
+qpit	Dot Pio	DTU	https://orbit.dtu.dk/en/persons/dot-pio/	0009-0007-2340-5923	orcid	2026-11-11
+qpit	Annika Pörner	DTU	https://orbit.dtu.dk/en/persons/annika-p%C3%B6rner/		none	2026-11-11
+qpit	Chu-Dan Qiu	DTU	https://orbit.dtu.dk/en/persons/chu-dan-qiu/		none	2026-11-11
+qpit	Mervan Ramadan	DTU	https://orbit.dtu.dk/en/persons/mervan-ramadan/		none	2026-11-11
+qpit	Thomas Borup Ravnborg	DTU	https://orbit.dtu.dk/en/persons/thomas-borup-ravnborg/		none	2026-11-11
+qpit	Chan Roh	DTU	https://orbit.dtu.dk/en/persons/chan-roh/		none	2026-11-11
+qpit	Clémentine Rouvière	DTU	https://orbit.dtu.dk/en/persons/cl%C3%A9mentine-rouvi%C3%A8re/		none	2026-11-11
+qpit	Aniket Sengupta	DTU	https://orbit.dtu.dk/en/persons/aniket-sengupta/		none	2026-11-11
+qpit	Sandeep Singh	DTU	https://orbit.dtu.dk/en/persons/sandeep-singh/		none	2026-11-11
+qpit	Björn Sinz	DTU	https://orbit.dtu.dk/en/persons/bj%C3%B6rn-sinz/		none	2026-11-11
+qpit	Santiago Tarrago Velez	DTU	https://orbit.dtu.dk/en/persons/santiago-tarrago-velez/	0000-0002-0290-2396	orcid	2026-11-11
+qpit	Aleksander Tchernavskij	DTU	https://orbit.dtu.dk/en/persons/aleksander-tchernavskij/	0000-0003-4964-9313	orcid	2026-11-11
+qpit	Davide Tomasella	DTU	https://orbit.dtu.dk/en/persons/davide-tomasella/	0000-0002-7139-0654	orcid	2026-11-11
+qpit	Luca Troise	DTU	https://orbit.dtu.dk/en/persons/luca-troise/	0000-0002-9471-0999	orcid	2026-11-11
+qpit	Abhinav Verma	DTU	https://orbit.dtu.dk/en/persons/abhinav-verma/		none	2026-11-11
+qpit	Xiaotian Yang	DTU	https://orbit.dtu.dk/en/persons/xiaotian-yang/		none	2026-11-11
+qpit	Feiyang Yue	DTU	https://orbit.dtu.dk/en/persons/feiyang-yue/		none	2026-11-11
+nanophoton	Natalia Armaou	DTU	https://orbit.dtu.dk/en/persons/natalia-armaou/		none	2026-11-11
+nanophoton	Ali Nawaz Babar	DTU	https://orbit.dtu.dk/en/persons/ali-nawaz-babar/	0000-0002-5708-9726	orcid	2026-11-11
+nanophoton	Himanshu Bhatt	DTU	https://orbit.dtu.dk/en/persons/himanshu-bhatt/		none	2026-11-11
+nanophoton	Valdemar Christian Bille-Lauridsen	DTU	https://orbit.dtu.dk/en/persons/valdemar-christian-bille-lauridsen/	0009-0002-7029-4406	orcid	2026-11-11
+nanophoton	Simon Klinck Borregaard	DTU	https://orbit.dtu.dk/en/persons/simon-klinck-borregaard/		none	2026-11-11
+nanophoton	Matias Bundgaard-Nielsen	DTU	https://orbit.dtu.dk/en/persons/matias-bundgaard-nielsen/	0000-0003-2941-6643	orcid	2026-11-11
+nanophoton	Thomas Christensen	DTU	https://orbit.dtu.dk/en/persons/thomas-christensen/	0000-0002-9131-2717	orcid	2026-11-11
+nanophoton	Rasmus Ellebæk Christiansen	DTU	https://orbit.dtu.dk/en/persons/rasmus-elleb%C3%A6k-christiansen/	0000-0003-4969-9062	orcid	2026-11-11
+nanophoton	Oliver Julius Naidu Dylander	DTU	https://orbit.dtu.dk/en/persons/oliver-julius-naidu-dylander-2/		none	2026-11-11
+nanophoton	Hanlin Fang	DTU	https://orbit.dtu.dk/en/persons/hanlin-fang/	0000-0001-9743-9295	orcid	2026-11-11
+nanophoton	Ole Hansen	DTU	https://orbit.dtu.dk/en/persons/ole-hansen-2/	0000-0002-6090-8323	orcid	2026-11-11
+nanophoton	Mikkel Heuck	DTU	https://orbit.dtu.dk/en/persons/mikkel-heuck/	0000-0001-9769-6005	orcid	2026-11-11
+nanophoton	Pawel Holewa	DTU	https://orbit.dtu.dk/en/persons/pawel-holewa/	0000-0002-2154-896X	orcid	2026-11-11
+nanophoton	Nikolaj Balslev Hougs	DTU	https://orbit.dtu.dk/en/persons/nikolaj-balslev-hougs/	0009-0000-2625-1201	orcid	2026-11-11
+nanophoton	Jørn Marcher Hvam	DTU	https://orbit.dtu.dk/en/persons/j%C3%B8rn-marcher-hvam/	0000-0002-2429-1012	orcid	2026-11-11
+nanophoton	Shima Kadkhodazadeh	DTU	https://orbit.dtu.dk/en/persons/shima-kadkhodazadeh/	0000-0003-3606-8851	orcid	2026-11-11
+nanophoton	Odysseas Kosmatos	DTU	https://orbit.dtu.dk/en/persons/odysseas-kosmatos/		none	2026-11-11
+nanophoton	Philip Trøst Kristensen	DTU	https://orbit.dtu.dk/en/persons/philip-tr%C3%B8st-kristensen/	0000-0001-5804-1989	orcid	2026-11-11
+nanophoton	Babak Vosoughi Lahijani	DTU	https://orbit.dtu.dk/en/persons/babak-vosoughi-lahijani/	0000-0001-7056-6542	orcid	2026-11-11
+nanophoton	Andrei Laurynenka	DTU	https://orbit.dtu.dk/en/persons/andrei-laurynenka/	0000-0001-8853-2033	orcid	2026-11-11
+nanophoton	Baptiste Lefaucher	DTU	https://orbit.dtu.dk/en/persons/baptiste-lefaucher/		none	2026-11-11
+nanophoton	Sergei Lepeshov	DTU	https://orbit.dtu.dk/en/persons/sergei-lepeshov/		none	2026-11-11
+nanophoton	Dayang Li	DTU	https://orbit.dtu.dk/en/persons/dayang-li/	0000-0002-6931-7677	orcid	2026-11-11
+nanophoton	Xujing Liu	DTU	https://orbit.dtu.dk/en/persons/xujing-liu/		none	2026-11-11
+nanophoton	Bingrui Lu	DTU	https://orbit.dtu.dk/en/persons/bingrui-lu/		none	2026-11-11
+nanophoton	Mathias Marchal	DTU	https://orbit.dtu.dk/en/persons/mathias-marchal/		none	2026-11-11
+nanophoton	Marek Grzegorz Mikulicz	DTU	https://orbit.dtu.dk/en/persons/marek-grzegorz-mikulicz/	0000-0002-0264-960X	orcid	2026-11-11
+nanophoton	Jesper Mork	DTU	https://orbit.dtu.dk/en/persons/jesper-mork/	0000-0001-8498-661X	orcid	2026-11-11
+nanophoton	Devashish Pandey	DTU	https://orbit.dtu.dk/en/persons/devashish-pandey/	0000-0003-0349-6913	orcid	2026-11-11
+nanophoton	Emil Mathias Krogstrup Rødbro	DTU	https://orbit.dtu.dk/en/persons/emil-mathias-krogstrup-r%C3%B8dbro/		none	2026-11-11
+nanophoton	Christian Ruiz	DTU	https://orbit.dtu.dk/en/persons/christian-ruiz/		none	2026-11-11
+nanophoton	Elizaveta Semenova	DTU	https://orbit.dtu.dk/en/persons/elizaveta-semenova/	0000-0002-5856-4461	orcid	2026-11-11
+nanophoton	Ole Sigmund	DTU	https://orbit.dtu.dk/en/persons/ole-sigmund/	0000-0003-0344-7249	orcid	2026-11-11
+nanophoton	Kasper Roed Spiegelhauer	DTU	https://orbit.dtu.dk/en/persons/kasper-roed-spiegelhauer/		none	2026-11-11
+nanophoton	Nicolas Stenger	DTU	https://orbit.dtu.dk/en/persons/nicolas-stenger/	0000-0002-6808-9211	orcid	2026-11-11
+nanophoton	Søren Stobbe	DTU	https://orbit.dtu.dk/en/persons/s%C3%B8ren-stobbe/	0000-0002-0991-041X	orcid	2026-11-11
+nanophoton	Yiyang Su	DTU	https://orbit.dtu.dk/en/persons/yiyang-su/		none	2026-11-11
+nanophoton	Enrico Vallar	DTU	https://orbit.dtu.dk/en/persons/enrico-vallar/		none	2026-11-11
+nanophoton	Jacob Andersen Wæver	DTU	https://orbit.dtu.dk/en/persons/jacob-andersen-w%C3%A6ver/		none	2026-11-11
+nanophoton	Michelle Wang	DTU	https://orbit.dtu.dk/en/persons/michelle-wang/		none	2026-11-11
+nanophoton	Thor August Schimmell Weis	DTU	https://orbit.dtu.dk/en/persons/thor-august-schimmell-weis/	0000-0001-8244-5238	orcid	2026-11-11
+nanophoton	Martijn Wubs	DTU	https://orbit.dtu.dk/en/persons/martijn-wubs/	0000-0002-8286-7825	orcid	2026-11-11
+nanophoton	Sanshui Xiao	DTU	https://orbit.dtu.dk/en/persons/sanshui-xiao/	0000-0001-6529-5047	orcid	2026-11-11
+nanophoton	Yi Yu	DTU	https://orbit.dtu.dk/en/persons/yi-yu/	0000-0002-7631-7069	orcid	2026-11-11
+nanophoton	Kresten Yvind	DTU	https://orbit.dtu.dk/en/persons/kresten-yvind/	0000-0001-8013-1606	orcid	2026-11-11
+qls	Sejr Sebastian Haahr Bergman	DTU	https://orbit.dtu.dk/en/persons/sejr-sebastian-haahr-bergman/	0009-0002-9291-8224	orcid	2026-11-11
+qls	Niels Gregersen	DTU	https://orbit.dtu.dk/en/persons/niels-gregersen/	0000-0002-8252-8989	orcid	2026-11-11
+qls	Christine Pepke Gunnarsson	DTU	https://orbit.dtu.dk/en/persons/christine-pepke-gunnarsson/	0000-0002-8483-8024	orcid	2026-11-11
+qls	Martin Arentoft Jacobsen	DTU	https://orbit.dtu.dk/en/persons/martin-arentoft-jacobsen/	0000-0001-7534-6135	orcid	2026-11-11
+qls	Mads Kirk Mailand	DTU	https://orbit.dtu.dk/en/persons/mads-kirk-mailand/		none	2026-11-11
+qls	Pietro Metuh	DTU	https://orbit.dtu.dk/en/persons/pietro-metuh/	0009-0003-1108-2494	orcid	2026-11-11
+qls	Battulga Munkhbat	DTU	https://orbit.dtu.dk/en/persons/battulga-munkhbat/	0000-0002-1923-0960	orcid	2026-11-11
+qls	Athanasios Paralikis	DTU	https://orbit.dtu.dk/en/persons/athanasios-paralikis/		none	2026-11-11
+qls	Aleksander Rodek	DTU	https://orbit.dtu.dk/en/persons/aleksander-rodek/	0000-0002-0263-3122	orcid	2026-11-11
+qls	Javier Sanz Rodrigo	DTU	https://orbit.dtu.dk/en/persons/javier-sanz-rodrigo/	0009-0000-8556-3723	orcid	2026-11-11
+qls	Damien Roux	DTU	https://orbit.dtu.dk/en/persons/damien-roux/		none	2026-11-11
+qls	Andreas Rudfeld	DTU	https://orbit.dtu.dk/en/persons/andreas-rudfeld/		none	2026-11-11
+qls	Luca Vannucci	DTU	https://orbit.dtu.dk/en/persons/luca-vannucci/	0000-0001-6653-1494	orcid	2026-11-11
+qls	Natashia Emma Wöhliche	DTU	https://orbit.dtu.dk/en/persons/natashia-emma-w%C3%B6hliche/		none	2026-11-11
+qls	Pawel Daniel Wyborski	DTU	https://orbit.dtu.dk/en/persons/pawel-daniel-wyborski/	0000-0003-4078-5343	orcid	2026-11-11
+qnet	Nika Akopian	DTU	https://orbit.dtu.dk/en/persons/nika-akopian/	0000-0002-0588-7646	orcid	2026-11-11
+qnet	Aditya Manoj Patel	DTU	https://orbit.dtu.dk/en/persons/aditya-manoj-patel/		none	2026-11-11
+qnet	Mikaela Ppasiou	DTU	https://orbit.dtu.dk/en/persons/mikaela-ppasiou/		none	2026-11-11
+qnet	Rohan Radhakrishnan	DTU	https://orbit.dtu.dk/en/persons/rohan-radhakrishnan/		none	2026-11-11
+qnet	Akaash Srikanth	DTU	https://orbit.dtu.dk/en/persons/akaash-srikanth/		none	2026-11-11
+qcs	Iñaki Beraza	DTU	https://orbit.dtu.dk/en/persons/i%C3%B1aki-beraza/		none	2026-11-11
+qcs	Michael Galili	DTU	https://orbit.dtu.dk/en/persons/michael-galili/	0000-0002-3514-8510	orcid	2026-11-11
+qcs	Francesco Sirovich	DTU	https://orbit.dtu.dk/en/persons/francesco-sirovich/	0009-0005-9049-3543	orcid	2026-11-11
+qcs	Caterina Vigliar	DTU	https://orbit.dtu.dk/en/persons/caterina-vigliar/	0000-0002-0710-5986	orcid	2026-11-11
+qcs	Mujtaba Zahidy	DTU	https://orbit.dtu.dk/en/persons/mujtaba-zahidy/	0000-0003-0025-3983	orcid	2026-11-11
+mro	Suyash Narayan Amzare	DTU	https://orbit.dtu.dk/en/persons/suyash-narayan-amzare/	0009-0001-7400-4675	orcid	2026-11-11
+mro	Ziba Arghiani	DTU	https://orbit.dtu.dk/en/persons/ziba-arghiani-2/	0000-0003-3111-357X	orcid	2026-11-11
+mro	Kirstine Berg-Sørensen	DTU	https://orbit.dtu.dk/en/persons/kirstine-berg-s%C3%B8rensen/	0000-0002-9977-3980	orcid	2026-11-11
+mro	Maciej Jerzy Glowacki	DTU	https://orbit.dtu.dk/en/persons/maciej-jerzy-glowacki/	0000-0003-1731-982X	orcid	2026-11-11
+mro	Ella Walsh	DTU	https://orbit.dtu.dk/en/persons/ella-walsh/	0000-0002-1532-1566	orcid	2026-11-11
+nqcp	Thiziri Aissaoui	KU	https://researchprofiles.ku.dk/en/persons/thiziri-aissaoui/		none	2026-11-11
+nqcp	Malte Wettergren Andreasen	KU	https://researchprofiles.ku.dk/en/persons/malte-wettergren-andreasen/		none	2026-11-11
+nqcp	Martin Hayhurst Appel	KU	https://researchprofiles.ku.dk/en/persons/martin-hayhurst-appel/	0000-0001-7318-0098	orcid	2026-11-11
+nqcp	Camila Beli Silva	KU	https://researchprofiles.ku.dk/en/persons/camila-beli-silva/		none	2026-11-11
+nqcp	Kokeb Belete Benti	KU	https://researchprofiles.ku.dk/en/persons/kokeb-belete-benti/		none	2026-11-11
+nqcp	Søren Kristoffer Roed Bentsen	KU	https://researchprofiles.ku.dk/en/persons/s%C3%B8ren-kristoffer-roed-bentsen/		none	2026-11-11
+nqcp	Emma Boeri	KU	https://researchprofiles.ku.dk/en/persons/emma-boeri/		none	2026-11-11
+nqcp	Francesco Borsoi	KU	https://researchprofiles.ku.dk/en/persons/francesco-borsoi/		none	2026-11-11
+nqcp	Anna Liv Bjerregaard Bruun	KU	https://researchprofiles.ku.dk/en/persons/anna-liv-bjerregaard-bruun/		none	2026-11-11
+nqcp	Julius Rye Bønnelykke	KU	https://researchprofiles.ku.dk/en/persons/julius-rye-b%C3%B8nnelykke/	0009-0006-7580-6713	orcid	2026-11-11
+nqcp	Bjarke Takashi Røjle Christensen	KU	https://researchprofiles.ku.dk/en/persons/bjarke-takashi-r%C3%B8jle-christensen/		none	2026-11-11
+nqcp	Hans Michael Christensen	KU	https://researchprofiles.ku.dk/en/persons/hans-michael-christensen/		none	2026-11-11
+nqcp	Christian Hjort Christiansen	KU	https://researchprofiles.ku.dk/en/persons/christian-hjort-christiansen/		none	2026-11-11
+nqcp	Marta Colombo	KU	https://researchprofiles.ku.dk/en/persons/marta-colombo/		none	2026-11-11
+nqcp	Tyra Cortinez Samenius	KU	https://researchprofiles.ku.dk/en/persons/tyra-cortinez-samenius/		none	2026-11-11
+nqcp	Jack Sutton Dienhart	KU	https://researchprofiles.ku.dk/en/persons/jack-sutton-dienhart/		none	2026-11-11
+nqcp	Birk Nøhr Dissing	KU	https://researchprofiles.ku.dk/en/persons/birk-n%C3%B8hr-dissing/	0009-0000-2722-6657	orcid	2026-11-11
+nqcp	Asbjørn Cennet Cliff Drachmann	KU	https://researchprofiles.ku.dk/en/persons/asbj%C3%B8rn-cennet-cliff-drachmann/	0000-0003-3789-3327	orcid	2026-11-11
+nqcp	Maria Efthymiou Tsironi	KU	https://researchprofiles.ku.dk/en/persons/maria-efthymiou-tsironi/		none	2026-11-11
+nqcp	Jonathan Guldberg Elsborg	KU	https://researchprofiles.ku.dk/en/persons/jonathan-guldberg-elsborg/		none	2026-11-11
+nqcp	Andrea Sommer Eriksen	KU	https://researchprofiles.ku.dk/en/persons/andrea-sommer-eriksen/		none	2026-11-11
+nqcp	Marcel David Fabian	KU	https://researchprofiles.ku.dk/en/persons/marcel-david-fabian/		none	2026-11-11
+nqcp	Yousra Farhani	KU	https://researchprofiles.ku.dk/en/persons/yousra-farhani/		none	2026-11-11
+nqcp	Roberto Florez Ablan	KU	https://researchprofiles.ku.dk/en/persons/roberto-florez-ablan/		none	2026-11-11
+nqcp	Selene Colette Forget	KU	https://researchprofiles.ku.dk/en/persons/selene-colette-forget/		none	2026-11-11
+nqcp	Bernadette Varsha Francis Jaihar	KU	https://researchprofiles.ku.dk/en/persons/bernadette-varsha-francis-jaihar/		none	2026-11-11
+nqcp	Josu Gomez Beldarrain	KU	https://researchprofiles.ku.dk/en/persons/josu-gomez-beldarrain/		none	2026-11-11
+nqcp	Laura Gomez Fernandez	KU	https://researchprofiles.ku.dk/en/persons/laura-gomez-fernandez/		none	2026-11-11
+nqcp	David Ahmad Rivas Góngora	KU	https://researchprofiles.ku.dk/en/persons/david-ahmad-rivas-g%C3%B3ngora/		none	2026-11-11
+nqcp	Ben Graham	KU	https://researchprofiles.ku.dk/en/persons/ben-graham/	0009-0009-3517-4936	orcid	2026-11-11
+nqcp	Kasper Grove-Rasmussen	KU	https://researchprofiles.ku.dk/en/persons/kasper-grove-rasmussen/	0000-0003-2340-2048	orcid	2026-11-11
+nqcp	Emil Grovn	KU	https://researchprofiles.ku.dk/en/persons/emil-grovn/		none	2026-11-11
+nqcp	Sebastiano Guaraldo	KU	https://researchprofiles.ku.dk/en/persons/sebastiano-guaraldo/		none	2026-11-11
+nqcp	Jacob Hastrup	KU	https://researchprofiles.ku.dk/en/persons/jacob-hastrup/		none	2026-11-11
+nqcp	Philip Holm	KU	https://researchprofiles.ku.dk/en/persons/philip-holm/		none	2026-11-11
+nqcp	Wei-Che Hsu	KU	https://researchprofiles.ku.dk/en/persons/wei-che-hsu/		none	2026-11-11
+nqcp	Mohammad Elsayed Khalifa Hussein	KU	https://researchprofiles.ku.dk/en/persons/mohammad-elsayed-khalifa-hussein/		none	2026-11-11
+nqcp	Laurits Moestrup Høgel	KU	https://researchprofiles.ku.dk/en/persons/laurits-moestrup-h%C3%B8gel/		none	2026-11-11
+nqcp	Victoria Bøje Inselmann	KU	https://researchprofiles.ku.dk/en/persons/victoria-b%C3%B8je-inselmann/		none	2026-11-11
+nqcp	Fabian Depenau Bjørnholt Jacobsen	KU	https://researchprofiles.ku.dk/en/persons/fabian-depenau-bj%C3%B8rnholt-jacobsen/		none	2026-11-11
+nqcp	Peter Krogstrup Jeppesen	KU	https://researchprofiles.ku.dk/en/persons/peter-krogstrup-jeppesen/	0000-0002-1930-8553	orcid	2026-11-11
+nqcp	Benjamin Joecker	KU	https://researchprofiles.ku.dk/en/persons/benjamin-joecker/		none	2026-11-11
+nqcp	Maria Gabriela Jordão Oliveira	KU	https://researchprofiles.ku.dk/en/persons/maria-gabriela-jord%C3%A3o-oliveira/	0000-0002-3450-4923	orcid	2026-11-11
+nqcp	Mikkel Weis Kallesøe	KU	https://researchprofiles.ku.dk/en/persons/mikkel-weis-kalles%C3%B8e/		none	2026-11-11
+nqcp	Chen Klein	KU	https://researchprofiles.ku.dk/en/persons/chen-klein/		none	2026-11-11
+nqcp	Shingo Kono	KU	https://researchprofiles.ku.dk/en/persons/shingo-kono/		none	2026-11-11
+nqcp	Nils Kraschon	KU	https://researchprofiles.ku.dk/en/persons/nils-kraschon/		none	2026-11-11
+nqcp	Svend Krøjer Krebs	KU	https://researchprofiles.ku.dk/en/persons/svend-kr%C3%B8jer-krebs/		none	2026-11-11
+nqcp	Henrik Høj Kristensen	KU	https://researchprofiles.ku.dk/en/persons/henrik-h%C3%B8j-kristensen/		none	2026-11-11
+nqcp	Rune Kutchinsky	KU	https://researchprofiles.ku.dk/en/persons/rune-kutchinsky/		none	2026-11-11
+nqcp	Nils Hugo Laurell	KU	https://researchprofiles.ku.dk/en/persons/nils-hugo-laurell/		none	2026-11-11
+nqcp	Chulhyeong Lee	KU	https://researchprofiles.ku.dk/en/persons/kpm737-kpm737/		none	2026-11-11
+nqcp	Kristian Lindholmer	KU	https://researchprofiles.ku.dk/en/persons/kristian-lindholmer/		none	2026-11-11
+nqcp	Yizhi Liu	KU	https://researchprofiles.ku.dk/en/persons/yizhi-liu/	0009-0000-4276-7881	orcid	2026-11-11
+nqcp	Sara Luise	KU	https://researchprofiles.ku.dk/en/persons/sara-luise/		none	2026-11-11
+nqcp	Magnus Linnet Madsen	KU	https://researchprofiles.ku.dk/en/persons/magnus-linnet-madsen/		none	2026-11-11
+nqcp	Albert Lars Sigurd Malmros	KU	https://researchprofiles.ku.dk/en/persons/albert-lars-sigurd-malmros/		none	2026-11-11
+nqcp	Jakob Mannstadt	KU	https://researchprofiles.ku.dk/en/persons/jakob-mannstadt/	0009-0008-3781-0214	orcid	2026-11-11
+nqcp	Filip Manu-Marin	KU	https://researchprofiles.ku.dk/en/persons/filip-manu-marin/		none	2026-11-11
+nqcp	Julius Monberg Marcussen	KU	https://researchprofiles.ku.dk/en/persons/julius-monberg-marcussen/		none	2026-11-11
+nqcp	Alexander Erik Meulengracht	KU	https://researchprofiles.ku.dk/en/persons/alexander-erik-meulengracht/		none	2026-11-11
+nqcp	Vincent Philippe Michal	KU	https://researchprofiles.ku.dk/en/persons/vincent-philippe-michal/		none	2026-11-11
+nqcp	Avan Mirkhan	KU	https://researchprofiles.ku.dk/en/persons/avan-mirkhan/		none	2026-11-11
+nqcp	Alba Molina Sardina	KU	https://researchprofiles.ku.dk/en/persons/alba-molina-sardina/		none	2026-11-11
+nqcp	Frederik Norlén Nathan	KU	https://researchprofiles.ku.dk/en/persons/frederik-norl%C3%A9n-nathan/		none	2026-11-11
+nqcp	Liva Danner Nielsen	KU	https://researchprofiles.ku.dk/en/persons/liva-danner-nielsen/		none	2026-11-11
+nqcp	Anders Filip Nilsson	KU	https://researchprofiles.ku.dk/en/persons/anders-filip-nilsson/		none	2026-11-11
+nqcp	Stefano Paesani	KU	https://researchprofiles.ku.dk/en/persons/hxb885-hxb885/		none	2026-11-11
+nqcp	Mithilesh Kumar Parit	KU	https://researchprofiles.ku.dk/en/persons/mithilesh-kumar-parit/		none	2026-11-11
+nqcp	Srushti Tukaram Patil	KU	https://researchprofiles.ku.dk/en/persons/srushti-tukaram-patil/		none	2026-11-11
+nqcp	Eike Laurits Piehorsch	KU	https://researchprofiles.ku.dk/en/persons/eike-laurits-piehorsch/		none	2026-11-11
+nqcp	Beatriz Piniello Castillo	KU	https://researchprofiles.ku.dk/en/persons/beatriz-piniello-castillo/		none	2026-11-11
+nqcp	Eoghan Michael Ryan	KU	https://researchprofiles.ku.dk/en/persons/eoghan-michael-ryan/		none	2026-11-11
+nqcp	Tobias Skov Særkjær	KU	https://researchprofiles.ku.dk/en/persons/tobias-skov-s%C3%A6rkj%C3%A6r/	0000-0001-8535-0998	orcid	2026-11-11
+nqcp	Matilde Kammer Sandager	KU	https://researchprofiles.ku.dk/en/persons/matilde-kammer-sandager/		none	2026-11-11
+nqcp	Suresh Kumar Reddy Sangu	KU	https://researchprofiles.ku.dk/en/persons/suresh-kumar-reddy-sangu/		none	2026-11-11
+nqcp	Stefan Alaric Schäffer	KU	https://researchprofiles.ku.dk/en/persons/stefan-alaric-sch%C3%A4ffer/	0000-0002-5296-0332	orcid	2026-11-11
+nqcp	Arnulf Johannes Snedker-Nielsen	KU	https://researchprofiles.ku.dk/en/persons/arnulf-johannes-snedker-nielsen/	0009-0002-2602-3828	orcid	2026-11-11
+nqcp	Naia Soler Iturrioz	KU	https://researchprofiles.ku.dk/en/persons/naia-soler-iturrioz/		none	2026-11-11
+nqcp	Kim Splittorff	KU	https://researchprofiles.ku.dk/en/persons/kim-splittorff/		none	2026-11-11
+nqcp	Marcus Vestergaard Spørring	KU	https://researchprofiles.ku.dk/en/persons/marcus-vestergaard-sp%C3%B8rring/		none	2026-11-11
+nqcp	Vita Stefanija	KU	https://researchprofiles.ku.dk/en/persons/vita-stefanija/		none	2026-11-11
+nqcp	Zhenhai Sun	KU	https://researchprofiles.ku.dk/en/persons/zhenhai-sun/		none	2026-11-11
+nqcp	Mark Kamper Svendsen	KU	https://researchprofiles.ku.dk/en/persons/mark-kamper-svendsen/		none	2026-11-11
+nqcp	Hao Tang	KU	https://researchprofiles.ku.dk/en/persons/hao-tang/		none	2026-11-11
+nqcp	Asbjørn Frost Teilmann	KU	https://researchprofiles.ku.dk/en/persons/asbj%C3%B8rn-frost-teilmann/		none	2026-11-11
+nqcp	Jan Westenkær Thomsen	KU	https://researchprofiles.ku.dk/en/persons/jan-westenk%C3%A6r-thomsen/		none	2026-11-11
+nqcp	Pranav Ticku	KU	https://researchprofiles.ku.dk/en/persons/pranav-ticku/		none	2026-11-11
+nqcp	Tommaso Vedana	KU	https://researchprofiles.ku.dk/en/persons/tommaso-vedana/		none	2026-11-11
+nqcp	Rohit Yadav	KU	https://researchprofiles.ku.dk/en/persons/rohit-yadav/		none	2026-11-11
+nqcp	Alexandr Zaykov	KU	https://researchprofiles.ku.dk/en/persons/alexandr-zaykov/		none	2026-11-11
+qmath	Jan Philip Solovej	KU	https://researchprofiles.ku.dk/en/persons/jan-philip-solovej/	0000-0002-0244-1497	orcid	2026-11-11
+qmath	Matthias Christandl	KU	https://researchprofiles.ku.dk/en/persons/matthias-christandl/	0000-0003-2281-3355	orcid	2026-11-11
+qmath	Bergfinnur Durhuus	KU	https://researchprofiles.ku.dk/en/persons/bergfinnur-durhuus/	0000-0002-0450-6792	orcid	2026-11-11
+qmath	Søren Fournais	KU	https://researchprofiles.ku.dk/en/persons/s%C3%B8ren-fournais/	0000-0002-6130-5073	orcid	2026-11-11
+qmath	Laura Mančinska	KU	https://researchprofiles.ku.dk/en/persons/laura-mancinska/	0000-0001-9727-4961	orcid	2026-11-11
+qmath	Albert Werner	KU	https://researchprofiles.ku.dk/en/persons/albert-h-werner/	0000-0003-0134-5257	orcid	2026-11-11
+qmath	David Roberson	DTU			no-profile	2026-11-11
+qmath	Daniel Malz	KU	https://researchprofiles.ku.dk/en/persons/daniel-hendrik-malz/	0000-0002-8832-0927	orcid	2026-11-11
+qmath	Daniel Stilck França	KU	https://researchprofiles.ku.dk/en/persons/daniel-stilck-fran%C3%A7a/	0000-0001-9699-5994	orcid	2026-11-11
+qmath	Eric Culf	KU			no-profile	2026-11-11
+qmath	Arthur Morris	KU	https://researchprofiles.ku.dk/en/persons/arthur-samuel-morris/		none	2026-11-11
+qmath	Marta Pavelka	KU	https://researchprofiles.ku.dk/en/persons/marta-pavelka/		none	2026-11-11
+qmath	Rebecca Tomann	KU			no-profile	2026-11-11
+qmath	Lubashan Pathirana	KU	https://researchprofiles.ku.dk/en/persons/lubashan-l-pathirana-karunarathna/		none	2026-11-11
+qmath	Oskar Leimkuhler	KU			no-profile	2026-11-11
+qmath	Martin Dam Larsen	KU	https://researchprofiles.ku.dk/en/persons/rmq845-rmq845/		none	2026-11-11
+qmath	Vjosa Blakaj	KU	https://researchprofiles.ku.dk/en/persons/vjosa-blakaj/		none	2026-11-11
+qmath	Marek Miller	KU			no-profile	2026-11-11
+qmath	Sascha Lill	KU	https://researchprofiles.ku.dk/en/persons/sascha-lill/		none	2026-11-11
+qmath	Marvin Schulz	KU	https://researchprofiles.ku.dk/en/persons/marvin-raimund-schulz/		none	2026-11-11
+qmath	Marina Prokhorova	KU			no-profile	2026-11-11
+qmath	Siddharth Vadnerkar	KU	https://researchprofiles.ku.dk/en/persons/siddharth-vadnerkar/		none	2026-11-11
+qmath	Harold Nieuwboer	KU	https://researchprofiles.ku.dk/en/persons/harold-adriaan-nieuwboer/		none	2026-11-11
+qmath	Boris Bolvig Kjær	KU	https://researchprofiles.ku.dk/en/persons/boris-bolvig-kj%C3%A6r/		none	2026-11-11
+qmath	Yuming Zhao	KU			no-profile	2026-11-11
+qmath	Vincent Louatron	KU	https://researchprofiles.ku.dk/en/persons/vincent-enzo-paul-louatron/	0009-0000-0870-8722	orcid	2026-11-11
+qmath	Armando Angrisani	KU			no-profile	2026-11-11
+qmath	Thomas Theurer	KU	https://researchprofiles.ku.dk/en/persons/thomas-alexander-theurer/		none	2026-11-11
+qmath	Roberto Rubboli	KU	https://researchprofiles.ku.dk/en/persons/roberto-rubboli/		none	2026-11-11
+qmath	Thomas Fraser	KU	https://researchprofiles.ku.dk/en/persons/thomas-coolican-fraser/		none	2026-11-11
+qmath	Aleksei Kulikov	KU	https://researchprofiles.ku.dk/en/persons/aleksei-kulikov/		none	2026-11-11
+qmath	Jeong-Hoon Ju	KU			no-profile	2026-11-11
+qmath	Zhongxia Shang	KU	https://researchprofiles.ku.dk/en/persons/zhongxia-shang/		none	2026-11-11
+qmath	Rafael Macedo	KU	https://researchprofiles.ku.dk/en/persons/rafael-%C3%A1vila-mac%C3%AAdo/		none	2026-11-11
+qmath	Sigurd Storgaard	KU	https://researchprofiles.ku.dk/en/persons/sigurd-anker-laursen-storgaard/		none	2026-11-11
+qmath	Lasse Wolff	KU	https://researchprofiles.ku.dk/en/persons/lasse-harboe-wolff/		none	2026-11-11
+qmath	Garbiñe Cid Ruiz	KU	https://researchprofiles.ku.dk/en/persons/garbi%C3%B1e-cid-ruiz/		none	2026-11-11
+qmath	Emil Mærsk Pedersen	KU	https://researchprofiles.ku.dk/en/persons/emil-tore-m%C3%A6rsk-pedersen/	0009-0005-4150-8825	orcid	2026-11-11
+qmath	Elias Theil	KU			no-profile	2026-11-11
+qmath	Anne van Grinsven	KU	https://researchprofiles.ku.dk/en/persons/anne-inge-maria-van-grinsven/		none	2026-11-11
+qmath	Gabriele Ciccarello	KU	https://researchprofiles.ku.dk/en/persons/gabriele-ciccarello/		none	2026-11-11
+qmath	Yufei Wang	KU			no-profile	2026-11-11
+qmath	Enrique Escobar Fernandez-Marcote	KU			no-profile	2026-11-11
+qmath	Emil Clausen	KU	https://researchprofiles.ku.dk/en/persons/emil-aagaard-clausen/		none	2026-11-11
+qmath	Bhavik Kumar	KU			no-profile	2026-11-11
+qmath	Rune Thinggaard Hansen	KU	https://researchprofiles.ku.dk/en/persons/rune-thinggaard-hansen-birke/		none	2026-11-11
+qmath	David Scholz	KU	https://researchprofiles.ku.dk/en/persons/david-scholz/		none	2026-11-11
+qmath	Pietro Posta	KU	https://researchprofiles.ku.dk/en/persons/pietro-maria-posta/		none	2026-11-11
+qmath	Vladyslav Visnevskyi	KU			no-profile	2026-11-11
+qmath	Jakob Miller	KU	https://researchprofiles.ku.dk/en/persons/jakob-miller/		none	2026-11-11
+qmath	Maximilian Matzler	KU	https://researchprofiles.ku.dk/en/persons/maximilian-matzler/		none	2026-11-11
+qmath	Wanqi Li	KU	https://researchprofiles.ku.dk/en/persons/wanqi-li/		none	2026-11-11
+qmath	Charles Bennett	KU			no-profile	2026-11-11
+qmath	Ivan Damgård	AU			not-read	
+qmath	Karsten Flensberg	KU	https://researchprofiles.ku.dk/en/persons/karsten-flensberg/	0000-0002-8311-0103	orcid	2026-11-11
+qmath	Peter Harremoës	KU			not-read	
+qmath	Michael Kastoryano	KU	https://researchprofiles.ku.dk/en/persons/michael-james-kastoryano/		none	2026-11-11
+qmath	Magdalena Musat	KU	https://researchprofiles.ku.dk/en/persons/magdalena-elena-musat/	0000-0001-8250-8585	orcid	2026-11-11
+qmath	Niels Martin Møller	KU	https://researchprofiles.ku.dk/en/persons/niels-martin-m%C3%B8ller/	0000-0002-7701-0536	orcid	2026-11-11
+qmath	Klaus Mølmer	KU	https://researchprofiles.ku.dk/en/persons/klaus-m%C3%B8lmer/	0000-0002-2372-869X	orcid	2026-11-11
+qmath	Eugene Polzik	KU	https://researchprofiles.ku.dk/en/persons/eugene-simon-polzik/	0000-0001-9859-6591	orcid	2026-11-11
+qmath	Mark Rudner	KU			no-profile	2026-11-11
+qop	Marcus Albrechtsen	KU	https://researchprofiles.ku.dk/en/persons/marcus-albrechtsen/		none	2026-11-11
+qop	Nils Overgaard Andersen	KU	https://researchprofiles.ku.dk/en/persons/nils-overgaard-andersen/		none	2026-11-11
+qop	Nikolaos Andrianopoulos	KU	https://researchprofiles.ku.dk/en/persons/nikolaos-andrianopoulos/		none	2026-11-11
+qop	Jean-Baptiste Sylvain Béguin	KU	https://researchprofiles.ku.dk/en/persons/jean-baptiste-sylvain-b%C3%A9guin/		none	2026-11-11
+qop	Luuk Jan-Heimen van den Berg	KU	https://researchprofiles.ku.dk/en/persons/luuk-jan-heimen-van-den-berg/		none	2026-11-11
+qop	Tulio Brito Brasil	KU	https://researchprofiles.ku.dk/en/persons/tulio-brito-brasil/	0000-0001-8103-0698	orcid	2026-11-11
+qop	Simon Bräuer	KU	https://researchprofiles.ku.dk/en/persons/simon-br%C3%A4uer/		none	2026-11-11
+qop	Giulia Campagna	KU	https://researchprofiles.ku.dk/en/persons/giulia-campagna/		none	2026-11-11
+qop	Victor Rueskov Christiansen	KU	https://researchprofiles.ku.dk/en/persons/victor-rueskov-christiansen/		none	2026-11-11
+qop	Etienne Fabien Corminboeuf	KU	https://researchprofiles.ku.dk/en/persons/etienne-fabien-corminboeuf/		none	2026-11-11
+qop	Jan Dragasevic	KU	https://researchprofiles.ku.dk/en/persons/jan-draga%C5%A1evi%C4%87/	0000-0001-8890-9195	orcid	2026-11-11
+qop	Ivan Galinskiy	KU	https://researchprofiles.ku.dk/en/persons/ivan-galinskiy/	0000-0001-6372-790X	orcid	2026-11-11
+qop	Francesco Gargiulo	KU	https://researchprofiles.ku.dk/en/persons/francesco-gargiulo/		none	2026-11-11
+qop	Simon Richard Goorney	KU	https://researchprofiles.ku.dk/en/persons/simon-richard-goorney/		none	2026-11-11
+qop	Christopher Charles A Gustin	KU	https://researchprofiles.ku.dk/en/persons/christopher-charles-a-gustin/		none	2026-11-11
+qop	Marcus Gut	KU	https://researchprofiles.ku.dk/en/persons/marcus-gut/		none	2026-11-11
+qop	Emil Rye Hellebek	KU	https://researchprofiles.ku.dk/en/persons/emil-rye-hellebek/		none	2026-11-11
+qop	Clara Edith Henke	KU	https://researchprofiles.ku.dk/en/persons/clara-henke/	0009-0004-5255-5689	orcid	2026-11-11
+qop	Yinhui Kan	KU	https://researchprofiles.ku.dk/en/persons/yinhui-kan/		none	2026-11-11
+qop	Noah Oliver Kaufmann	KU	https://researchprofiles.ku.dk/en/persons/noah-oliver-kaufmann/		none	2026-11-11
+qop	Nikolaos Kiigmas	KU	https://researchprofiles.ku.dk/en/persons/nikolaos-kiigmas/		none	2026-11-11
+qop	Leopold Konzett	KU	https://researchprofiles.ku.dk/en/persons/leopold-konzett/		none	2026-11-11
+qop	Mathias Linde Holst Korsgaard	KU	https://researchprofiles.ku.dk/en/persons/mathias-linde-holst-korsgaard/		none	2026-11-11
+qop	Nikolaj Aagaard Larsen	KU	https://researchprofiles.ku.dk/en/persons/nikolaj-aagaard-larsen/	0009-0000-1609-9779	orcid	2026-11-11
+qop	Yaohua Li	KU	https://researchprofiles.ku.dk/en/persons/yaohua-li/		none	2026-11-11
+qop	Stanislav Linchakovskyy	KU	https://researchprofiles.ku.dk/en/persons/stanislav-linchakovskyy/		none	2026-11-11
+qop	Shikai Liu	KU	https://researchprofiles.ku.dk/en/persons/shikai-liu/		none	2026-11-11
+qop	Peter Lodahl	KU	https://researchprofiles.ku.dk/en/persons/peter-lodahl/	0000-0002-9348-9591	orcid	2026-11-11
+qop	Aida Mashaal	KU	https://researchprofiles.ku.dk/en/persons/aida-mashaal/		none	2026-11-11
+qop	Leonardo Midolo	KU	https://researchprofiles.ku.dk/en/persons/leonardo-midolo/	0000-0003-0237-587X	orcid	2026-11-11
+qop	Maiken Høgh Mikkelsen	KU	https://researchprofiles.ku.dk/en/persons/maiken-h%C3%B8gh-mikkelsen/	0000-0002-0487-7585	orcid	2026-11-11
+qop	Mikkel Thorbjørn Mikkelsen	KU	https://researchprofiles.ku.dk/en/persons/mikkel-thorbj%C3%B8rn-mikkelsen/		none	2026-11-11
+qop	Laurits Møberg	KU	https://researchprofiles.ku.dk/en/persons/laurits-m%C3%B8berg/		none	2026-11-11
+qop	Christoffer Bo Møller	KU	https://researchprofiles.ku.dk/en/persons/christoffer-bo-m%C3%B8ller/		none	2026-11-11
+qop	Klaus Mølmer	KU	https://researchprofiles.ku.dk/en/persons/klaus-m%C3%B8lmer/	0000-0002-2372-869X	orcid	2026-11-11
+qop	Jörg Helge Müller	KU	https://researchprofiles.ku.dk/en/persons/j%C3%B6rg-helge-m%C3%BCller/	0000-0001-6984-0487	orcid	2026-11-11
+qop	Rasmus Bo Nielsen	KU	https://researchprofiles.ku.dk/en/persons/rasmus-bo-nielsen/		none	2026-11-11
+qop	Joan Alba Pares	KU	https://researchprofiles.ku.dk/en/persons/joan-alba-pares/		none	2026-11-11
+qop	Maria Ana de Matos Afonso Pereira	KU	https://researchprofiles.ku.dk/en/persons/maria-ana-de-matos-afonso-pereira/		none	2026-11-11
+qop	Andrea Pertoldi	KU	https://researchprofiles.ku.dk/en/persons/andrea-pertoldi/		none	2026-11-11
+qop	Eugene Simon Polzik	KU	https://researchprofiles.ku.dk/en/persons/eugene-simon-polzik/	0000-0001-9859-6591	orcid	2026-11-11
+qop	Clinton Alexander Potts	KU	https://researchprofiles.ku.dk/en/persons/clinton-alexander-potts/		none	2026-11-11
+qop	Hanna Krystyna Salamon	KU	https://researchprofiles.ku.dk/en/persons/hanna-krystyna-salamon/		none	2026-11-11
+qop	Bálint Sárközi	KU	https://researchprofiles.ku.dk/en/persons/b%C3%A1lint-s%C3%A1rk%C3%B6zi/		none	2026-11-11
+qop	Albert Schliesser	KU	https://researchprofiles.ku.dk/en/persons/albert-schliesser/	0000-0003-4317-5030	orcid	2026-11-11
+qop	Levin Maria Albert Seidt	KU	https://researchprofiles.ku.dk/en/persons/levin-maria-albert-seidt/		none	2026-11-11
+qop	Jacob Friis Sherson	KU	https://researchprofiles.ku.dk/en/persons/jacob-friis-sherson/		none	2026-11-11
+qop	Sophia Carmen Simon	KU	https://researchprofiles.ku.dk/en/persons/sophia-carmen-simon/		none	2026-11-11
+qop	Anders Søndberg Sørensen	KU	https://researchprofiles.ku.dk/en/persons/anders-s%C3%B8ndberg-s%C3%B8rensen/	0000-0003-1337-9163	orcid	2026-11-11
+qop	Hans Stærkind	KU	https://researchprofiles.ku.dk/en/persons/hans-st%C3%A6rkind/	0000-0002-6844-3305	orcid	2026-11-11
+qop	Frederik Uldall	KU	https://researchprofiles.ku.dk/en/persons/frederik-uldall/	0000-0002-4072-7648	orcid	2026-11-11
+qop	Asger Weeth	KU	https://researchprofiles.ku.dk/en/persons/asger-weeth/	0009-0004-1830-7331	orcid	2026-11-11
+qop	Yining You	KU	https://researchprofiles.ku.dk/en/persons/yining-you/	0009-0004-9985-7190	orcid	2026-11-11
+qop	Emil Zeuthen	KU	https://researchprofiles.ku.dk/en/persons/emil-zeuthen/	0000-0002-1206-6862	orcid	2026-11-11
+qop	Xinchao Zhou	KU	https://researchprofiles.ku.dk/en/persons/xinchao-zhou/	0009-0007-4146-939X	orcid	2026-11-11
+qop	Alkiviadis Zoumis	KU	https://researchprofiles.ku.dk/en/persons/alkiviadis-zoumis/		none	2026-11-11
+cmp	Jens Als-Nielsen	KU	https://researchprofiles.ku.dk/en/persons/jens-als-nielsen/		none	2026-11-11
+cmp	Brian Møller Andersen	KU	https://researchprofiles.ku.dk/en/persons/brian-m%C3%B8ller-andersen/	0000-0002-9786-7553	orcid	2026-11-11
+cmp	Christine Wei Andersson	KU	https://researchprofiles.ku.dk/en/persons/christine-wei-andersson/		none	2026-11-11
+cmp	Bjarne Andresen	KU	https://researchprofiles.ku.dk/en/persons/bjarne-andresen/	0000-0003-2657-3424	orcid	2026-11-11
+cmp	Mats Ola Erik Barkman	KU	https://researchprofiles.ku.dk/en/persons/mats-ola-erik-barkman/		none	2026-11-11
+cmp	David Feldstein Bofill	KU	https://researchprofiles.ku.dk/en/persons/david-feldstein-bofill/		none	2026-11-11
+cmp	Heloisa Nunes Bordallo	KU	https://researchprofiles.ku.dk/en/persons/heloisa-nunes-bordallo/	0000-0003-0750-0553	orcid	2026-11-11
+cmp	Fanny Vinas Boström	KU	https://researchprofiles.ku.dk/en/persons/fanny-florinda-e-m-j-vinas-bostr%C3%B6m/		none	2026-11-11
+cmp	Bertram Seck Brovang	KU	https://researchprofiles.ku.dk/en/persons/bertram-seck-brovang/		none	2026-11-11
+cmp	Jose Manuel Chavez-Garcia	KU	https://researchprofiles.ku.dk/en/persons/jose-manuel-chavez-garcia/		none	2026-11-11
+cmp	Daniel Lomholt Christensen	KU	https://researchprofiles.ku.dk/en/persons/daniel-lomholt-christensen/		none	2026-11-11
+cmp	Morten Holm Christensen	KU	https://researchprofiles.ku.dk/en/persons/morten-holm-christensen/	0000-0002-3185-6552	orcid	2026-11-11
+cmp	Hans Christiansen	KU	https://researchprofiles.ku.dk/en/persons/hans-christiansen/		none	2026-11-11
+cmp	Anders Erik Enevold Dahl	KU	https://researchprofiles.ku.dk/en/persons/anders-erik-enevold-dahl/		none	2026-11-11
+cmp	Kamaldeep Dalal	KU	https://researchprofiles.ku.dk/en/persons/kamaldeep-dalal/		none	2026-11-11
+cmp	Tobias Peter Edwinson	KU	https://researchprofiles.ku.dk/en/persons/tobias-peter-edwinson/		none	2026-11-11
+cmp	Reuel Dsouza	KU	https://researchprofiles.ku.dk/en/persons/reuel-dsouza-ej-efternavn/		none	2026-11-11
+cmp	Robert Feidenhans'l	KU	https://researchprofiles.ku.dk/en/persons/robert-krarup-feidenhansl/	0000-0002-7963-3649	orcid	2026-11-11
+cmp	Karsten Flensberg	KU	https://researchprofiles.ku.dk/en/persons/karsten-flensberg/	0000-0002-8311-0103	orcid	2026-11-11
+cmp	Jannik Gondolf	KU	https://researchprofiles.ku.dk/en/persons/jannik-gondolf/	0009-0008-1391-6356	orcid	2026-11-11
+cmp	Per Hedegård	KU	https://researchprofiles.ku.dk/en/persons/per-hedeg%C3%A5rd/	0000-0002-6328-7462	orcid	2026-11-11
+cmp	Jes Henningsen	KU	https://researchprofiles.ku.dk/en/persons/jes-henningsen/		none	2026-11-11
+cmp	Laurits Moestrup Høgel	KU	https://researchprofiles.ku.dk/en/persons/laurits-moestrup-h%C3%B8gel/		none	2026-11-11
+cmp	Jens Jensen	KU	https://researchprofiles.ku.dk/en/persons/jens-jensen/	0000-0002-7954-8073	orcid	2026-11-11
+cmp	Erik Johnson	KU	https://researchprofiles.ku.dk/en/persons/erik-johnson/		none	2026-11-11
+cmp	Marton Kanasz-Nagy	KU	https://researchprofiles.ku.dk/en/persons/marton-kanasz-nagy/	0000-0001-8558-8920	orcid	2026-11-11
+cmp	Jacob Judas Kain Kirkensgaard	KU	https://researchprofiles.ku.dk/en/persons/jacob-judas-kain-kirkensgaard/	0000-0001-6265-0314	orcid	2026-11-11
+cmp	Morten Kjaergaard	KU	https://researchprofiles.ku.dk/en/persons/morten-kjaergaard/		none	2026-11-11
+cmp	Kristine Marie Løfgren Krighaar	KU	https://researchprofiles.ku.dk/en/persons/kristine-marie-l%C3%B8fgren-krighaar/		none	2026-11-11
+cmp	Oopa Srija Kurapati	KU	https://researchprofiles.ku.dk/en/persons/oopa-srija-kurapati/		none	2026-11-11
+cmp	Lazar Lakic	KU	https://researchprofiles.ku.dk/en/persons/lazar-lakic/		none	2026-11-11
+cmp	William Iain Leonard Lawrie	KU	https://researchprofiles.ku.dk/en/persons/william-iain-leonard-lawrie/	0000-0002-9946-4117	orcid	2026-11-11
+cmp	Kim Lefmann	KU	https://researchprofiles.ku.dk/en/persons/kim-lefmann/	0000-0003-4282-756X	orcid	2026-11-11
+cmp	Emma Ynill Lenander	KU	https://researchprofiles.ku.dk/en/persons/emma-ynill-lenander/	0000-0002-1274-3579	orcid	2026-11-11
+cmp	Poul Erik Lindelof	KU	https://researchprofiles.ku.dk/en/persons/poul-erik-lindelof/	0000-0001-6149-281X	orcid	2026-11-11
+cmp	Nicolas Loizeau	KU	https://researchprofiles.ku.dk/en/persons/nicolas-paul-maxime-loizeau/		none	2026-11-11
+cmp	Jürgen Luus	KU	https://researchprofiles.ku.dk/en/persons/j%C3%BCrgen-luus/		none	2026-11-11
+cmp	Magnus Rønne Lykkegaard	KU	https://researchprofiles.ku.dk/en/persons/magnus-r%C3%B8nne-lykkegaard/		none	2026-11-11
+cmp	Antonio Lucas Rigotti Manesco	KU	https://researchprofiles.ku.dk/en/persons/antonio-lucas-rigotti-manesco/		none	2026-11-11
+cmp	Charles M. Marcus	KU	https://researchprofiles.ku.dk/en/persons/charles-m-marcus/	0000-0003-2420-4692	orcid	2026-11-11
+cmp	Mathis Victor Moes	KU	https://researchprofiles.ku.dk/en/persons/mathis-victor-moes/		none	2026-11-11
+cmp	Kristian Knakkergaard Nielsen	KU	https://researchprofiles.ku.dk/en/persons/kristian-knakkergaard-nielsen/		none	2026-11-11
+cmp	Malthe Asmus Marciniak Nielsen	KU	https://researchprofiles.ku.dk/en/persons/malthe-asmus-marciniak-nielsen/		none	2026-11-11
+cmp	Jesper Nygård	KU	https://researchprofiles.ku.dk/en/persons/jesper-nyg%C3%A5rd/	0000-0002-4639-5314	orcid	2026-11-11
+cmp	Jens Havgaard Nyhegn	KU	https://researchprofiles.ku.dk/en/persons/jens-havgaard-nyhegn/		none	2026-11-11
+cmp	Dags Olsteins	KU	https://researchprofiles.ku.dk/en/persons/dags-olsteins/		none	2026-11-11
+cmp	Jens Paaske	KU	https://researchprofiles.ku.dk/en/persons/jens-paaske/	0000-0002-8087-591X	orcid	2026-11-11
+cmp	Amalie Terese Jiao Paulsen	KU	https://researchprofiles.ku.dk/en/persons/amalie-terese-jiao-paulsen/		none	2026-11-11
+cmp	Frederik Alexander Stege Philipsen	KU	https://researchprofiles.ku.dk/en/persons/frederik-alexander-stege-philipsen/		none	2026-11-11
+cmp	Colin Piquard	KU	https://researchprofiles.ku.dk/en/persons/colin-piquard/		none	2026-11-11
+cmp	Deepti Rana	KU	https://researchprofiles.ku.dk/en/persons/deepti-rana/		none	2026-11-11
+cmp	Finn Berg Rasmussen	KU	https://researchprofiles.ku.dk/en/persons/finn-berg-rasmussen/		none	2026-11-11
+cmp	Torbjørn Raasø Rasmussen	KU	https://researchprofiles.ku.dk/en/persons/torbj%C3%B8rn-raas%C3%B8-rasmussen/		none	2026-11-11
+cmp	Christian Lukas H Rasmussen	KU	https://researchprofiles.ku.dk/en/persons/christian-lukas-h-rasmussen/		none	2026-11-11
+cmp	Daniel Steve Sanchez	KU	https://researchprofiles.ku.dk/en/persons/daniel-steve-sanchez/	0000-0003-3161-5318	orcid	2026-11-11
+cmp	Rasmus Dalsgaard Schlosser	KU	https://researchprofiles.ku.dk/en/persons/rasmus-dalsgaard-schlosser/	0009-0000-4883-6550	orcid	2026-11-11
+cmp	Martin Ulrich Seltmann	KU	https://researchprofiles.ku.dk/en/persons/martin-ulrich-seltmann/		none	2026-11-11
+cmp	Joachim Elbeshausen Sestoft	KU	https://researchprofiles.ku.dk/en/persons/joachim-elbeshausen-sestoft/	0000-0002-1623-3373	orcid	2026-11-11
+cmp	Johann Bock Severin	KU	https://researchprofiles.ku.dk/en/persons/johann-bock-severin/		none	2026-11-11
+cmp	Ksenia Shagalov	KU	https://researchprofiles.ku.dk/en/persons/ksenia-shagalov/		none	2026-11-11
+cmp	Pawel Tadeusz Sidorczak	KU	https://researchprofiles.ku.dk/en/persons/pawel-tadeusz-sidorczak/		none	2026-11-11
+cmp	Shikhar Singh	KU	https://researchprofiles.ku.dk/en/persons/shikhar-singh/		none	2026-11-11
+cmp	Stig Skelboe	KU	https://researchprofiles.ku.dk/en/persons/stig-skelboe/	0000-0001-7300-7957	orcid	2026-11-11
+cmp	Henrik Smith	KU	https://researchprofiles.ku.dk/en/persons/henrik-smith/		none	2026-11-11
+cmp	Oliver Ovsée Laub Solow	KU	https://researchprofiles.ku.dk/en/persons/oliver-ovs%C3%A9e-laub-solow/	0009-0004-0137-8838	orcid	2026-11-11
+cmp	Gorm Ole Steffensen	KU	https://researchprofiles.ku.dk/en/persons/gorm-ole-steffensen/		none	2026-11-11
+cmp	Yao Su	KU	https://researchprofiles.ku.dk/en/persons/yao-su/	0009-0000-4459-8786	orcid	2026-11-11
+cmp	Athira Suresh	KU	https://researchprofiles.ku.dk/en/persons/athira-suresh/		none	2026-11-11
+cmp	Saulius Vaitiekenas	KU	https://researchprofiles.ku.dk/en/persons/saulius-vaitiekenas/	0000-0002-5007-461X	orcid	2026-11-11
+cmp	N Manikanta Sai R N Vanjarapu	KU	https://researchprofiles.ku.dk/en/persons/n-manikanta-sai-r-n-vanjarapu/		none	2026-11-11
+cmp	Vasileios Vlachodimitropoulos	KU	https://researchprofiles.ku.dk/en/persons/vasileios-vlachodimitropoulos/		none	2026-11-11
+cmp	Casper Wied	KU	https://researchprofiles.ku.dk/en/persons/casper-wied/		none	2026-11-11
+cmp	Tim Fabian Wohlers-Reichel	KU	https://researchprofiles.ku.dk/en/persons/tim-fabian-wohlers-reichel/		none	2026-11-11
+cmp	Steffen Zelzer	KU	https://researchprofiles.ku.dk/en/persons/steffen-zelzer/		none	2026-11-11
+cmp	Sami Zweidler	KU	https://researchprofiles.ku.dk/en/persons/sami-zweidler/		none	2026-11-11
+cmp	Benjamin Boateng	KU	https://researchprofiles.ku.dk/en/persons/benjamin-boateng/		none	2026-11-11
+cmp	Damon James Carrad	KU	https://researchprofiles.ku.dk/en/persons/damon-james-carrad/	0000-0003-0372-8593	orcid	2026-11-11
+cmp	Chia-Min Chung	KU	https://researchprofiles.ku.dk/en/persons/chia-min-chung/		none	2026-11-11
+cmp	Xiaoyu Hou	KU	https://researchprofiles.ku.dk/en/persons/xiaoyu-hou/		none	2026-11-11
+cmp	Fernando Gabriel Benitez Jara	KU	https://researchprofiles.ku.dk/en/persons/fernando-gabriel-benitez-jara/		none	2026-11-11
+cmp	Yiran Jin	KU	https://researchprofiles.ku.dk/en/persons/yiran-jin/		none	2026-11-11
+cmp	Yu Liu	KU	https://researchprofiles.ku.dk/en/persons/yu-liu-2/		none	2026-11-11
+cmp	Yuyu Yao	KU	https://researchprofiles.ku.dk/en/persons/yuyu-yao/		none	2026-11-11
+cmp	dxp300 (name not shown in the portal)	KU	https://researchprofiles.ku.dk/en/persons/dxp300-dxp300/		none	2026-11-11
+cmp	hwg706 (name not shown in the portal)	KU	https://researchprofiles.ku.dk/en/persons/hwg706-hwg706/	0000-0002-6409-0469	orcid	2026-11-11
+cmp	jpd817 (name not shown in the portal)	KU	https://researchprofiles.ku.dk/en/persons/jpd817-jpd817/		none	2026-11-11
+q4l	Matthias Christandl	KU	https://researchprofiles.ku.dk/en/persons/matthias-christandl/	0000-0003-2281-3355	orcid	2026-11-11
+q4l	Eugene Simon Polzik	KU	https://researchprofiles.ku.dk/en/persons/eugene-simon-polzik/	0000-0001-9859-6591	orcid	2026-11-11
+q4l	Anders Krogh	KU			not-read	
+q4l	Albert Werner	KU	https://researchprofiles.ku.dk/en/persons/albert-h-werner/	0000-0003-0134-5257	orcid	2026-11-11
+q4l	Daniel Stilck França	KU	https://researchprofiles.ku.dk/en/persons/daniel-stilck-fran%C3%A7a/	0000-0001-9699-5994	orcid	2026-11-11
+q4l	Marek Miller	KU			no-profile	2026-11-11
+q4l	Jean-Baptiste Sylvain Béguin	KU	https://researchprofiles.ku.dk/en/persons/jean-baptiste-sylvain-b%C3%A9guin/		none	2026-11-11
+q4l	Valentina Sora	KU			not-read	
+q4l	Vjosa Blakaj	KU	https://researchprofiles.ku.dk/en/persons/vjosa-blakaj/		none	2026-11-11
+q4l	Thomas Fraser	KU	https://researchprofiles.ku.dk/en/persons/thomas-coolican-fraser/		none	2026-11-11
+q4l	Peter Hearnshaw	KU			not-read	
+q4l	Jeong-Hoon Ju	KU			no-profile	2026-11-11
+q4l	Yifan Jia	KU			not-read	
+q4l	Bhavik Kumar	KU			no-profile	2026-11-11
+q4l	Dylan Harley	KU			not-read	
+q4l	Emil Tore Mærsk Pedersen	KU			not-read	
+q4l	Jacob Thornfeldt Hansen	KU			not-read	
+q4l	Pietro Maria Posta	KU			not-read	
+q4l	Jakob Miller	KU	https://researchprofiles.ku.dk/en/persons/jakob-miller/		none	2026-11-11
+hqc2	Stephan P. A. Sauer	KU	https://researchprofiles.ku.dk/en/persons/stephan-p-a-sauer/		not-read	
+hqc2	Sonia Coriani	DTU			not-read	
+hqc2	Jacob Kongsted	SDU			not-read	
+hqc2	Phillip W. K. Jensen	KU			not-read	
+hqc2	Peter Reinholdt	SDU			not-read	
+hqc2	Erik Kjellgren	SDU			not-read	
+hqc2	Ernst Dennis Larrson	KU			not-read	
+hqc2	Anurag Singh	KU			not-read	
+hqc2	Emanuele Rossi	KU			not-read	
+hqc2	Dipanjali Halder	KU			not-read	
+hqc2	Renato Olarte Hernández	KU			not-read	
+hqc2	Frederik Kamper Jørgensen	KU			not-read	
+hqc2	Theo Juncker von Buchwald	DTU	https://orbit.dtu.dk/en/persons/theo-juncker-von-buchwald/		not-read	
+hqc2	Pernille Volsgaard Christensen	KU			not-read	
+hqc2	Juliane Holst Fuglsbjerg	KU			not-read	
+hqc2	Oskar Graulund Lentz Rasmussen	KU			not-read	
+hqc2	Anna Thorn Ekstrøm	KU			not-read	
+hqc2	Annika Weisberg Eenholt	KU			not-read	
+ccq	Michael Drewsen	AU		0000-0002-0420-9923	orcid	2026-11-11
+ccq	Jan Arlt	AU		0000-0002-5782-3927	orcid	2026-11-11
+ccq	Georg Bruun	AU			none	2026-11-11
+ccq	Andreas Madsen Morgen	AU			not-read	
+ccq	Rasmus Malthe F. Andersen	AU			not-read	
+ccq	Laurits Nikolaj Stokholm	AU			not-read	
+ccq	Frederik Skifter Tribler	AU			none	2026-11-11
+ccq	Victor Rueskov Christiansen	AU		0000-0003-1370-4341	orcid	2026-11-11
+ccq	Maximilian Baron	AU		0000-0002-0155-4158	orcid	2026-11-11
+ccq	Søren Skovgaard Balling	AU			none	2026-11-11
+ccq	Jens Havgaard Nyhegn	AU			none	2026-11-11
+ccq	Emil Lenler-Eriksen	AU			not-read	
+ccq	Archak Purkayastha	AU			not-read	
+ccq	Juan Sánchez Baena	AU			not-read	
+ccq	Klaus Mølmer	AU		0000-0002-2372-869X	orcid	2026-11-11
+hqmd	Yong P. Chen	AU			none	2026-11-11
+hqmd	Cristian Frydendahl	AU			not-read	
+hqmd	Ihsan Ahmed Kolasseri	AU			none	2026-11-11
+hqmd	Jinlei Zhang	AU			not-read	
+hqmd	Hirofumi Oka	AU			not-read	
+hqmd	Yaping Qi	AU			not-read	
+qmg	Jill Miwa	AU			none	2026-11-11
+qmg	Rohit Yadav	AU			none	2026-11-11
+qmg	John Julius Flounders	AU			not-read	
+qmg	Dominic Hache	AU			not-read	
+qmg	Kristian Francisco Milla Nielsen	AU			not-read	
+qmg	Mohammad Elham Hussain	AU			not-read	
+udqm	Simon Elliot Wall	AU		0000-0002-6136-0224	orcid	2026-11-11
+udqm	Maximilian Mattern	AU		0000-0003-0619-3117	orcid	2026-11-11
+udqm	Nikolaj Klinkby	AU		0009-0008-0317-116X	orcid	2026-11-11
+udqm	Noah Tettenborn	AU		0009-0005-7202-3329	orcid	2026-11-11
+udqm	Sean Shahin Sand Kalaee	AU			not-read	
+auphys	Nikolaj Thomas Zinner	AU		0000-0002-5972-9790	orcid	2026-11-11
+auphys	Anne E. B. Nielsen	AU			none	2026-11-11
+auphys	David Petrosyan	AU		0000-0002-9256-1096	orcid	2026-11-11
+auphys	Aurelien Romain Dantan	AU			none	2026-11-11
+auphys	Brian Julsgaard	AU		0000-0003-3082-1910	orcid	2026-11-11
+auphys	Hans Fogedby	AU			none	2026-11-11
+auphys	Christian Saugbjerg Lange	AU		0009-0007-8698-8919	orcid	2026-11-11
+auphys	Emre Aslan	AU			none	2026-11-11
+auphys	Anton Alnor Christensen	AU		0000-0003-1444-756X	orcid	2026-11-11
+auphys	William Kjærgaard Jedig	AU			none	2026-11-11
+auchem	Ove Christiansen	AU		0000-0001-9215-571X	orcid	2026-11-11
+auchem	Rasmus Berg Jensen	AU		0000-0002-6607-9001	orcid	2026-11-11
+auchem	Mads Greisen Højlund	AU		0000-0001-8919-3918	orcid	2026-11-11
+aucs	Jaco van de Pol	AU		0000-0003-4305-0625	orcid	2026-11-11
+aucs	Peter Scholl	AU		0000-0002-7937-8422	orcid	2026-11-11
+aucs	Diego F. Aranha	AU		0000-0002-2457-0783	orcid	2026-11-11
+aucs	Sebastian Kolby	AU		0009-0005-3228-7194	orcid	2026-11-11
+aucs	Adam Blatchley Hansen	AU			none	2026-11-11
+aucs	Marius Andre Årdal	AU		0009-0003-0674-6460	orcid	2026-11-11
+aucs	Adam Husted Kjelstrøm	AU			none	2026-11-11
+aucs	Jens Emil Christensen	AU			none	2026-11-11
+aucs	Fréderic Dupont-Dupuis	AU			not-read	
+aumath	Jacob Schach Møller	AU		0000-0002-5952-2116	orcid	2026-11-11
+polima	Jorge Barcia Rodriguez	SDU	https://portal.findresearcher.sdu.dk/en/persons/jorod/		none	2026-11-11
+polima	Costanza Borghesi	SDU	https://portal.findresearcher.sdu.dk/en/persons/borghesi/		none	2026-11-11
+polima	Ida Juliane Bundgaard	SDU	https://portal.findresearcher.sdu.dk/en/persons/bundgaard/	0009-0008-3424-0949	orcid	2026-11-11
+polima	Minoas Chairetis	SDU	https://portal.findresearcher.sdu.dk/en/persons/chairetis/		none	2026-11-11
+polima	Emil Clausen	SDU	https://portal.findresearcher.sdu.dk/en/persons/eclausen/		none	2026-11-11
+polima	Joel Cox	SDU	https://portal.findresearcher.sdu.dk/en/persons/joel-cox/	0000-0002-5954-6038	orcid	2026-11-11
+polima	Eduardo Dias	SDU	https://portal.findresearcher.sdu.dk/en/persons/dias/	0000-0002-6347-5631	orcid	2026-11-11
+polima	Sven Lennart Ebel	SDU	https://portal.findresearcher.sdu.dk/en/persons/sleb/	0009-0005-3224-6413	orcid	2026-11-11
+polima	Catarina Ferreira	SDU	https://portal.findresearcher.sdu.dk/en/persons/cferreira/	0000-0002-4088-1952	orcid	2026-11-11
+polima	Paulo André Dias Gonçalves	SDU	https://portal.findresearcher.sdu.dk/en/persons/paulo-andr%C3%A9-dias-gon%C3%A7alves/	0000-0001-8518-3886	orcid	2026-11-11
+polima	Christian Nicolaisen Hansen	SDU	https://portal.findresearcher.sdu.dk/en/persons/nicolaisen/	0009-0008-2350-7652	orcid	2026-11-11
+polima	Jacob Terndrup Heiden	SDU	https://portal.findresearcher.sdu.dk/en/persons/jahe/	0000-0003-4505-6107	orcid	2026-11-11
+polima	Huatian Hu	SDU	https://portal.findresearcher.sdu.dk/en/persons/huhu/		none	2026-11-11
+polima	Line Jelver	SDU	https://portal.findresearcher.sdu.dk/en/persons/lije/	0000-0001-5503-5604	orcid	2026-11-11
+polima	Toke Marstrand Pontoppidan Lindhard	SDU	https://portal.findresearcher.sdu.dk/en/persons/lindhard/	0009-0003-1720-9417	orcid	2026-11-11
+polima	Daniel de Abreu Miranda	SDU	https://portal.findresearcher.sdu.dk/en/persons/miranda/	0000-0002-9784-3340	orcid	2026-11-11
+polima	Sergii Morozov	SDU	https://portal.findresearcher.sdu.dk/en/persons/sergii-morozov/	0000-0002-5415-326X	orcid	2026-11-11
+polima	N. Asger Mortensen	SDU	https://portal.findresearcher.sdu.dk/en/persons/namo/	0000-0001-7936-6264	orcid	2026-11-11
+polima	Christos Mystilidis	SDU	https://portal.findresearcher.sdu.dk/en/persons/chrmys/	0000-0002-8011-2154	orcid	2026-11-11
+polima	Christos Tserkezis	SDU	https://portal.findresearcher.sdu.dk/en/persons/ct/	0000-0002-2075-9036	orcid	2026-11-11
+polima	Nicolas Ubrig	SDU	https://portal.findresearcher.sdu.dk/en/persons/ubrig/	0000-0002-1966-4435	orcid	2026-11-11
+qm	Jørgen Ellegaard Andersen	SDU	https://portal.findresearcher.sdu.dk/en/persons/jea/	0000-0001-9721-0722	orcid	2026-11-11
+qm	Fabian Haiden	SDU	https://portal.findresearcher.sdu.dk/en/persons/fab/	0000-0002-9966-0089	orcid	2026-11-11
+qm	Henry Mikael Kirveslahti	SDU	https://portal.findresearcher.sdu.dk/en/persons/hklahti/	0000-0002-2484-4481	orcid	2026-11-11
+qm	William Elbæk Mistegård	SDU	https://portal.findresearcher.sdu.dk/en/persons/william-elb%C3%A6k-misteg%C3%A5rd-2/	0000-0003-0786-5106	orcid	2026-11-11
+qm	Nadia Ott	SDU	https://portal.findresearcher.sdu.dk/en/persons/nmott/	0009-0000-8335-6771	orcid	2026-11-11
+qm	Du Pei	SDU	https://portal.findresearcher.sdu.dk/en/persons/dpei/	0000-0001-5587-6905	orcid	2026-11-11
+qm	Robin Kaarsgaard Sales	SDU	https://portal.findresearcher.sdu.dk/en/persons/kaarsgaard/	0000-0002-7672-799X	orcid	2026-11-11
+qm	Shan Shan	SDU	https://portal.findresearcher.sdu.dk/en/persons/shan-shan/	0000-0002-2880-0566	orcid	2026-11-11
+qm	Vivek Shende	SDU	https://portal.findresearcher.sdu.dk/en/persons/vivek-shende/	0000-0002-6728-7494	orcid	2026-11-11
+qm	Apoorv Tiwari	SDU	https://portal.findresearcher.sdu.dk/en/persons/apoorvtiwari/		none	2026-11-11
+qm	Konstantin Wernli	SDU	https://portal.findresearcher.sdu.dk/en/persons/konstantin-wernli/	0000-0002-6300-8152	orcid	2026-11-11
+qm	Matthias Oliver Wilhelm	SDU	https://portal.findresearcher.sdu.dk/en/persons/mwilhelm/	0000-0002-0032-0181	orcid	2026-11-11
+qm	Raphael David Simon Belliard	SDU	https://portal.findresearcher.sdu.dk/en/persons/belliard/		none	2026-11-11
+qm	Josefine Bjørndal Robl	SDU	https://portal.findresearcher.sdu.dk/en/persons/robl/	0009-0004-1173-4373	orcid	2026-11-11
+qm	Giacomo Cappiello	SDU	https://portal.findresearcher.sdu.dk/en/persons/giaccap/		none	2026-11-11
+qm	Yuanhong Guo	SDU	https://portal.findresearcher.sdu.dk/en/persons/guoyuanhong/	0000-0003-4623-3056	orcid	2026-11-11
+qm	Andreas Horst	SDU	https://portal.findresearcher.sdu.dk/en/persons/ahor/		none	2026-11-11
+qm	Gard Olav Helle	SDU	https://portal.findresearcher.sdu.dk/en/persons/gardoh/	0009-0009-5666-5048	orcid	2026-11-11
+qm	Mingyuan Hu	SDU	https://portal.findresearcher.sdu.dk/en/persons/hmy/		none	2026-11-11
+qm	Yang Huang	SDU	https://portal.findresearcher.sdu.dk/en/persons/yang-huang/		none	2026-11-11
+qm	Guillaume Laplante-Anfossi	SDU	https://portal.findresearcher.sdu.dk/en/persons/glaplanteanfossi/	0000-0002-7383-4474	orcid	2026-11-11
+qm	Muyang Liu	SDU	https://portal.findresearcher.sdu.dk/en/persons/liumuyang/		none	2026-11-11
+qm	William Olsen	SDU			not-read	
+qm	Jamie Jonathan Pearson	SDU	https://portal.findresearcher.sdu.dk/en/persons/jjpearson/		none	2026-11-11
+qm	Adrian Petr	SDU	https://portal.findresearcher.sdu.dk/en/persons/adri/		none	2026-11-11
+qm	Duccio Di Prima	SDU	https://portal.findresearcher.sdu.dk/en/persons/duccio/	0009-0007-8900-7223	orcid	2026-11-11
+qm	Edison Santiago Carrera Unaucho	SDU	https://portal.findresearcher.sdu.dk/en/persons/ecarrera/		none	2026-11-11
+qm	Greyson Potter	SDU	https://portal.findresearcher.sdu.dk/en/persons/gkp/		none	2026-11-11
+qm	Steffen Schmidt	SDU	https://portal.findresearcher.sdu.dk/en/persons/stschmidt/		none	2026-11-11
+qm	Olga Solodovnikova	SDU	https://portal.findresearcher.sdu.dk/en/persons/olgasol/		none	2026-11-11
+qm	Benjamin Sung	SDU	https://portal.findresearcher.sdu.dk/en/persons/bsung/		none	2026-11-11
+qm	Hao Xu	SDU	https://portal.findresearcher.sdu.dk/en/persons/haoxu/		none	2026-11-11
+qm	Michele Fossati	SDU	https://portal.findresearcher.sdu.dk/en/persons/fossati/		none	2026-11-11
+qm	Pallav Goyal	SDU	https://portal.findresearcher.sdu.dk/en/persons/pallavg/		none	2026-11-11
+qm	Joël Beimler	SDU			not-read	
+qm	Jurek Bleischwitz	SDU	https://portal.findresearcher.sdu.dk/en/persons/jurek/		none	2026-11-11
+qm	Charalampos Evangelatos	SDU	https://portal.findresearcher.sdu.dk/en/persons/cevan/	0009-0002-2787-8254	orcid	2026-11-11
+qm	Sam Hindson	SDU	https://portal.findresearcher.sdu.dk/en/persons/sam-hindson/	0000-0002-6277-4971	orcid	2026-11-11
+qm	David Hofmeier	SDU	https://portal.findresearcher.sdu.dk/en/persons/hofmeier/	0009-0000-8713-0278	orcid	2026-11-11
+qm	Frederik Rosendal Rytter	SDU	https://portal.findresearcher.sdu.dk/en/persons/rytter/		none	2026-11-11
+qm	Florian Raphaël Seefeld	SDU	https://portal.findresearcher.sdu.dk/en/persons/fseefeld/	0009-0003-5798-7635	orcid	2026-11-11
+qm	Mark Damon Walker	SDU	https://portal.findresearcher.sdu.dk/en/persons/markwalker/		not-read	
+qm	Devon Stockall	SDU			not-read	
+qm	Wennan Zhang	SDU	https://portal.findresearcher.sdu.dk/en/persons/wennan/		none	2026-11-11
+qm	Alexander Leguizamón Robayo	SDU	https://portal.findresearcher.sdu.dk/en/persons/alexaleg/		none	2026-11-11
+qm	Remus Stefan Cernat	SDU	https://portal.findresearcher.sdu.dk/en/persons/strancernat/		none	2026-11-11
+qm	Ole Egholm Pedersen	SDU	https://portal.findresearcher.sdu.dk/en/persons/oep/		none	2026-11-11
+qm	Petros Petsinis	SDU	https://portal.findresearcher.sdu.dk/en/persons/petsinis/		none	2026-11-11
+qm	Baltasar Fernández Rosado	SDU	https://portal.findresearcher.sdu.dk/en/persons/bfrosado/		none	2026-11-11
+qm	Lars Rasmussen	SDU	https://portal.findresearcher.sdu.dk/en/persons/larsras/		none	2026-11-11
+qm	Reinier Huese	SDU	https://portal.findresearcher.sdu.dk/en/persons/huese/		none	2026-11-11
+qm	Marcus Nygaard Vuust	SDU	https://portal.findresearcher.sdu.dk/en/persons/mavuu/		none	2026-11-11
+qm	Benjamin Himpel	SDU			not-read	
+qm	Kenji Ueno	SDU			not-read	
+qm	Leonid Olegovich Chekhov	SDU			not-read	
+qm	Thomas Bruun Madsen	SDU			not-read	
+nanooptics	Sergey I. Bozhevolnyi	SDU	https://portal.findresearcher.sdu.dk/en/persons/seib/	0000-0002-0393-4859	orcid	2026-11-11
+nanooptics	Jacob Holm Colding-Jørgensen	SDU	https://portal.findresearcher.sdu.dk/en/persons/jacol/		none	2026-11-11
+nanooptics	Fei Ding	SDU	https://portal.findresearcher.sdu.dk/en/persons/feid/	0000-0001-7362-519X	orcid	2026-11-11
+nanooptics	Donghai Han	SDU	https://portal.findresearcher.sdu.dk/en/persons/donha/		none	2026-11-11
+nanooptics	Jonas Beermann Kristiansen	SDU	https://portal.findresearcher.sdu.dk/en/persons/jonas-beermann-kristiansen/	0000-0001-9809-2430	orcid	2026-11-11
+nanooptics	Shailesh Kumar	SDU	https://portal.findresearcher.sdu.dk/en/persons/shku/	0000-0001-5795-0910	orcid	2026-11-11
+nanooptics	Yiwen Liu	SDU	https://portal.findresearcher.sdu.dk/en/persons/yiwe/	0000-0002-0415-3149	orcid	2026-11-11
+nanooptics	Chao Meng	SDU	https://portal.findresearcher.sdu.dk/en/persons/chao/	0000-0002-2126-6954	orcid	2026-11-11
+nanooptics	Yi Ouyang	SDU	https://portal.findresearcher.sdu.dk/en/persons/yiou/		none	2026-11-11
+nanooptics	Torgom Yezekyan	SDU	https://portal.findresearcher.sdu.dk/en/persons/torgom-yezekyan/	0000-0003-2019-2225	orcid	2026-11-11
+nanooptics	Vladimir Zenin	SDU	https://portal.findresearcher.sdu.dk/en/persons/Zenin/	0000-0001-5512-8288	orcid	2026-11-11
+nanooptics	Espoir Elocho	SDU	https://portal.findresearcher.sdu.dk/en/persons/eselo/		none	2026-11-11
+nanooptics	Gustav Engen	SDU	https://portal.findresearcher.sdu.dk/en/persons/gen/		none	2026-11-11
+nanooptics	Lukas Taasti Fabian	SDU	https://portal.findresearcher.sdu.dk/en/persons/lunie/		none	2026-11-11
+nanooptics	Thomas Frosted	SDU	https://portal.findresearcher.sdu.dk/en/persons/thfro/		none	2026-11-11
+nanooptics	Iben Lindberg Husum	SDU	https://portal.findresearcher.sdu.dk/en/persons/ibhus/		none	2026-11-11
+nanooptics	Lucas Darnell Jørgensen	SDU	https://portal.findresearcher.sdu.dk/en/persons/lujoe/		none	2026-11-11
+nanooptics	Eskild Krongaard-Kruse	SDU	https://portal.findresearcher.sdu.dk/en/persons/eskro/		none	2026-11-11
+nanooptics	Camille Mei Juul Lange	SDU	https://portal.findresearcher.sdu.dk/en/persons/calan/		none	2026-11-11
+nanooptics	Philip Nielsen	SDU	https://portal.findresearcher.sdu.dk/en/persons/phnie/		none	2026-11-11
+nanooptics	Isabella Røn Olsson	SDU	https://portal.findresearcher.sdu.dk/en/persons/iolsse/		none	2026-11-11
+nanooptics	Julie Hjorth Pedersen	SDU	https://portal.findresearcher.sdu.dk/en/persons/julped/		none	2026-11-11
+nanooptics	Laurids Nygaard Ulrichsen	SDU	https://portal.findresearcher.sdu.dk/en/persons/laulr/		none	2026-11-11
+nanooptics	Mathias Holbech Warming	SDU	https://portal.findresearcher.sdu.dk/en/persons/mathias-holbech-warming/		none	2026-11-11
+classique	Mahmoud Abouamer	AAU	https://vbn.aau.dk/en/persons/mahmoudabo/	0000-0001-5941-269X	orcid	2026-11-11
+classique	Suhaib Al-Rousan	AAU	https://vbn.aau.dk/en/persons/suhaibar/	0009-0001-4770-553X	orcid	2026-11-11
+classique	Benjamin Clausen Bennetzen	AAU	https://vbn.aau.dk/en/persons/benjamin-clausen-bennetzen/	0009-0007-1751-6862	orcid	2026-11-11
+classique	Christophe Biscio	AAU	https://vbn.aau.dk/en/persons/christophe/	0000-0002-2218-6825	orcid	2026-11-11
+classique	René Bødker Christensen	AAU	https://vbn.aau.dk/en/persons/rene/	0000-0002-9209-3739	orcid	2026-11-11
+classique	Horia Cornean	AAU	https://vbn.aau.dk/en/persons/cornean/	0000-0003-2700-8785	orcid	2026-11-11
+classique	Jaron Skovsted Gundersen	AAU	https://vbn.aau.dk/en/persons/jaron-gundersen/	0000-0003-0882-4621	orcid	2026-11-11
+classique	Jaemin Kim	AAU	https://vbn.aau.dk/en/persons/jaemink/	0009-0007-1877-3107	orcid	2026-11-11
+classique	Nikolaj Rossander Kristensen	AAU	https://vbn.aau.dk/en/persons/nrk/	0009-0005-2339-8247	orcid	2026-11-11
+classique	Kim Guldstrand Larsen	AAU	https://vbn.aau.dk/en/persons/kgl/	0000-0002-5953-3384	orcid	2026-11-11
+classique	Thomas Grubbe Sandborg Lauritsen	AAU	https://vbn.aau.dk/en/persons/thomas-lauritsen/	0009-0001-9089-8015	orcid	2026-11-11
+classique	Israel Leyva Mayorga	AAU	https://vbn.aau.dk/en/persons/ilm/	0000-0002-7116-397X	orcid	2026-11-11
+classique	Marius Mikučionis	AAU	https://vbn.aau.dk/en/persons/marius-miku%C4%8Dionis/	0000-0001-8157-5428	orcid	2026-11-11
+classique	Shashi Raj Pandey	AAU	https://vbn.aau.dk/en/persons/srp/	0000-0002-5781-4131	orcid	2026-11-11
+classique	Nicolai Peder Bülow Pedersen	AAU	https://vbn.aau.dk/en/persons/nicolai-peder-b%C3%BClow-pedersen/		none	2026-11-11
+classique	Thomas Garm Pedersen	AAU	https://vbn.aau.dk/en/persons/tgp/	0000-0002-9466-6190	orcid	2026-11-11
+classique	Petar Popovski	AAU	https://vbn.aau.dk/en/persons/petarp/	0000-0001-6195-4797	orcid	2026-11-11
+classique	Søren Pilegaard Rasmussen	AAU	https://vbn.aau.dk/en/persons/spr/	0009-0005-3643-901X	orcid	2026-11-11
+classique	Christian Schilling	AAU	https://vbn.aau.dk/en/persons/christianms/	0000-0003-3658-1065	orcid	2026-11-11
+classique	Ali Sepas	AAU	https://vbn.aau.dk/en/persons/asep/		none	2026-11-11
+classique	Beatriz Soret	AAU	https://vbn.aau.dk/en/persons/124676/	0000-0003-2708-645X	orcid	2026-11-11
+classique	Jiri Srba	AAU	https://vbn.aau.dk/en/persons/srba/	0000-0001-5551-6547	orcid	2026-11-11
+classique	Cedomir Stefanovic	AAU	https://vbn.aau.dk/en/persons/126055/	0000-0002-9361-2908	orcid	2026-11-11
+classique	Jakob Kaltoft Søndergaard	AAU	https://vbn.aau.dk/en/persons/jakobks/	0009-0004-0458-6202	orcid	2026-11-11
+classique	Mikkel Hviid Thorn	AAU	https://vbn.aau.dk/en/persons/mikkel-hviid-thorn/	0009-0009-7486-4323	orcid	2026-11-11
+classique	Max Tschaikowski	AAU	https://vbn.aau.dk/en/persons/tschaikowski/	0000-0002-6186-8669	orcid	2026-11-11
+classique	Loke Walsted	AAU	https://vbn.aau.dk/en/persons/lokew/		none	2026-11-11
+classique	Rafal Wisniewski	AAU	https://vbn.aau.dk/en/persons/raf/	0000-0001-6719-8427	orcid	2026-11-11
+classique	Jan Østergaard	AAU	https://vbn.aau.dk/en/persons/104838/	0000-0002-3724-6114	orcid	2026-11-11
+qsas	Suhaib Al-Rousan	AAU	https://vbn.aau.dk/en/persons/suhaibar/	0009-0001-4770-553X	orcid	2026-11-11
+qsas	Giorgio Bacci	AAU	https://vbn.aau.dk/en/persons/grbacci/	0000-0003-4004-6049	orcid	2026-11-11
+qsas	Benjamin Clausen Bennetzen	AAU	https://vbn.aau.dk/en/persons/benjamin-clausen-bennetzen/	0009-0007-1751-6862	orcid	2026-11-11
+qsas	Lukas Holik	AAU	https://vbn.aau.dk/en/persons/lukas-holik/	0000-0001-6957-1651	orcid	2026-11-11
+qsas	Nicolaj Østerby Jensen	AAU	https://vbn.aau.dk/en/persons/noje/	0009-0005-2359-204X	orcid	2026-11-11
+qsas	Nikolaj Rossander Kristensen	AAU	https://vbn.aau.dk/en/persons/nrk/	0009-0005-2339-8247	orcid	2026-11-11
+qsas	Stefano Lambiase	AAU	https://vbn.aau.dk/en/persons/stefano-lambiase/	0000-0002-9933-6203	orcid	2026-11-11
+qsas	Kim Guldstrand Larsen	AAU	https://vbn.aau.dk/en/persons/kgl/	0000-0002-5953-3384	orcid	2026-11-11
+qsas	Marius Mikučionis	AAU	https://vbn.aau.dk/en/persons/marius-miku%C4%8Dionis/	0000-0001-8157-5428	orcid	2026-11-11
+qsas	Marco Antonio Muniz Rodriguez	AAU	https://vbn.aau.dk/en/persons/muniz/	0000-0003-2357-0375	orcid	2026-11-11
+qsas	Christian Schilling	AAU	https://vbn.aau.dk/en/persons/christianms/	0000-0003-3658-1065	orcid	2026-11-11
+qsas	Jiri Srba	AAU	https://vbn.aau.dk/en/persons/srba/	0000-0001-5551-6547	orcid	2026-11-11
+qsas	Jonas Vester	AAU	https://vbn.aau.dk/en/persons/jonves/		none	2026-11-11
+qsas	Loke Walsted	AAU	https://vbn.aau.dk/en/persons/lokew/		none	2026-11-11

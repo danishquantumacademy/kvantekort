@@ -1,16 +1,10 @@
 name: Harvest ORCID
 
-# Reads the ORCID iD that each research-group member has put on their university research profile, and the public
-# works of those ORCID records since 2021. Commits data/groups/orcid/. Started by hand, and once a month.
+# Collects the ORCID iD that each research-group member has put on their university research profile (read in the
+# publication-check harvest) and reads the public works of those ORCID records since 2021 from the ORCID public API.
+# Commits data/groups/orcid/. Started by hand, and once a month.
 on:
   workflow_dispatch:
-    inputs:
-      limit:
-        description: "Only the first N members (test); 0 = all"
-        default: "0"
-      debug:
-        description: "Print the page when no ORCID iD is found"
-        default: ""
   schedule:
     - cron: "17 3 2 * *"
 
@@ -26,13 +20,8 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Install browser
-        run: pip install playwright==1.47.0 && python -m playwright install --with-deps chromium
       - name: Profiles
         run: python scripts/harvest_orcid.py --profiles
-        env:
-          LIMIT: ${{ github.event.inputs.limit }}
-          DEBUG: ${{ github.event.inputs.debug }}
       - name: ORCID works
         run: python scripts/harvest_orcid.py --works
       - name: Commit
