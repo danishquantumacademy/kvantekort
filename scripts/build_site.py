@@ -455,6 +455,15 @@ gres = {}
 for f in sorted((ROOT / "data/groups/research_outputs").glob("*.tsv")) if (ROOT / "data/groups/research_outputs").exists() else []:
     for r in csv.DictReader(f.open(encoding="utf-8"), delimiter="\t"):
         gres.setdefault((f.stem, r["name"]), []).append(r)
+# ORCID: the iD each member has put on their university profile (data/groups/orcid/profiles.tsv) and the public works of
+# those ORCID records since 2021 (data/groups/orcid/works.tsv), both from scripts/harvest_orcid.py
+orcid_of, orcid_works = {}, {}
+if (ROOT / "data/groups/orcid/profiles.tsv").exists():
+    for r in csv.DictReader((ROOT / "data/groups/orcid/profiles.tsv").open(encoding="utf-8"), delimiter="\t"):
+        orcid_of[(r["group"], r["member"])] = r
+if (ROOT / "data/groups/orcid/works.tsv").exists():
+    for r in csv.DictReader((ROOT / "data/groups/orcid/works.tsv").open(encoding="utf-8"), delimiter="\t"):
+        orcid_works.setdefault(r["orcid"], []).append(r)
 groups_out = []
 for g in gcfg["groups"]:
     txt = (ROOT / f"data/groups/{g['key']}.txt").read_text(encoding="utf-8")
@@ -491,6 +500,13 @@ for g in gcfg["groups"]:
                     seen.add(k); sb = _cls(pw[wi][0])
                     if sb: add(sb, pw[wi][0], "o")
             else:
+              oid = (orcid_of.get((g["key"], name)) or {}).get("orcid", "")
+              for r in orcid_works.get(oid, []):  # works on the ORCID record the member links from the university profile
+                if SKIP_TYPE.search(r["type"]) or re.search(r"data-set|lecture|abstract|poster|website|online-resource|software|research-tool|physical-object|supervised", r["type"]): continue
+                k = re.sub(r"\W", "", r["title"].lower())
+                if k in seen: continue
+                seen.add(k); sb = _cls(r["title"])
+                if sb: add(sb, r["title"], "c")
               for r in gres.get((g["key"], name), []):
                 if r["kind"] != "O" or not r["year"].isdigit() or int(r["year"]) < 2021 or SKIP_TYPE.search(r["type"]): continue
                 k = re.sub(r"\W", "", r["title"].lower())
@@ -508,6 +524,7 @@ for g in gcfg["groups"]:
             desc_ev = [dsub, gp.get("text", "")[:160], "r"] if dsub else None
             if desc_ev: ev.append(dsub); evd.append(desc_ev)
             harvested = any(r["kind"] == "A" and r["path"].strip() != "RATE-LIMITED" for r in gres.get((g["key"], name), []))
+            members[-1]["orcid"] = (orcid_of.get((g["key"], name)) or {}).get("orcid", "")
             members[-1].update({"rl": levels_of(ev), "ev": evd, "nev": len(ev), "nout": sum(1 for r in gres.get((g["key"], name), []) if r["kind"] == "O"), "harv": harvested})
             if pcm is not None:
                 members[-1].update({"nout": pcm["n_profile"], "harv": True, "pc": [pcm["n_profile"], pcm["n_elsewhere"], bool(pcm["slug"])]})
@@ -600,7 +617,8 @@ for g in gcfg["groups"]:
         mc = {}
         for subs in l5g.values(): mc[subs[0]] = mc.get(subs[0], 0) + 1
         gcfqt = sort_subs([sb for sb, n in mc.items() if n >= 2]); gcfqt_n = {sb: mc[sb] for sb in gcfqt}
-    groups_out.append({**{k: v for k, v in g.items() if k != "feeds"}, "cfqt": gcfqt, "cfqt_n": gcfqt_n, "cfqt_total": len(l5g) if l5g else None, "members": members, "pubs": pubs, "projects": projects, "grants_m": grants_m,
+    n_orcid = sum(1 for m in members if m.get("orcid"))
+    groups_out.append({**{k: v for k, v in g.items() if k != "feeds"}, "orcid": [n_orcid, len(members)], "cfqt": gcfqt, "cfqt_n": gcfqt_n, "cfqt_total": len(l5g) if l5g else None, "members": members, "pubs": pubs, "projects": projects, "grants_m": grants_m,
                        "press": press, "acts": acts, "prizes": prizes, "static_events": events,
                        "courses": sorted(crs.values(), key=lambda c: (c["level"] != "MSc", c["code"])),
                        "pubcheck": {"read": pcheck[g["key"]]["read"], "latest5": any(k[0] == g["key"] for k in latest5), **pcheck[g["key"]]["sum"]} if g["key"] in pcheck else None,
@@ -816,6 +834,14 @@ for f in sorted((ROOT / "data/groups/research_outputs").glob("*.tsv")):
         if len(key) < 12: continue
         x = works.setdefault(key, {"t": r["title"], "y": r["year"], "u": "", "who": set()}); x["who"].add(nid[r["name"]])
         if r["path"].startswith("http") and not x["u"]: x["u"] = r["path"]
+# works on the ORCID records the members link from their university profiles
+for (gk, nm), r in orcid_of.items():
+    if nm not in nid or not r["orcid"]: continue
+    for w_ in orcid_works.get(r["orcid"], []):
+        key = _tn(w_["title"])
+        if len(key) < 12: continue
+        x = works.setdefault(key, {"t": w_["title"], "y": w_["year"], "u": "", "who": set()}); x["who"].add(nid[nm])
+        if w_["url"].startswith("https://doi.org/") and not x["u"]: x["u"] = w_["url"]
 links = {}
 for x in works.values():
     w = sorted(x["who"])
