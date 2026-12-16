@@ -78,10 +78,17 @@ async def goto(page, url):
 
 
 async def orcid_on(page):
-    hrefs = await page.eval_on_selector_all("a[href*='orcid.org/']", "as => as.map(a => a.href)")
+    """The ORCID iD on a profile page: a link to orcid.org, or the iD written next to the word ORCID."""
+    hrefs = await page.eval_on_selector_all("a[href*='orcid']", "as => as.map(a => a.href + ' ' + a.innerText)")
     for h in hrefs:
         m = ORCID_RX.search(h)
         if m: return m[1]
+    html = await page.content()
+    m = re.search(r"orcid[^<>]{0,80}?(\d{4}-\d{4}-\d{4}-\d{3}[\dX])", html, re.I | re.S) or re.search(r"orcid\.org/(\d{4}-\d{4}-\d{4}-\d{3}[\dX])", html)
+    if m: return m[1]
+    if os.environ.get("DEBUG"):
+        i = html.lower().find("orcid")
+        print("  DEBUG", await page.title(), len(html), repr(html[max(0, i - 300):i + 300]) if i >= 0 else "no 'orcid' in page", flush=True)
     return ""
 
 

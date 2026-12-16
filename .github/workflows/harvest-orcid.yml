@@ -8,6 +8,9 @@ on:
       limit:
         description: "Only the first N members (test); 0 = all"
         default: "0"
+      debug:
+        description: "Print the page when no ORCID iD is found"
+        default: ""
   schedule:
     - cron: "17 3 2 * *"
 
@@ -29,6 +32,7 @@ jobs:
         run: python scripts/harvest_orcid.py --profiles
         env:
           LIMIT: ${{ github.event.inputs.limit }}
+          DEBUG: ${{ github.event.inputs.debug }}
       - name: ORCID works
         run: python scripts/harvest_orcid.py --works
       - name: Commit
