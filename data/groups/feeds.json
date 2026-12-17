@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T22:52Z",
+ "generated": "2026-12-17T08:28Z",
  "groups": {
   "qpit": {
    "news": [
@@ -148,14 +148,14 @@
      "kind": "events",
      "ok": false,
      "error": "no items found",
-     "checked": "2026-12-14T22:52Z"
+     "checked": "2026-12-17T08:28Z"
     },
     {
      "url": "https://orbit.dtu.dk/en/organisations/quantum-physics-and-information-technology/",
      "kind": "outputs",
      "ok": false,
      "error": "HTTP Error 403: Forbidden",
-     "checked": "2026-12-14T22:52Z"
+     "checked": "2026-12-17T08:28Z"
     }
    ]
   },
@@ -196,7 +196,7 @@
      "kind": "outputs",
      "ok": false,
      "error": "HTTP Error 403: Forbidden",
-     "checked": "2026-12-14T22:52Z"
+     "checked": "2026-12-17T08:28Z"
     }
    ]
   },
@@ -237,7 +237,7 @@
      "kind": "outputs",
      "ok": false,
      "error": "HTTP Error 403: Forbidden",
-     "checked": "2026-12-14T22:52Z"
+     "checked": "2026-12-17T08:28Z"
     }
    ]
   },
@@ -278,7 +278,7 @@
      "kind": "outputs",
      "ok": false,
      "error": "HTTP Error 403: Forbidden",
-     "checked": "2026-12-14T22:52Z"
+     "checked": "2026-12-17T08:28Z"
     }
    ]
   },
@@ -319,7 +319,7 @@
      "kind": "outputs",
      "ok": false,
      "error": "HTTP Error 403: Forbidden",
-     "checked": "2026-12-14T22:52Z"
+     "checked": "2026-12-17T08:28Z"
     }
    ]
   },
@@ -360,7 +360,7 @@
      "kind": "outputs",
      "ok": false,
      "error": "HTTP Error 403: Forbidden",
-     "checked": "2026-12-14T22:52Z"
+     "checked": "2026-12-17T08:28Z"
     }
    ]
   },
@@ -508,14 +508,14 @@
      "kind": "outputs",
      "ok": false,
      "error": "HTTP Error 403: Forbidden",
-     "checked": "2026-12-14T22:52Z"
+     "checked": "2026-12-17T08:28Z"
     },
     {
      "url": "https://nqcp.ku.dk/news/",
      "kind": "news",
-     "ok": false,
-     "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>",
-     "checked": "2026-12-14T22:52Z"
+     "ok": true,
+     "n": 35,
+     "checked": "2026-12-17T08:28Z"
     }
    ]
   },
@@ -733,21 +733,21 @@
      "kind": "news",
      "ok": true,
      "n": 120,
-     "checked": "2026-12-14T22:52Z"
+     "checked": "2026-12-17T08:28Z"
     },
     {
      "url": "https://qmath.ku.dk/events/",
      "kind": "events",
      "ok": true,
      "n": 2,
-     "checked": "2026-12-14T22:52Z"
+     "checked": "2026-12-17T08:28Z"
     },
     {
      "url": "https://qmath.ku.dk/vacant-positions/",
      "kind": "jobs",
      "ok": true,
      "n": 2,
-     "checked": "2026-12-14T22:52Z"
+     "checked": "2026-12-17T08:28Z"
     }
    ]
   },
@@ -813,7 +813,7 @@
      "kind": "outputs",
      "ok": false,
      "error": "HTTP Error 403: Forbidden",
-     "checked": "2026-12-14T22:52Z"
+     "checked": "2026-12-17T08:28Z"
     }
    ]
   },
@@ -879,7 +879,7 @@
      "kind": "outputs",
      "ok": false,
      "error": "HTTP Error 403: Forbidden",
-     "checked": "2026-12-14T22:52Z"
+     "checked": "2026-12-17T08:28Z"
     }
    ]
   },
@@ -996,14 +996,14 @@
      "kind": "news",
      "ok": true,
      "n": 10,
-     "checked": "2026-12-14T22:52Z"
+     "checked": "2026-12-17T08:28Z"
     },
     {
      "url": "https://quantumforlife.ku.dk/events/",
      "kind": "events",
      "ok": true,
      "n": 4,
-     "checked": "2026-12-14T22:52Z"
+     "checked": "2026-12-17T08:28Z"
     }
    ]
   },
@@ -1019,7 +1019,7 @@
      "kind": "news",
      "ok": false,
      "error": "no items found",
-     "checked": "2026-12-14T22:52Z"
+     "checked": "2026-12-17T08:28Z"
     }
    ]
   },
@@ -1178,14 +1178,14 @@
      "kind": "news",
      "ok": true,
      "n": 10,
-     "checked": "2026-12-14T22:52Z"
+     "checked": "2026-12-17T08:28Z"
     },
     {
      "url": "https://phys.au.dk/ccq/events",
      "kind": "events",
      "ok": true,
      "n": 10,
-     "checked": "2026-12-14T22:52Z"
+     "checked": "2026-12-17T08:28Z"
     }
    ]
   },
@@ -1201,7 +1201,7 @@
      "kind": "news",
      "ok": false,
      "error": "no items found",
-     "checked": "2026-12-14T22:52Z"
+     "checked": "2026-12-17T08:28Z"
     }
    ]
   },
@@ -1217,7 +1217,7 @@
      "kind": "news",
      "ok": false,
      "error": "no items found",
-     "checked": "2026-12-14T22:52Z"
+     "checked": "2026-12-17T08:28Z"
     }
    ]
   },
@@ -1233,7 +1233,7 @@
      "kind": "news",
      "ok": false,
      "error": "no items found",
-     "checked": "2026-12-14T22:52Z"
+     "checked": "2026-12-17T08:28Z"
     }
    ]
   },
@@ -1452,14 +1452,14 @@
      "kind": "news",
      "ok": true,
      "n": 112,
-     "checked": "2026-12-14T22:52Z"
+     "checked": "2026-12-17T08:28Z"
     },
     {
      "url": "https://www.sdu.dk/en/forskning/polima/events",
      "kind": "events",
      "ok": false,
      "error": "no items found",
-     "checked": "2026-12-14T22:52Z"
+     "checked": "2026-12-17T08:28Z"
     }
    ]
   },
@@ -1557,7 +1557,7 @@
      "kind": "outputs",
      "ok": false,
      "error": "HTTP Error 403: Forbidden",
-     "checked": "2026-12-14T22:52Z"
+     "checked": "2026-12-17T08:28Z"
     }
    ]
   },
@@ -1655,7 +1655,7 @@
      "kind": "outputs",
      "ok": false,
      "error": "HTTP Error 403: Forbidden",
-     "checked": "2026-12-14T22:52Z"
+     "checked": "2026-12-17T08:28Z"
     }
    ]
   },
@@ -1721,7 +1721,7 @@
      "kind": "outputs",
      "ok": false,
      "error": "HTTP Error 403: Forbidden",
-     "checked": "2026-12-14T22:52Z"
+     "checked": "2026-12-17T08:28Z"
     }
    ]
   },
@@ -1787,7 +1787,7 @@
      "kind": "outputs",
      "ok": false,
      "error": "HTTP Error 403: Forbidden",
-     "checked": "2026-12-14T22:52Z"
+     "checked": "2026-12-17T08:28Z"
     }
    ]
   }

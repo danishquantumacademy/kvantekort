@@ -2,43 +2,44 @@
  "sources": {
   "https://www.jobindex.dk/jobsoegning.rss?q=quantum": {
    "status": "read",
-   "read": "2026-12-14",
+   "read": "2026-12-17",
    "ads": 20,
-   "kept": 17
+   "kept": 18
   },
   "https://www.jobindex.dk/jobsoegning.rss?q=kvante": {
-   "status": "read",
+   "status": "not reachable (HTTPError)",
    "read": "2026-12-14",
    "ads": 2,
-   "kept": 0
+   "kept": 0,
+   "tried": "2026-12-17"
   },
   "https://www.jobindex.dk/jobsoegning.rss?q=qubit": {
    "status": "read",
-   "read": "2026-12-14",
+   "read": "2026-12-17",
    "ads": 3,
    "kept": 3
   },
   "https://www.jobindex.dk/jobsoegning.rss?q=kvanteteknologi": {
    "status": "read",
-   "read": "2026-12-14",
+   "read": "2026-12-17",
    "ads": 4,
    "kept": 1
   },
   "https://www.jobindex.dk/jobsoegning.rss?q=quantum%20computing": {
    "status": "read",
-   "read": "2026-12-14",
+   "read": "2026-12-17",
    "ads": 20,
-   "kept": 15
+   "kept": 16
   },
   "https://www.jobindex.dk/jobsoegning.rss?q=quantum%20sensing": {
    "status": "read",
-   "read": "2026-12-14",
+   "read": "2026-12-17",
    "ads": 20,
-   "kept": 17
+   "kept": 16
   },
   "https://www.jobindex.dk/jobsoegning.rss?q=post-quantum": {
    "status": "read",
-   "read": "2026-12-14",
+   "read": "2026-12-17",
    "ads": 0,
    "kept": 0
   },
@@ -56,7 +57,7 @@
    "employer": "Hamamatsu Photonics",
    "place": "Birkerød",
    "url": "https://www.jobindex.dk/vis-job/h1710607",
-   "last": "2026-12-14",
+   "last": "2026-12-17",
    "academic": false,
    "subs": [],
    "level": "",
@@ -70,7 +71,7 @@
    "employer": "Hamamatsu Photonics",
    "place": "Birkerød",
    "url": "https://www.jobindex.dk/vis-job/h1701381",
-   "last": "2026-12-14",
+   "last": "2026-12-17",
    "academic": false,
    "subs": [
     "1.1"
@@ -88,29 +89,11 @@
    "employer": "Hamamatsu Photonics",
    "place": "Birkerød",
    "url": "https://www.jobindex.dk/vis-job/h1714923",
-   "last": "2026-12-14",
+   "last": "2026-12-17",
    "academic": false,
    "subs": [],
    "level": "",
    "prof": {},
-   "technical": false,
-   "query": "quantum"
-  },
-  {
-   "first": "2026-11-12",
-   "title": "Patent Consultant – Hightech – Copenhagen",
-   "employer": "HØIBERG P/S",
-   "place": "Copenhagen",
-   "url": "https://www.jobindex.dk/vis-job/h1714624",
-   "last": "2026-12-14",
-   "academic": false,
-   "subs": [
-    "8.1"
-   ],
-   "level": "A2",
-   "prof": {
-    "III": "A2"
-   },
    "technical": false,
    "query": "quantum"
   },
@@ -120,7 +103,7 @@
    "employer": "Hamamatsu Photonics",
    "place": "Birkerød",
    "url": "https://www.jobindex.dk/vis-job/h1718109",
-   "last": "2026-12-14",
+   "last": "2026-12-17",
    "academic": false,
    "subs": [
     "3.3"
@@ -138,7 +121,7 @@
    "employer": "Danmarks Tekniske Universitet",
    "place": "Kgs. Lyngby",
    "url": "https://www.jobindex.dk/vis-job/h1717923",
-   "last": "2026-12-14",
+   "last": "2026-12-17",
    "academic": true,
    "subs": [
     "4.4",
@@ -158,7 +141,7 @@
    "employer": "Danmarks Tekniske Universitet",
    "place": "Kgs. Lyngby",
    "url": "https://www.jobindex.dk/vis-job/h1720124",
-   "last": "2026-12-14",
+   "last": "2026-12-17",
    "academic": true,
    "subs": [
     "2.2"
@@ -176,7 +159,7 @@
    "employer": "Hamamatsu Photonics",
    "place": "Birkerød",
    "url": "https://www.jobindex.dk/vis-job/h1719926",
-   "last": "2026-12-14",
+   "last": "2026-12-17",
    "academic": false,
    "subs": [],
    "level": "",
@@ -190,7 +173,7 @@
    "employer": "Hamamatsu Photonics",
    "place": "Birkerød",
    "url": "https://www.jobindex.dk/vis-job/h1713510",
-   "last": "2026-12-14",
+   "last": "2026-12-17",
    "academic": false,
    "subs": [],
    "level": "",
@@ -204,7 +187,7 @@
    "employer": "Hamamatsu Photonics",
    "place": "Birkerød",
    "url": "https://www.jobindex.dk/vis-job/h1722331",
-   "last": "2026-12-14",
+   "last": "2026-12-17",
    "academic": false,
    "subs": [],
    "level": "",
@@ -218,7 +201,7 @@
    "employer": "Hamamatsu Photonics",
    "place": "Birkerød",
    "url": "https://www.jobindex.dk/vis-job/h1721367",
-   "last": "2026-12-14",
+   "last": "2026-12-17",
    "academic": false,
    "subs": [
     "3.3",
@@ -239,7 +222,7 @@
    "employer": "Hamamatsu Photonics",
    "place": "Birkerød",
    "url": "https://www.jobindex.dk/vis-job/h1720732",
-   "last": "2026-12-14",
+   "last": "2026-12-17",
    "academic": false,
    "subs": [
     "5.1",
@@ -259,7 +242,7 @@
    "employer": "Danmarks Tekniske Universitet",
    "place": "Kgs. Lyngby",
    "url": "https://www.jobindex.dk/vis-job/h1720560",
-   "last": "2026-12-14",
+   "last": "2026-12-17",
    "academic": true,
    "subs": [
     "4.4",
@@ -280,7 +263,7 @@
    "employer": "",
    "place": "København Ø",
    "url": "https://www.jobindex.dk/vis-job/r14123188",
-   "last": "2026-12-14",
+   "last": "2026-12-17",
    "academic": false,
    "subs": [
     "1.1"
@@ -298,7 +281,7 @@
    "employer": "Dansk Fundamental Metrologi A/S",
    "place": "Copenhagen",
    "url": "https://www.jobindex.dk/vis-job/h1723830",
-   "last": "2026-12-14",
+   "last": "2026-12-17",
    "academic": false,
    "subs": [
     "1.1"
@@ -316,7 +299,7 @@
    "employer": "Hamamatsu Photonics",
    "place": "Birkerød",
    "url": "https://www.jobindex.dk/vis-job/h1723694",
-   "last": "2026-12-14",
+   "last": "2026-12-17",
    "academic": false,
    "subs": [
     "3.3",
@@ -335,7 +318,7 @@
    "employer": "Hamamatsu Photonics",
    "place": "Birkerød",
    "url": "https://www.jobindex.dk/vis-job/h1723693",
-   "last": "2026-12-14",
+   "last": "2026-12-17",
    "academic": false,
    "subs": [],
    "level": "",
@@ -349,7 +332,7 @@
    "employer": "Danmarks Tekniske Universitet",
    "place": "Kgs. Lyngby",
    "url": "https://www.jobindex.dk/vis-job/h1723384",
-   "last": "2026-12-14",
+   "last": "2026-12-17",
    "academic": true,
    "subs": [
     "2.3",
@@ -368,7 +351,7 @@
    "employer": "",
    "place": "København Ø",
    "url": "https://www.jobindex.dk/vis-job/r14144532",
-   "last": "2026-12-14",
+   "last": "2026-12-17",
    "academic": false,
    "subs": [
     "4.2",
@@ -388,7 +371,7 @@
    "employer": "",
    "place": "København Ø",
    "url": "https://www.jobindex.dk/vis-job/r14142357",
-   "last": "2026-12-14",
+   "last": "2026-12-17",
    "academic": false,
    "subs": [
     "5.1",
@@ -407,7 +390,7 @@
    "employer": "Microsoft Danmark ApS",
    "place": "Kgs. Lyngby, København",
    "url": "https://www.jobindex.dk/vis-job/r14138156",
-   "last": "2026-12-14",
+   "last": "2026-12-17",
    "academic": false,
    "subs": [
     "1.1"
@@ -425,7 +408,7 @@
    "employer": "Erhvervsministeriet",
    "place": "København",
    "url": "https://www.jobindex.dk/vis-job/h1722901",
-   "last": "2026-12-14",
+   "last": "2026-12-17",
    "academic": false,
    "subs": [
     "1.1"
@@ -443,7 +426,7 @@
    "employer": "Danmarks Tekniske Universitet",
    "place": "Kgs. Lyngby",
    "url": "https://www.jobindex.dk/vis-job/h1723964",
-   "last": "2026-12-14",
+   "last": "2026-12-17",
    "academic": true,
    "subs": [
     "4.4",
@@ -463,7 +446,7 @@
    "employer": "Danmarks Tekniske Universitet",
    "place": "Kgs. Lyngby",
    "url": "https://www.jobindex.dk/vis-job/h1723151",
-   "last": "2026-12-14",
+   "last": "2026-12-17",
    "academic": true,
    "subs": [
     "4.4",
@@ -476,6 +459,56 @@
    },
    "technical": true,
    "query": "quantum sensing"
+  },
+  {
+   "first": "2026-12-17",
+   "title": "Warehouse Assistant",
+   "employer": "Hamamatsu Photonics",
+   "place": "Birkerød",
+   "url": "https://www.jobindex.dk/vis-job/h1725196",
+   "last": "2026-12-17",
+   "academic": false,
+   "subs": [],
+   "level": "",
+   "prof": {},
+   "technical": false,
+   "query": "quantum"
+  },
+  {
+   "first": "2026-12-17",
+   "title": "Industrial PhD - Picosecond Pulse Sources for Quantum-Dot Excitation (PULSE-Q)",
+   "employer": "",
+   "place": "Kgs. Lyngby",
+   "url": "https://www.jobindex.dk/vis-job/r14153865",
+   "last": "2026-12-17",
+   "academic": false,
+   "subs": [
+    "2.2"
+   ],
+   "level": "C2",
+   "prof": {
+    "I": "C2"
+   },
+   "technical": true,
+   "query": "quantum"
+  },
+  {
+   "first": "2026-11-12",
+   "title": "Patent Consultant – Hightech – Copenhagen",
+   "employer": "HØIBERG P/S",
+   "place": "Copenhagen",
+   "url": "https://www.jobindex.dk/vis-job/h1714624",
+   "last": "2026-12-14",
+   "academic": false,
+   "subs": [
+    "8.1"
+   ],
+   "level": "A2",
+   "prof": {
+    "III": "A2"
+   },
+   "technical": false,
+   "query": "quantum"
   },
   {
    "first": "2026-11-04",
