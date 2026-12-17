@@ -1,4 +1,15 @@
 orcid	year	type	title	url
+0000-0001-5331-1871	2026	journal-article	Approaching the Key Rate Limit in Continuous-Variable Quantum Key Distribution Network	https://doi.org/10.1103/3c11-1yp3
+0000-0001-5331-1871	2026	journal-article	Point-to-multipoint network for continuous-variable quantum key distribution with passive-state preparation	https://doi.org/10.1103/8ydq-t8ht
+0000-0001-5331-1871	2025	journal-article	An ultra-fast quantum random number generation scheme based on laser phase noise	https://doi.org/10.1038/s42005-025-02436-z
+0000-0001-5331-1871	2025	journal-article	High-rate continuous-variable quantum key distribution over 100 km fiber with composable security	https://doi.org/10.1364/OPTICA.566359
+0000-0001-5331-1871	2025	journal-article	High-rate 16-node quantum access network based on a passive optical network	https://doi.org/10.1364/OPTICA.553783
+0000-0001-5331-1871	2024	journal-article	Practical no-switching continuous-variable quantum key distribution with biased quadrature detection	https://doi.org/10.1103/PhysRevApplied.21.064059
+0000-0001-5331-1871	2024	journal-article	Continuous-variable quantum key distribution over 28.6 km fiber with an integrated silicon photonic receiver chip	https://doi.org/10.1063/5.0203130
+0000-0001-5331-1871	2024	journal-article	Continuous-variable quantum key distribution system: Past, present, and future	https://doi.org/10.1063/5.0179566
+0000-0001-5331-1871	2023	journal-article	Controllable Asymmetric Attack Against Practical Round-Trip Fiber Time Synchronization Systems	https://doi.org/10.1109/LPT.2023.3315965
+0000-0001-5331-1871	2022	journal-article	Free-Space Continuous-Variable Quantum Key Distribution with Imperfect Detector against Uniform Fast-Fading Channels	https://doi.org/10.3390/sym14061271
+0000-0001-5331-1871	2021	journal-article	Unidimensional Two-Way Continuous-Variable Quantum Key Distribution Using Coherent States	https://doi.org/10.3390/e23030294
 0000-0001-5503-5604	2026	journal-article	Domain-Selective Enhancement of Second Harmonic Generation in Monolayer MoS2 via Ferroelectricity-Controlled Photodoping	https://doi.org/10.1021/acsphotonics.6c01966
 0000-0001-5503-5604	2026	journal-article	Theoretical investigation of two-dimensional semiconductor nanoribbons and nanoparticles for tailored light-matter interactions	https://doi.org/10.1103/293c-zw7m
 0000-0001-5503-5604	2026	journal-article	Nonlocal-nonlinear phonon polaritons	https://orcid.org/0000-0001-5503-5604
@@ -218,6 +229,7 @@ orcid	year	type	title	url
 0000-0001-6195-4797	2026	journal-article	Tunable Gaussian Pulse for Delay-Doppler ISAC	https://doi.org/10.1109/TWC.2026.3746429
 0000-0001-6195-4797	2026	journal-article	Ultra-Low-Latency Edge Inference for Distributed Sensing	https://doi.org/10.1109/TWC.2025.3593802
 0000-0001-6195-4797	2026	journal-article	Uplink Latency Characterization of Multimodal Data Transmission in Real-Time Wireless Systems	https://doi.org/10.1109/LCOMM.2025.3647966
+0000-0001-6195-4797	2026	journal-article	Wireless Evidence Acquisition for Multimodal Inference Constrained by Temporal Windows	https://doi.org/10.1109/LCOMM.2026.3764945
 0000-0001-6195-4797	2025	working-paper	Deflating quantum error-correcting codes	https://doi.org/10.48550/arXiv.2512.15887
 0000-0001-6195-4797	2025	working-paper	Tunable Gaussian Pulse for Delay-Doppler ISAC	https://doi.org/10.48550/arXiv.2512.14637
 0000-0001-6195-4797	2025	conference-paper	Information Age and Correctness for Energy Harvesting Devices with Random Access	https://doi.org/10.1109/GLOBECOM59602.2025.11432279
@@ -1083,6 +1095,7 @@ orcid	year	type	title	url
 0000-0001-8498-661X	2026	journal-article	Carrier Transport in Electrically‐Driven Photonic Crystal Membrane Lasers	https://doi.org/10.1002/lpor.202501579
 0000-0001-8498-661X	2026	conference-paper	A Recirculating Quantum Photonic Network for Efficient Quantum Information Processing	https://doi.org/10.1364/QUANTUM.2026.QTh4C.6
 0000-0001-8498-661X	2026	journal-article	Demonstration of a high-Q subwavelength dielectric nanocylinder	https://doi.org/10.1364/OPTICA.609528
+0000-0001-8498-661X	2026	conference-paper	Experimental Demonstration and Theoretical Analysis of Electrically-Driven Photonic Crystal Nanobeam Lasers	https://doi.org/10.1117/12.3099588
 0000-0001-8498-661X	2026	preprint	Purcell enhancement of extended emitters in nanocavities and its application tonanoLEDs	https://doi.org/10.2139/ssrn.7625645
 0000-0001-8498-661X	2026	conference-paper	Semiconductor lasers in nanostructured environments	https://doi.org/10.1109/ICTON71309.2026.11705319
 0000-0001-8498-661X	2025	journal-article	A nanolaser with extreme dielectric confinement	https://doi.org/10.1126/sciadv.adx3865
@@ -3243,6 +3256,7 @@ orcid	year	type	title	url
 0000-0002-7631-7069	2026	journal-article	Nanobeam laser cavities with high quality-factor and near-unity outcoupling efficiency	https://doi.org/10.1063/5.0334011
 0000-0002-7631-7069	2026	journal-article	Carrier Transport in Electrically‐Driven Photonic Crystal Membrane Lasers	https://doi.org/10.1002/lpor.202501579
 0000-0002-7631-7069	2026	journal-article	Deterministic approach for integrating an emitter in a nanocavity with subwavelength light confinement	https://doi.org/10.1103/qhbj-mp4r
+0000-0002-7631-7069	2026	conference-paper	Experimental Demonstration and Theoretical Analysis of Electrically-Driven Photonic Crystal Nanobeam Lasers	https://doi.org/10.1117/12.3099588
 0000-0002-7631-7069	2026	conference-paper	Semiconductor lasers in nanostructured environments	https://doi.org/10.1109/ICTON71309.2026.11705319
 0000-0002-7631-7069	2025	journal-article	A nanolaser with extreme dielectric confinement	https://doi.org/10.1126/sciadv.adx3865
 0000-0002-7631-7069	2025	journal-article	Nanostructured Semiconductor Lasers	https://doi.org/10.1109/JSTQE.2024.3483900
@@ -4576,6 +4590,13 @@ orcid	year	type	title	url
 0000-0003-2941-6643	2023	journal-article	Stochastic Approach to the Quantum Noise of a Single-Emitter Nanolaser	https://doi.org/10.1103/PhysRevLett.130.253801
 0000-0003-2941-6643	2023	conference-output	Semiconductor Nanolasers	https://doi.org/10.1109/CLEO/Europe-EQEC57999.2023.10232115
 0000-0003-2941-6643	2021	journal-article	Non-Markovian perturbation theories for phonon effects in strong-coupling cavity quantum electrodynamics	https://doi.org/10.1103/PhysRevB.103.235309
+0000-0003-3025-1559	2025	journal-article	Multiuser all-optical quantum network based on metasurfaces	https://doi.org/10.1126/sciadv.adu8455
+0000-0003-3025-1559	2023	journal-article	Quantum squeezing enhancement based on phase-sensitive cascaded four-wave mixing processes	https://doi.org/10.1007/s11433-022-2092-4
+0000-0003-3025-1559	2023	journal-article	Deterministic all-optical quantum state sharing	https://doi.org/10.1117/1.ap.5.2.026006
+0000-0003-3025-1559	2022	journal-article	All-Optical Entanglement Swapping	https://doi.org/10.1103/physrevlett.128.060503
+0000-0003-3025-1559	2022	journal-article	Optical quantum states based on hot atomic ensembles and their applications	https://doi.org/10.3788/pi.2022.r06
+0000-0003-3025-1559	2021	journal-article	Orbital Angular Momentum Multiplexed Quantum Dense Coding	https://doi.org/10.1103/physrevlett.127.093601
+0000-0003-3025-1559	2021	journal-article	All-Optical Optimal N-to-M Quantum Cloning of Coherent States	https://doi.org/10.1103/physrevlett.126.060503
 0000-0003-3082-1910	2025	journal-article	Two- and three-photon absorption in silicon for above-band-gap photon energies	https://doi.org/10.1103/45lq-rvvy
 0000-0003-3082-1910	2025	journal-article	Luminescence properties of GeSn laser materials: Influence of buffered substrates	https://doi.org/10.1063/5.0281958
 0000-0003-3082-1910	2025	journal-article	A Tissue‐Equivalent, Reusable Dosimeter for 3D Verification of Radiotherapy	https://doi.org/10.1002/adfm.202412587
@@ -5069,6 +5090,8 @@ orcid	year	type	title	url
 0009-0007-2340-5923	2026	conference-paper	Progress on Optics Measurements for the FCC-ee	https://orcid.org/0009-0007-2340-5923
 0009-0007-2340-5923	2026	preprint	Simulations of AC dipole driven optics measurements in the FCC-ee Collider at CERN	https://orcid.org/0009-0007-2340-5923
 0009-0007-2340-5923	2025	conference-poster	Research Assistant	https://orcid.org/0009-0007-2340-5923
+0009-0007-2522-6718	2026	journal-article	Partial quantum shadow tomography for structured operators and its experimental demonstration using NMR	https://doi.org/10.1103/snnw-hmgd
+0009-0007-2522-6718	2025	preprint	Partial Quantum Shadow Tomography for Structured Operators and its Experimental Demonstration using NMR	https://doi.org/10.48550/ARXIV.2503.14491
 0009-0007-4146-939X	2026	journal-article	On-chip optical fiber-to-nanophotonic waveguide adiabatic coupler	https://doi.org/10.1063/5.0322573
 0009-0007-4146-939X	2025	journal-article	Collective emission and selective radiance in atomic clouds and arrays coupled to a microring resonator	https://doi.org/10.1103/q8rz-8g2h
 0009-0007-4146-939X	2025	journal-article	Selective Collective Emission from a Dense Atomic Ensemble Coupled to a Nanophotonic Resonator	https://doi.org/10.1103/cdd5-r7h4
@@ -5119,6 +5142,10 @@ orcid	year	type	title	url
 0009-0008-3424-0949	2024	journal-article	Quantum-informed plasmonics for strong coupling: the role of electron spill-out	https://doi.org/10.1364/JOSAB.512129
 0009-0008-3424-0949	2023	other	Quantum-informed plasmonics for strong coupling: the role of electron spill-out	https://doi.org/10.48550/arXiv.2311.06030
 0009-0009-5666-5048	2023	journal-article	Singular quiver varieties over extended Dynkin quivers	https://doi.org/10.1093/qmath/haad001
+0009-0009-7176-7739	2026	journal-article	Completely characterizing multimode second-order nonlinear optical quantum processes	https://doi.org/10.1038/s41566-025-01787-x
+0009-0009-7176-7739	2025	journal-article	Generation of three-dimensional cluster entangled state	https://doi.org/10.1038/s41566-025-01631-2
+0009-0009-7176-7739	2023	journal-article	Continuous-variable nonclassicality certification under coarse-grained measurement	https://doi.org/10.1103/PhysRevResearch.5.043057
+0009-0009-7176-7739	2021	journal-article	Robust squeezed light against mode mismatch using a self imaging optical parametric oscillator	https://doi.org/10.1038/s41598-021-98328-7
 0009-0009-7486-4323	2026	other	Almost invariant subspaces in the topologically non-trivial setting: a pedestrian approach	https://doi.org/10.48550/arXiv.2610.16393
 0009-0009-7486-4323	2026	other	Lp-boundedness of magnetic pseudodifferential operators	https://doi.org/10.48550/arXiv.2611.32323
 0009-0009-7486-4323	2026	other	Magnetic Pseudo-differential Operators with Hörmander Symbols Dominated by Tempered Weights	https://doi.org/10.48550/arXiv.2511.07184
