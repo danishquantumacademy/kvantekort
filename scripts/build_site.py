@@ -513,6 +513,14 @@ for g in gcfg["groups"]:
                 if k in seen: continue
                 seen.add(k); sb = _cls(r["title"])
                 if sb: add(sb, r["title"], "a")
+            if pcm is not None and l5 is None and not ev:
+              # no research output on the university profile when it was read: the works on the ORCID record the member links there
+              for r in orcid_works.get((orcid_of.get((g["key"], name)) or {}).get("orcid", ""), []):
+                if SKIP_TYPE.search(r["type"]) or re.search(r"data-set|lecture|abstract|poster|website|online-resource|software|research-tool|physical-object|supervised", r["type"]): continue
+                k = re.sub(r"\W", "", r["title"].lower())
+                if k in seen: continue
+                seen.add(k); sb = _cls(r["title"])
+                if sb: add(sb, r["title"], "c")
             ptitle = members[-1]["project"]
             if ptitle and _cls(ptitle) and "__l5__" not in seen: add(_cls(ptitle), ptitle, "j")
             if pp and pp.get("rp") and pcm is None:
