@@ -5,7 +5,8 @@
    on the profile counts: then the researcher has made the link, so nothing is guessed from names. The iDs are read
    together with the profiles' research output in the publication-check harvest (scrapers/pubcheck_browser.js, run in
    a normal browser, because the portals show a bot check to automated browsers) and stored in
-   data/groups/pubcheck/<key>_raw.txt; --profiles collects them per member.
+   data/groups/pubcheck/<key>_raw.txt; --profiles collects them per member. Later re-reads of a group's profiles
+   (ORCID iD only) are kept in data/groups/orcid/reread.tsv and take precedence.
 2. The public works of those ORCID records since 2021 from the ORCID public API (pub.orcid.org, no login needed; only
    works the researcher has made visible to everyone are returned): --works, run monthly in GitHub Actions.
 
@@ -89,6 +90,15 @@ def profiles():
         inst = insts[0]
         if not url and slug and slug != "-": url = f"{BASE[inst]}/en/persons/{slug}/"
         rows.append([key, name, inst, "" if inst == "AU" else url, oid, st, rd])
+    # Later re-reads of single groups' profiles (only the ORCID iD, in a normal browser): group, profile slug, ORCID iD or '', date
+    rr = OUT / "reread.tsv"
+    if rr.exists():
+        upd = {}
+        for r in csv.DictReader(rr.open(encoding="utf-8"), delimiter="\t"): upd[(r["group"], r["slug"])] = r
+        for row in rows:
+            m = re.search(r"/persons/([^/]+)/?$", row[3])
+            r = upd.get((row[0], m[1])) if m else None
+            if r: row[4], row[5], row[6] = r["orcid"], "orcid" if r["orcid"] else "none", r["read"]
     OUT.mkdir(parents=True, exist_ok=True)
     with (OUT / "profiles.tsv").open("w", newline="", encoding="utf-8") as fh:
         w = csv.writer(fh, delimiter="\t")
